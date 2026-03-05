@@ -80,7 +80,7 @@ where $\text{Treated}_i$ = 1 if you are above the cut-off, $C_i$ is the running 
 ```{r}
 df |> mutate(xc = score - 5.5) |> feols(outcome ~ treatment + xc) |>
   modelsummary(gof_map=c('nobs'), stars=T) |> theme_latex(
-    resize_width = 0.4,
+    resize_width = 0.2,
     resize_direction = 'both'
 )
 ```
@@ -95,7 +95,7 @@ df |> mutate(xc = score - 5.5) |> feols(outcome ~ treatment + xc) |>
 #| echo: false
 #| fig-align: 'center'
 #| fig-width: 7
-#| fig-height: 4
+#| fig-height: 3
 df <- df |> mutate(xc = score - 5.5)
 reg <- feols(outcome ~ treatment + xc, data = df) |> summary()
 
@@ -187,7 +187,7 @@ res <- rdrobust::rdrobust(y=df$outcome, x=df$score, c=5.5)
 res <- rdrobust::rdrobust(y=df$outcome, x=df$score, c=5.5, covs=cbind(df$var1, df$var2))
 ```
 
-## The `rdrobust` Package
+## The `rdrobust` Package {shrink=20}
 
 ```{r}
 res |> summary()
@@ -263,3 +263,8 @@ $$c_{idb} = \alpha + \gamma \times \text{mita}_d + X'_i \beta + f(\text{geograph
 - We have learned to use the `rdrobust` package for RD analyses and learn to analyze the output
 - We have learned to validate the RD design's assumptions by means of balancing tables
 - As examples, we have studied several geographic regression discontinuity designs in the economics literature
+
+## Resources
+
+- You can have a look at the code underlying this presentation [here](presentation3.txt). 
+- [Here](rdrobust_to_table.R) is a function that allows you to create nice tables using `rdrobust`. 

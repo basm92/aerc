@@ -1,47 +1,46 @@
 project:
   type: book
+  output-dir: _book
+  execute-dir: project
+  render:
+    - "*.qmd"
+    - "notebooks/*.qmd"
+    - "!slides/"
+  resources:
+    - slides/example_presentation/example_presentation.pdf
+    - slides/example_presentation/example_presentation.txt
 
 book:
-  title: "Applied Economics Research Course"
+  title: "Causes and consequences of declining fertility rates"
+  subtitle: "Applied Economics Research Course"
   author: "Bas Machielsen"
-  date: "04/04/2026"
+  repo-url: https://github.com/basm92/aerc
+  page-navigation: true
   chapters:
-    - part: "Lecture Info and Slides"
-      chapters:
-        - index.qmd
-        - text: "Lecture 1"
-          href: slides/lecture1_introduction/introduction.pdf
-        - text: "Lecture 2"
-          href: slides/lecture2_data_wrangling/data_wrangling.pdf
-        - text: "Lecture 3"
-          href: slides/lecture3_geographic_rdd_and_fe/presentation3.pdf
-        - text: "Example Presentation (PDF)"
-          href: slides/example_presentation/example_presentation.pdf
+    - index.qmd
+    - text: "Example Presentation (PDF)"
+      href: slides/example_presentation/example_presentation.pdf
     - part: "Notebooks"
       chapters:
-        - notebooks/compute_roads_distance_wijk.qmd
-        - notebooks/bbox_to_polygon_geocode.qmd
-        - notebooks/compute_gridfile_around_re_border.qmd
-        - notebooks/rdd_re_netherlands.qmd
-       # - notebooks/france_roads_persistence.qmd
-        - notebooks/roman_roads_pop_density.qmd
-        - notebooks/synthetic_control_example.qmd
-        - notebooks/france_roads_persistence.qmd
-        - text: "Spatial Data IADS"
-          href: slides/links/notebook_iads.qmd
-        - text: "Spatial Correlation"
-          href: slides/lecture6_spatial_correlation/presentation_spatial_correlation.pdf
-
+        - notebooks/01_getting_data.qmd
+        - notebooks/02_spatial_data.qmd
+        - notebooks/03_regression_fixed_effects.qmd
+        - notebooks/04_regression_tables.qmd
+    - references.qmd
 
 bibliography: references.bib
+link-citations: true
 
-resources:
-  - slides/example_presentation/example_presentation.pdf
+execute:
+  freeze: auto
+  warning: false
+  message: false
 
 format:
   html:
     theme: cosmo
-
-render:
-  - "*.qmd"
-  - "!slides/*"
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    fig-align: center

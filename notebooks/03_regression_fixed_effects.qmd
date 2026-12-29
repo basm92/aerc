@@ -1,0 +1,765 @@
+---
+title: "Regression and Fixed Effects"
+engine: knitr
+---
+
+::: {.callout-tip collapse="true" appearance="simple"}
+## Run this notebook yourself
+
+Download the [course repository](https://github.com/basm92/aerc) (green *Code* button, then *Download ZIP*), open the folder as a project in Positron, RStudio or VS Code, and run this set-up code first. It only sets the colours and style of the figures. The packages you need are listed in [requirements.md](https://github.com/basm92/aerc/blob/main/requirements.md).
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+source("notebooks/_common.R")
+```
+
+## Python
+
+```{python}
+exec(open("notebooks/_common.py").read())
+```
+
+:::
+:::
+
+This notebook is about one question: **do European regions where more women have a university degree have lower fertility?** Education is one of the classic suspects behind falling birth rates, because time spent raising children is more costly for people who could earn more [@doepke2023economics].
+
+We answer the question four times, each time with a slightly better comparison, and we get four different answers. Understanding *why* the answers differ is the point of this notebook. You need no maths beyond averages and straight lines.
+
+::: {.callout-note appearance="simple"}
+## What you will learn
+
+1. What a regression line is, and how to read its slope
+2. Why a simple comparison between places can mislead you
+3. What fixed effects do, shown in pictures
+4. How much of your data is left after adding fixed effects
+5. Why standard errors should be clustered
+6. What fixed effects can *not* solve
+:::
+
+## The data
+
+We use the panel built in the [notebook on getting data](01_getting_data.qmd): NUTS-2 regions of the EU, 2000--2024. A **panel** follows the same units (regions) over several periods (years), so every row is one region in one year.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+library(tidyverse)
+library(fixest)
+
+panel <- read_csv("data/nuts2_panel.csv")
+
+panel |>
+  filter(geo %in% c("NL35", "NL32"), year >= 2022) |>
+  select(geo, region, year, tfr, tertiary_f, gdp_pps)
+```
+
+## Python
+
+```{python}
+import pandas as pd
+import pyfixest as pf
+
+panel = pd.read_csv("data/nuts2_panel.csv")
+
+panel.loc[panel["geo"].isin(["NL35", "NL32"]) & (panel["year"] >= 2022),
+          ["geo", "region", "year", "tfr", "tertiary_f", "gdp_pps"]]
+```
+
+:::
+
+The two variables we need are:
+
+- `tfr`, the total fertility rate: roughly, the number of children per woman;
+- `tertiary_f`, the percentage of women aged 25--64 with a tertiary (higher) education degree.
+
+## A regression is a line through a cloud
+
+Take a single year, 2010. Each dot below is a region. A regression draws the straight line that lies as close as possible to all the dots.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+one_year <- panel |> filter(year == 2010) |> drop_na(tfr, tertiary_f)
+
+m_2010 <- feols(tfr ~ tertiary_f, data = one_year, vcov = "hetero")
+m_2010
+```
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "Each dot is a region in 2010. Grey lines are residuals: the vertical distance between a region and the line."
+one_year |>
+  mutate(fitted = fitted(m_2010)) |>
+  ggplot(aes(tertiary_f, tfr)) +
+  geom_segment(aes(xend = tertiary_f, yend = fitted), colour = col$light, linewidth = 0.3) +
+  geom_point(colour = col$blue, size = 1.8, alpha = 0.8) +
+  geom_line(aes(y = fitted), colour = col$orange, linewidth = 1) +
+  labs(x = "Women aged 25-64 with tertiary education (%)", y = "Total fertility rate")
+```
+
+## Python
+
+```{python}
+one_year = panel[panel["year"] == 2010].dropna(subset=["tfr", "tertiary_f"])
+
+m_2010 = pf.feols("tfr ~ tertiary_f", data=one_year, vcov="hetero")
+m_2010.summary()
+```
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "Each dot is a region in 2010. Grey lines are residuals: the vertical distance between a region and the line."
+fitted = m_2010.predict()
+x, y = one_year["tertiary_f"].to_numpy(), one_year["tfr"].to_numpy()
+order = x.argsort()
+
+fig, ax = plt.subplots()
+ax.vlines(x, y, fitted, color=col["light"], lw=0.5)
+ax.scatter(x, y, s=16, color=col["blue"], alpha=0.8)
+ax.plot(x[order], fitted[order], color=col["orange"], lw=2)
+ax.set(xlabel="Women aged 25-64 with tertiary education (%)", ylabel="Total fertility rate")
+plt.show()
+```
+
+:::
+
+Three words to remember:
+
+- The **slope** (or *coefficient*) says how much the line rises when we move one step to the right. Here it is `r sprintf("%.3f", coef(m_2010)[["tertiary_f"]])`: comparing two regions that differ by 10 percentage points in female higher education, the more educated one has on average `r sprintf("%.2f", 10 * coef(m_2010)[["tertiary_f"]])` more children per woman.
+- A **residual** is the part of a region's fertility that the line does not explain. The line is chosen to make the (squared) residuals as small as possible in total.
+- The **standard error** says how much the slope would typically bounce around because of chance.
+
+Written as an equation, for region $r$:
+
+$$\text{TFR}_r = \alpha + \beta\,\text{Education}_r + \varepsilon_r$$
+
+where $\alpha$ is the height of the line at zero, $\beta$ is the slope, and $\varepsilon_r$ is the residual.
+
+So more educated regions have *higher* fertility? That is the opposite of what the opportunity-cost story predicts. Before we throw away the theory, we should ask what this line is really comparing.
+
+## The problem: comparing apples and oranges
+
+The line above compares, for example, Stockholm with Campania. These regions differ in education, but also in childcare, housing, religion, labour markets and gender norms. If one of those differences affects both education and fertility, the line picks it up and we wrongly credit education. This is called **omitted variable bias**, and the omitted variable is a **confounder**.
+
+The best-known solution is to add the confounder to the regression as a *control variable*. But we cannot measure everything. We will never find a perfect variable for "gender norms in Campania".
+
+Fixed effects offer a way out that does not need the variable to be measured. The idea: **if a confounder does not change over time, then compare each region only with itself.**
+
+## Fixed effects in a toy example
+
+Let us first look at made-up data, where we know the truth. There are three regions, each observed in eight years. Within *every* region, more education goes with *less* fertility. But region C, for whatever unobserved reason, has both high education and high fertility.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+set.seed(3)
+toy <- tibble(
+  region    = rep(c("A", "B", "C"), each = 8),
+  year      = rep(1:8, times = 3),
+  start     = rep(c(12, 22, 32), each = 8),      # C starts with more education ...
+  level     = rep(c(1.45, 1.80, 2.15), each = 8), # ... and has more children anyway
+  education = start + 1.2 * year + rnorm(24, 0, 0.8),
+  fertility = level - 0.03 * (education - start) + rnorm(24, 0, 0.02)
+)
+
+pooled <- feols(fertility ~ education, data = toy)
+within <- feols(fertility ~ education | region, data = toy)
+
+c(pooled = coef(pooled)[["education"]], within = coef(within)[["education"]])
+```
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 3.8
+#| fig-cap: "Simulated data. Left: one line for all dots. Right: the same dots, but every region gets its own line height."
+labels <- toy |> group_by(region) |> slice_max(education, n = 1)
+bind_rows(
+  toy |> mutate(panel = "Pooled: one line for everybody", fit = fitted(pooled), g = "all"),
+  toy |> mutate(panel = "Fixed effects: compare within regions", fit = fitted(within), g = region)
+) |>
+  mutate(panel = fct_inorder(panel)) |>
+  ggplot(aes(education, fertility)) +
+  geom_point(aes(colour = region), size = 2.2) +
+  geom_line(aes(y = fit, group = g), colour = col$ink, linewidth = 0.9) +
+  geom_text(data = labels, aes(label = region), nudge_x = 1.6, fontface = "bold", colour = col$ink) +
+  facet_wrap(~panel) +
+  scale_colour_manual(values = c(col$blue, col$orange, col$aqua), guide = "none") +
+  labs(x = "Education (%)", y = "Fertility", caption = "Simulated data")
+```
+
+## Python
+
+```{python}
+rng = np.random.default_rng(3)
+toy = pd.DataFrame({
+    "region": np.repeat(["A", "B", "C"], 8),
+    "year": np.tile(np.arange(1, 9), 3),
+    "start": np.repeat([12, 22, 32], 8),          # C starts with more education ...
+    "level": np.repeat([1.45, 1.80, 2.15], 8),    # ... and has more children anyway
+})
+toy["education"] = toy["start"] + 1.2 * toy["year"] + rng.normal(0, 0.8, 24)
+toy["fertility"] = toy["level"] - 0.03 * (toy["education"] - toy["start"]) + rng.normal(0, 0.02, 24)
+
+pooled = pf.feols("fertility ~ education", data=toy)
+within = pf.feols("fertility ~ education | region", data=toy)
+
+{"pooled": round(float(pooled.coef()["education"]), 4),
+ "within": round(float(within.coef()["education"]), 4)}
+```
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "Simulated data. Left: one line for all dots. Right: the same dots, but every region gets its own line height."
+toy["fit_pooled"], toy["fit_within"] = pooled.predict(), within.predict()
+colours = dict(A=col["blue"], B=col["orange"], C=col["aqua"])
+
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.8), sharey=True)
+for ax, title in zip(axes, ["Pooled: one line for everybody", "Fixed effects: compare within regions"]):
+    for r, g in toy.groupby("region"):
+        ax.scatter(g["education"], g["fertility"], color=colours[r], s=28)
+        ax.text(g["education"].max() + 0.9, g["fertility"].iloc[-1], r, weight="bold", color=col["ink"])
+        if ax is axes[1]:
+            g = g.sort_values("education")
+            ax.plot(g["education"], g["fit_within"], color=col["ink"], lw=1.6)
+    ax.set(title=title, xlabel="Education (%)")
+s = toy.sort_values("education")
+axes[0].plot(s["education"], s["fit_pooled"], color=col["ink"], lw=1.6)
+axes[0].set_ylabel("Fertility (simulated)")
+plt.show()
+```
+
+:::
+
+The pooled line slopes **up**, although in every single region the relationship slopes **down**. The pooled line is not a coding error. It answers a different question: "do regions with more education have more children?" The fixed-effects line answers: "when education *in a region* goes up, what happens to fertility *in that region*?"
+
+In the code, the only difference is the part after the vertical bar: `| region` means "give each region its own line height". That height is called the **region fixed effect**. It soaks up everything about a region that stays the same: geography, history, language, religion, long-standing norms, and all the things you did not think of.
+
+### What happens under the hood: subtract the average
+
+How does the computer compare a region with itself? It does something surprisingly simple. For every region it calculates the average education and the average fertility over the years, and subtracts them. What is left tells you whether a region had *more or less than its own usual level* in that year. This is called **demeaning**.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+toy <- toy |>
+  group_by(region) |>
+  mutate(education_dm = education - mean(education),
+         fertility_dm = fertility - mean(fertility)) |>
+  ungroup()
+
+c(fixed_effects = coef(within)[["education"]],
+  by_hand       = coef(feols(fertility_dm ~ education_dm, data = toy))[["education_dm"]])
+```
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 3.6
+#| fig-cap: "Simulated data. Subtracting each region's own average slides the three clouds on top of each other."
+steps <- c("1. Raw data", "2. Minus average education", "3. Minus average fertility")
+toy_long <- bind_rows(
+  toy |> transmute(region, step = steps[1], x = education, y = fertility),
+  toy |> transmute(region, step = steps[2], x = education_dm, y = fertility),
+  toy |> transmute(region, step = steps[3], x = education_dm, y = fertility_dm)
+)
+ggplot(toy_long, aes(x, y)) +
+  geom_point(aes(colour = region), size = 2) +
+  geom_smooth(data = filter(toy_long, step == steps[3]), method = "lm", se = FALSE,
+              formula = y ~ x, colour = col$ink, linewidth = 0.9) +
+  facet_wrap(~step, scales = "free") +
+  scale_colour_manual("Region", values = c(col$blue, col$orange, col$aqua)) +
+  labs(x = "Education", y = "Fertility", caption = "Simulated data")
+```
+
+## Python
+
+```{python}
+by_region = toy.groupby("region")
+toy["education_dm"] = toy["education"] - by_region["education"].transform("mean")
+toy["fertility_dm"] = toy["fertility"] - by_region["fertility"].transform("mean")
+
+by_hand = pf.feols("fertility_dm ~ education_dm", data=toy)
+{"fixed_effects": round(float(within.coef()["education"]), 4),
+ "by_hand": round(float(by_hand.coef()["education_dm"]), 4)}
+```
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "Simulated data. Subtracting each region's own average slides the three clouds on top of each other."
+steps = [("education", "fertility", "1. Raw data"),
+         ("education_dm", "fertility", "2. Minus average education"),
+         ("education_dm", "fertility_dm", "3. Minus average fertility")]
+fig, axes = plt.subplots(1, 3, figsize=(7.2, 3.6))
+for ax, (xv, yv, title) in zip(axes, steps):
+    for r, g in toy.groupby("region"):
+        ax.scatter(g[xv], g[yv], color=colours[r], s=24, label=f"Region {r}")
+    ax.set(title=title, xlabel="Education")
+xs = np.array([toy["education_dm"].min(), toy["education_dm"].max()])
+axes[2].plot(xs, by_hand.coef()["education_dm"] * xs, color=col["ink"], lw=1.6)
+axes[0].set_ylabel("Fertility (simulated)")
+axes[0].legend(loc="upper left", fontsize=8, handletextpad=0.1)
+plt.show()
+```
+
+:::
+
+The two numbers are identical: a fixed-effects regression *is* a regression on demeaned data. In step 3 the differences between regions are gone, and only the movements within regions are left.
+
+## Back to the real data
+
+Now apply the same idea to the European regions. First, look at what the raw data of a few regions look like.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 3.8
+#| fig-cap: "Six regions over time (blue) against all other EU regions (grey)."
+show <- c(NL32 = "Noord-Holland", SE11 = "Stockholm", ITF3 = "Campania",
+          FI1B = "Helsinki", ES30 = "Madrid", CZ01 = "Prague")
+some <- panel |> filter(geo %in% names(show)) |>
+  mutate(name = factor(show[geo], levels = show))
+ggplot(some, aes(year, tfr)) +
+  geom_line(data = select(panel, geo, year, tfr), aes(group = geo), colour = col$light,
+            linewidth = 0.15, alpha = 0.6) +
+  geom_line(colour = col$blue, linewidth = 1) +
+  facet_wrap(~name, nrow = 2) +
+  scale_x_continuous(breaks = c(2005, 2015)) +
+  labs(x = NULL, y = "Total fertility rate")
+```
+
+## Python
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "Six regions over time (blue) against all other EU regions (grey)."
+show = {"NL32": "Noord-Holland", "SE11": "Stockholm", "ITF3": "Campania",
+        "FI1B": "Helsinki", "ES30": "Madrid", "CZ01": "Prague"}
+wide = panel.pivot(index="year", columns="geo", values="tfr")
+fig, axes = plt.subplots(2, 3, figsize=(7.2, 3.8), sharex=True, sharey=True)
+for ax, (code, name) in zip(axes.flat, show.items()):
+    ax.plot(wide.index, wide.to_numpy(), color=col["light"], lw=0.25, alpha=0.6)
+    if code in wide: ax.plot(wide.index, wide[code], color=col["blue"], lw=2)
+    ax.set(title=name, xticks=[2005, 2015])
+fig.supylabel("Total fertility rate", color=col["grey"], fontsize=10.5)
+plt.show()
+```
+
+:::
+
+Two things stand out. Regions have their own **level**: Stockholm is nearly always above Madrid. And regions share **common movements**: fertility rose in most regions until about 2010, and fell almost everywhere after 2021.
+
+Region fixed effects remove the first. **Year fixed effects** remove the second. They work in exactly the same way: subtract the average of all regions in that year. They absorb everything that hits all regions at once, such as the financial crisis, the pandemic, or a change in European statistical definitions.
+
+Using both is called **two-way fixed effects**:
+
+$$\text{TFR}_{rt} = \beta\,\text{Education}_{rt} + \alpha_r + \gamma_t + \varepsilon_{rt}$$
+
+The indices now say that we observe region $r$ in year $t$. $\alpha_r$ is one number per region, and $\gamma_t$ is one number per year.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+m1 <- feols(tfr ~ tertiary_f,              data = panel, cluster = ~geo)
+m2 <- feols(tfr ~ tertiary_f | year,       data = panel, cluster = ~geo)
+m3 <- feols(tfr ~ tertiary_f | geo,        data = panel, cluster = ~geo)
+m4 <- feols(tfr ~ tertiary_f | geo + year, data = panel, cluster = ~geo)
+
+etable(m1, m2, m3, m4, fitstat = ~ n)
+```
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 3
+#| fig-cap: "The same question, four comparisons. Dots are slopes, lines are 95% confidence intervals."
+specs <- c("No fixed effects", "Year effects", "Region effects", "Region and year effects")
+map2_dfr(list(m1, m2, m3, m4), specs, \(m, s) {
+  ci <- confint(m)["tertiary_f", ]
+  tibble(spec = s, b = coef(m)[["tertiary_f"]], lo = ci[[1]], hi = ci[[2]])
+}) |>
+  mutate(spec = factor(spec, levels = rev(specs))) |>
+  ggplot(aes(b, spec)) +
+  geom_vline(xintercept = 0, colour = col$grey, linewidth = 0.4) +
+  geom_segment(aes(x = lo, xend = hi, yend = spec), colour = col$blue, linewidth = 1) +
+  geom_point(colour = col$blue, size = 3) +
+  labs(x = "Change in TFR per percentage point of female higher education", y = NULL)
+```
+
+## Python
+
+```{python}
+cl = {"CRV1": "geo"}
+m1 = pf.feols("tfr ~ tertiary_f",              data=panel, vcov=cl)
+m2 = pf.feols("tfr ~ tertiary_f | year",       data=panel, vcov=cl)
+m3 = pf.feols("tfr ~ tertiary_f | geo",        data=panel, vcov=cl)
+m4 = pf.feols("tfr ~ tertiary_f | geo + year", data=panel, vcov=cl)
+
+pf.etable([m1, m2, m3, m4], coef_fmt="b:.4f* \n (se:.4f)")
+```
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "The same question, four comparisons. Dots are slopes, lines are 95% confidence intervals."
+specs = ["No fixed effects", "Year effects", "Region effects", "Region and year effects"]
+fig, ax = plt.subplots(figsize=(7.2, 3))
+ax.axvline(0, color=col["grey"], lw=0.8)
+for i, m in enumerate([m1, m2, m3, m4]):
+    b = m.coef()["tertiary_f"]
+    lo, hi = m.confint().loc["tertiary_f"]
+    ax.plot([lo, hi], [i, i], color=col["blue"], lw=2)
+    ax.scatter(b, i, color=col["blue"], s=45, zorder=3)
+ax.set_yticks(range(4), specs)
+ax.set_xticks([-0.010, -0.005, 0, 0.005])
+ax.invert_yaxis()
+ax.set_xlabel("Change in TFR per percentage point of female higher education")
+plt.show()
+```
+
+:::
+
+The sign flips. Regions with *more* educated women have *higher* fertility (first two rows). But regions where female education rose *faster than elsewhere* saw their fertility *fall relative to elsewhere* (last row): an extra 10 percentage points goes together with about `r sprintf("%.2f", abs(10 * coef(m4)[["tertiary_f"]]))` fewer children per woman.
+
+Which row answers our question? None is "the correct one" by definition; each makes a different comparison:
+
+| Model | Who is compared with whom? | What is removed? |
+|---|---|---|
+| No fixed effects | Every region-year with every other | Nothing |
+| Year effects | Regions with each other, in the same year | Shocks common to all regions |
+| Region effects | A region with itself in other years | Everything constant about a region |
+| Region and year effects | *Changes* in a region with *changes* elsewhere | Both |
+
+The picture below shows the first and the last row. On the left are the raw data. On the right, we have taken out region and year averages, as we did in the toy example.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 3.8
+#| fig-cap: "The same 5,000+ region-years before and after removing region and year averages."
+d <- panel |> drop_na(tfr, tertiary_f)
+d <- d |> mutate(tfr_dm = resid(feols(tfr ~ 1 | geo + year, d)),
+                 edu_dm = resid(feols(tertiary_f ~ 1 | geo + year, d)))
+bind_rows(
+  d |> transmute(p = "Raw data", x = tertiary_f, y = tfr),
+  d |> transmute(p = "Region and year averages removed", x = edu_dm, y = tfr_dm)
+) |>
+  mutate(p = fct_inorder(p)) |>
+  ggplot(aes(x, y)) +
+  geom_point(colour = col$blue, size = 0.5, alpha = 0.25) +
+  geom_smooth(method = "lm", formula = y ~ x, se = FALSE, colour = col$orange, linewidth = 1) +
+  facet_wrap(~p, scales = "free") +
+  labs(x = "Female higher education (percentage points)", y = "Total fertility rate")
+```
+
+## Python
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "The same 5,000+ region-years before and after removing region and year averages."
+d = panel.dropna(subset=["tfr", "tertiary_f"]).copy()
+d["tfr_dm"] = pf.feols("tfr ~ 1 | geo + year", data=d).resid()
+d["edu_dm"] = pf.feols("tertiary_f ~ 1 | geo + year", data=d).resid()
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.8))
+for ax, xv, yv, title in [(axes[0], "tertiary_f", "tfr", "Raw data"),
+                          (axes[1], "edu_dm", "tfr_dm", "Region and year averages removed")]:
+    ax.scatter(d[xv], d[yv], s=2, color=col["blue"], alpha=0.25)
+    slope, const = np.polyfit(d[xv], d[yv], 1)
+    xs = np.array([d[xv].min(), d[xv].max()])
+    ax.plot(xs, const + slope * xs, color=col["orange"], lw=2)
+    ax.set(title=title, xlabel="Female higher education (pp)")
+axes[0].set_ylabel("Total fertility rate")
+plt.show()
+```
+
+:::
+
+## How much of your data is left?
+
+Look at the horizontal axis in the right-hand picture: it is much narrower. Fixed effects throw information away on purpose. It is good practice to check how much is left, because a slope can only be learned from the movement that remains.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+left_over <- function(fe) {
+  r <- feols(as.formula(paste("tertiary_f ~ 1", fe)), data = d)
+  var(resid(r)) / var(d$tertiary_f)
+}
+left <- c("Raw data"                = 1,
+          "Region effects"          = left_over("| geo"),
+          "Region and year effects" = left_over("| geo + year"))
+round(100 * left, 1)
+```
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 2.2
+#| fig-cap: "Share of the variation in female higher education that is left to learn from."
+enframe(left) |>
+  mutate(name = fct_rev(fct_inorder(name))) |>
+  ggplot(aes(100 * value, name)) +
+  geom_col(fill = col$blue, width = 0.55) +
+  geom_text(aes(label = paste0(round(100 * value), "%")), hjust = -0.2, colour = col$ink) +
+  scale_x_continuous(limits = c(0, 108), breaks = c(0, 50, 100)) +
+  labs(x = "% of variance left", y = NULL)
+```
+
+## Python
+
+```{python}
+def left_over(fe):
+    r = pf.feols(f"tertiary_f ~ 1 {fe}", data=d).resid()
+    return r.var() / d["tertiary_f"].var(ddof=0)
+
+left = {"Raw data": 1.0,
+        "Region effects": left_over("| geo"),
+        "Region and year effects": left_over("| geo + year")}
+{k: round(100 * float(v), 1) for k, v in left.items()}
+```
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "Share of the variation in female higher education that is left to learn from."
+fig, ax = plt.subplots(figsize=(7.2, 2.2))
+share = [100 * v for v in left.values()]
+bars = ax.barh(list(left), share, height=0.55, color=col["blue"])
+ax.bar_label(bars, labels=[f"{s:.0f}%" for s in share], padding=4, color=col["ink"])
+ax.invert_yaxis()
+ax.grid(axis="y", visible=False)
+ax.set(xlim=(0, 108), xticks=[0, 50, 100], xlabel="% of variance left")
+plt.show()
+```
+
+:::
+
+Only about `r round(100 * left[[3]])`% of the variation survives. There are three practical consequences.
+
+1. **Things that never change drop out.** Whether a region lies on the coast, was part of the Roman Empire, or speaks a Romance language does not vary over time. With region fixed effects you cannot estimate the effect of such variables. If you do try, the software removes the variable or returns nonsense.
+2. **Slow variables are hard.** If your variable hardly moves within regions, estimates become imprecise, and measurement error matters more.
+3. **Describe effects in realistic steps.** After removing region and year averages, a typical movement in education is about `r round(sd(d$edu_dm), 1)` percentage points, not 10 or 20. Do not describe an effect for a change that almost never happens in your data.
+
+What if you *are* interested in something that never changes, such as language or historical kinship? Then you cannot use region fixed effects, but you can still use **country fixed effects**: compare regions within the same country. The [spatial data notebook](02_spatial_data.qmd) works with this kind of variable.
+
+## Standard errors: why we cluster
+
+You may have noticed `cluster = ~geo` in the code. Here is why it matters.
+
+Our panel has more than 5,000 rows, but not 5,000 independent pieces of information. If fertility in Noord-Holland was unusually high in 2015, it was probably also high in 2016. An ordinary standard error treats those as two separate confirmations, and becomes far too optimistic. **Clustering by region** tells the software that rows from the same region belong together.
+
+You can see the problem with an experiment. We invent a policy that does not exist: we give it to a random half of the regions, starting in a random year. Its true effect is zero. We do this 300 times and count how often the regression claims a "significant" effect at the 5% level. A correct method should be wrong about 5% of the time.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+#| cache: false
+set.seed(1)
+fake_policy <- function(i) {
+  start <- tibble(geo = unique(d$geo)) |>
+    mutate(start = if_else(runif(n()) < 0.5, sample(2004:2020, n(), replace = TRUE), Inf))
+  m <- d |> left_join(start, by = "geo") |>
+    mutate(fake = as.numeric(year >= start)) |>
+    feols(tfr ~ fake | geo + year, data = _)
+  tibble(ordinary  = pvalue(m, vcov = "iid")[["fake"]],
+         clustered = pvalue(m, vcov = ~geo)[["fake"]])
+}
+fake <- map_dfr(1:300, fake_policy)
+
+colMeans(fake < 0.05)
+```
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 2.4
+#| fig-cap: "How often a policy that does not exist gets a 'significant' effect in 300 simulations."
+tibble(se = c("Ordinary standard errors", "Clustered by region"),
+       share = 100 * c(mean(fake$ordinary < 0.05), mean(fake$clustered < 0.05))) |>
+  mutate(se = fct_rev(fct_inorder(se))) |>
+  ggplot(aes(share, se)) +
+  geom_col(fill = col$blue, width = 0.5) +
+  geom_text(aes(label = paste0(round(share), "%")), hjust = -0.2, colour = col$ink) +
+  geom_vline(xintercept = 5, colour = col$orange, linewidth = 0.9) +
+  annotate("text", x = 6.5, y = 2.48, label = "5%: what it should be", hjust = 0, size = 3.3, colour = col$ink) +
+  scale_x_continuous(limits = c(0, 100)) +
+  labs(x = "% of fake policies found 'significant'", y = NULL, caption = "Simulated policies, real fertility data")
+```
+
+## Python
+
+```{python}
+rng = np.random.default_rng(1)
+regions = d["geo"].unique()
+
+def fake_policy():
+    start = pd.Series(np.where(rng.random(len(regions)) < 0.5,
+                               rng.integers(2004, 2021, len(regions)), 9999), index=regions)
+    data = d.assign(fake=(d["year"] >= d["geo"].map(start)).astype(float))
+    m = pf.feols("tfr ~ fake | geo + year", data=data, vcov="iid")
+    ordinary = m.pvalue()["fake"]
+    clustered = m.vcov({"CRV1": "geo"}).pvalue()["fake"]
+    return ordinary, clustered
+
+fake = pd.DataFrame([fake_policy() for _ in range(300)], columns=["ordinary", "clustered"])
+(fake < 0.05).mean().round(3)
+```
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "How often a policy that does not exist gets a 'significant' effect in 300 simulations."
+share = 100 * (fake < 0.05).mean()
+fig, ax = plt.subplots(figsize=(7.2, 2.4))
+bars = ax.barh(["Ordinary standard errors", "Clustered by region"], share, height=0.5, color=col["blue"])
+ax.bar_label(bars, labels=[f"{s:.0f}%" for s in share], padding=6, color=col["ink"])
+ax.axvline(5, color=col["orange"], lw=2)
+ax.text(6.5, -0.42, "5%: what it should be", fontsize=9, color=col["ink"])
+ax.invert_yaxis()
+ax.grid(axis="y", visible=False)
+ax.set(xlim=(0, 100), xlabel="% of fake policies found 'significant' (simulated policies, real fertility data)")
+plt.show()
+```
+
+:::
+
+With ordinary standard errors, a policy that does not exist looks "significant" about half of the time. Clustering brings this close to the 5% it should be.
+
+**Rule of thumb:** cluster at the level at which your variable of interest is decided. If you study a national family policy, all regions in a country get it together, so cluster by country. Clustering needs a reasonable number of groups; with fewer than about 30, be careful and say so in your paper.
+
+## What fixed effects do not solve
+
+A two-way fixed effects slope is not automatically a causal effect. Three problems remain.
+
+**1. Confounders that change over time.** Region effects only remove what is *constant*. If a region's economy booms, both education (through migration) and fertility may change. You can add such variables as controls, or make the comparison stricter. A popular stricter option is to give each country its own year effects (`country^year` in R, `country:year` in Python), so that regions are compared only with other regions *in the same country and year*. This removes national policies, national recessions and national trends.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+m5 <- feols(tfr ~ tertiary_f + log(gdp_pps) + unemp | geo + year,         data = panel, cluster = ~geo)
+m6 <- feols(tfr ~ tertiary_f                        | geo + country^year, data = panel, cluster = ~geo)
+
+etable(m4, m5, m6, fitstat = ~ n)
+```
+
+## Python
+
+```{python}
+panel["log_gdp"] = np.log(panel["gdp_pps"])
+m5 = pf.feols("tfr ~ tertiary_f + log_gdp + unemp | geo + year",         data=panel, vcov=cl)
+m6 = pf.feols("tfr ~ tertiary_f                   | geo + country:year", data=panel, vcov=cl)
+
+pf.etable([m4, m5, m6], coef_fmt="b:.4f* \n (se:.4f)")
+```
+
+:::
+
+Adding income and unemployment hardly changes the slope. But within countries, the negative relationship **disappears**: the slope is now `r sprintf("%.4f", coef(m6)[["tertiary_f"]])` with a standard error of `r sprintf("%.4f", se(m6)[["tertiary_f"]])`. So the negative slope in the previous section came from differences *between countries* over time: countries where female education grew quickly saw fertility fall relative to others. That could be because of education, but also because of anything else that changed in those countries. An honest paper reports this.
+
+**2. Reverse causality.** Maybe women stay in education longer *because* they are not having children. Fixed effects do not tell you which way the arrow points.
+
+**3. Bad controls.** Do not control for something that is itself a *result* of your variable. If education lowers fertility because educated women marry later, then controlling for age at marriage removes part of the effect you want to measure.
+
+To get closer to causality, economists look for a change that came from outside, such as a reform that affected some regions but not others. This is the idea behind **difference-in-differences**, which is usually estimated with the same two-way fixed effects regression. If the reform starts in different years in different places, read @baker2026difference or the relevant chapter of [The Effect](https://theeffectbook.net/) before you begin.
+
+## Exporting your results to Word
+
+The tables above are meant for you. For your paper, export the models to a Word table with readable names. The shortest version that gives a proper journal-style table is:
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+#| eval: false
+library(modelsummary)
+library(flextable)
+
+modelsummary(
+  list("(1)" = m1, "(2)" = m4, "(3)" = m5, "(4)" = m6),
+  coef_map = c("tertiary_f"   = "Women with higher education (%)",
+               "log(gdp_pps)" = "GDP per capita (log)",
+               "unemp"        = "Unemployment rate (%)"),
+  gof_map  = c("nobs", "FE: geo", "FE: year", "FE: country^year"),
+  fmt      = 4,
+  notes    = "Outcome: total fertility rate. Standard errors clustered by region in brackets.",
+  output   = "flextable"
+) |>
+  autofit() |>
+  save_as_docx(path = "table1.docx")
+```
+
+## Python
+
+```{python}
+#| eval: false
+pf.etable(
+    [m1, m4, m5, m6],
+    type="docx",
+    file_name="table1.docx",
+    drop="Intercept",
+    labels={"tfr": "Total fertility rate",
+            "tertiary_f": "Women with higher education (%)",
+            "log_gdp": "GDP per capita (log)",
+            "unemp": "Unemployment rate (%)"},
+    coef_fmt="b:.4f* \n (se:.4f)",
+    caption="Female higher education and fertility",
+)
+```
+
+:::
+
+The [notebook on regression tables](04_regression_tables.qmd#step-5-exporting-to-word) explains this step by step: fonts, notes, headers, and how to update a table in a paper you are already writing.
+
+## Checklist for your own paper
+
+- [ ] Can I say in one sentence *who is compared with whom*?
+- [ ] Did I show results without and with fixed effects, and explain why they differ?
+- [ ] Does my variable still move after adding the fixed effects?
+- [ ] Are standard errors clustered at the level at which my variable is decided?
+- [ ] Which confounders that change over time are left? Do I mention them?
+- [ ] Do I describe the size of the effect for a realistic change?
+- [ ] Do I write "is associated with" unless I have a good reason to write "causes"?
+
+## Exercises
+
+1. Replace `tertiary_f` by `unemp` and repeat the four models. Does the sign change? How do you interpret the last one?
+2. Estimate the two-way model for the years up to 2012 and after 2012 separately. Is the relationship stable?
+3. Cluster by `country` instead of `geo` in model `m4`. What happens to the slope, and what happens to the standard error?
+4. Try to add a variable that never changes over time to a model with region effects. What does the software do?
+
+The next notebook turns these models into a table you can put in your paper: [Regression tables](04_regression_tables.qmd).

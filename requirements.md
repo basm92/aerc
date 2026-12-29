@@ -1,55 +1,37 @@
-# R Package Requirements
+# What do I need to install?
 
-All packages used across slides, notebooks, and scripts in this repository.
+Choose **R or Python**. You do not need both, unless you want to build the website.
 
-## CRAN Packages
+## R
+
+Install [R](https://cran.r-project.org) (4.3 or newer) and an editor such as [Positron](https://positron.posit.co) or [RStudio](https://posit.co/download/rstudio-desktop/). Then run once:
 
 ```r
 install.packages(c(
-  "archive",
-  "cbsodataR",
-  "climate",
-  "dplyr",
-  "fixest",
-  "geodata",
-  "giscoR",
-  "gstat",
-  "here",
-  "igraph",
-  "igraphdata",
-  "janitor",
-  "kableExtra",
-  "lubridate",
-  "Matrix",
-  "modelsummary",
-  "nngeo",
-  "osmdata",
-  "pacman",
-  "patchwork",
-  "rdrobust",
-  "rnaturalearth",
-  "rnaturalearthdata",
-  "sf",
-  "spdep",
-  "stars",
-  "terra",
-  "tidyverse",
-  "tinytable"
+  "tidyverse",                                      # working with data, figures
+  "jsonlite", "WDI", "eurostat", "countrycode",     # notebook 1: getting data
+  "sf", "terra", "exactextractr", "giscoR", "patchwork",  # notebook 2: spatial data
+  "fixest",                                         # notebook 3: regression
+  "modelsummary", "tinytable", "flextable"          # notebook 4: tables (flextable: export to Word)
 ))
 ```
 
-## Bioconductor Packages
+## Python
 
-```r
-if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
-BiocManager::install("rhdf5")
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/). Open a terminal in the folder of the repository and run:
+
+```bash
+uv sync
 ```
 
-## GitHub Packages
+This installs the right version of Python and all packages, in a folder called `.venv`. Choose this environment as the interpreter in Positron or VS Code.
+
+## Building the website
+
+You need [Quarto](https://quarto.org/docs/get-started/), R *and* Python as described above, and three more R packages:
 
 ```r
-# install.packages("remotes")
-remotes::install_github("sfsheath/cawd")      # Historical boundary data (Roman Empire)
-remotes::install_github("floswald/GAEZr")     # GAEZ raster data
-remotes::install_github("basm92/spatInfer")   # Spatial inference
+install.packages(c("knitr", "reticulate", "ragg"))
 ```
+
+On Windows, change the line in the file `_environment` to `RETICULATE_PYTHON=.venv/Scripts/python.exe`.

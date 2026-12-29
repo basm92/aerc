@@ -1,0 +1,1292 @@
+id,society,lon,lat,glottocode,year,plough,descent,marriage,marriage_payment
+Aa1,!Kung,21.0,-20.0,juho1239,1950,Absent,Bilateral,Limited polygyny,Bride-service
+Ab1,Herero,16.0,-21.0,here1253,1900,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad31,Duruma,39.0,-4.0,duru1249,1910,,Duolateral,Limited polygyny,Bride-wealth
+Ad32,Giriama,40.0,-3.0,giry1241,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad33,Pokomo,40.0,-1.0,poko1261,1900,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Na3,Copper Inuit,-110.0,69.0,copp1244,1920,Absent,Bilateral,Monogamous,Bride-service
+Na22,Iglulik Inuit,-82.0,70.0,west2618,1920,Absent,Bilateral,Limited polygyny,Insignificant
+Na1,Nabesna,-141.0,63.0,uppe1437,1930,Absent,Matrilineal,Monogamous,Token bride-wealth
+Na10,Chugach,-146.49,60.72,chug1254,1930,Absent,Bilateral,,Insignificant
+Na11,Sivokakmeit,-170.3,63.34,cent2128,1920,Absent,Mixed,Monogamous,Bride-service
+Na12,Nunamiut,-152.0,68.0,nort2944,1950,Absent,Bilateral,Limited polygyny,Bride-service
+Ad34,Kamba,38.0,-2.0,kamb1297,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Na13,Nunatsiarmiut,-64.63,65.24,baff1240,1880,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-service
+Na14,Inughuit (Northern Greenland),-70.0,78.0,pola1254,1880,Absent,Bilateral,Limited polygyny,Insignificant
+Na15,Tlicho,-117.0,63.0,dogr1252,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Na16,Délįne,-119.0,65.0,nort2942,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Na17,DeneTha,-120.0,61.0,sout2959,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-service
+Na19,Dakelh,-124.0,54.0,carr1249,1880,Absent,Matrilineal,"Polygyny, sororal cohabit",Bride-wealth
+Na2,Tareumiut,-157.0,71.0,nort2944,1880,Absent,Bilateral,"Polygyny, non-sororal cohabit",Insignificant
+Na20,Kutchin,-135.0,66.0,gwic1235,1880,Absent,Matrilineal,Limited polygyny,Insignificant
+Na21,Caribou Inuit,-96.0,63.0,cari1277,1900,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Na23,Labrador Inuit,-65.0,58.0,labr1244,1890,Absent,Bilateral,Limited polygyny,Bride-wealth
+Ad35,Meru,35.0,0.0,meru1245,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Na24,Tasiilaq,-37.0,66.0,tunu1234,1880,Absent,Bilateral,Limited polygyny,Insignificant
+Na25,Kalaallit (West Greenland),-51.22,68.66,kala1399,1910,Absent,Bilateral,Monogamous,Insignificant
+Na26,Dena'ina,-144.0,62.0,tana1289,1870,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Bride-service
+Na27,Tahltan,-131.0,58.0,tahl1239,1870,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Na28,Sekani,-123.0,56.0,seka1250,1880,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-service
+Na29,Beaver,-117.0,58.0,beav1236,1850,Absent,Bilateral,Limited polygyny,Insignificant
+Na30,Dene,-105.0,60.0,chip1261,1880,Absent,Bilateral,Limited polygyny,Insignificant
+Na31,Eastern Cree,-85.0,51.0,sout2978,1850,Absent,Bilateral,Limited polygyny,Insignificant
+Na32,Montagnais,-72.0,48.0,mont1268,1880,Absent,Bilateral,Limited polygyny,Bride-service
+Na33,Northern Saulteaux,-98.0,52.0,alba1270,1870,Absent,Patrilineal,Limited polygyny,Insignificant
+Ad36,Pare,38.0,-4.0,asut1235,1890,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Na34,Pekangekum,-94.0,52.0,lacs1238,1940,Absent,Mixed,Limited polygyny,Insignificant
+Na35,Nipigon,-88.0,50.0,cent2136,1800,Absent,Patrilineal,Limited polygyny,Insignificant
+Na36,Minnesota Ojibwa,-96.0,49.0,redl1238,1860,Absent,Patrilineal,Limited polygyny,Insignificant
+Na37,Rainy River Ojibwe,-92.0,49.0,rain1239,1880,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Na38,Katikitegon,-92.0,46.0,uppe1274,1800,Absent,Patrilineal,Limited polygyny,Insignificant
+Na39,Eastern Ojibwa,-85.0,46.0,east2542,1870,Absent,Patrilineal,Limited polygyny,Bride-service
+Na4,Kaska,-128.0,59.0,kask1239,1920,Absent,Matrilineal,Monogamous,Bride-service
+Na40,Ottawa,-82.0,46.0,otta1242,1650,Absent,Patrilineal,Limited polygyny,
+Na41,Mi'kmaq,-65.0,47.0,mikm1235,1700,Absent,Bilateral,Limited polygyny,Bride-service
+Na42,Potawatomi,-85.0,44.0,pota1247,1760,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Insignificant
+Ad37,Teita,39.0,-4.0,tait1250,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Na43,Netsilik,-96.0,69.0,nets1241,1920,Absent,Bilateral,Limited polygyny,Insignificant
+Na44,Nunavimmiut,-76.0,62.0,queb1248,1910,Absent,Bilateral,Limited polygyny,Insignificant
+Na45,Mistissini Cree,-72.66,51.75,sout2978,1900,Absent,Bilateral,Limited polygyny,Insignificant
+Na5,Naskapi,-70.0,58.0,nask1242,1890,Absent,Bilateral,Limited polygyny,Insignificant
+Na6,Nunivak,-166.0,60.0,kusk1241,1930,Absent,Quasi-lineages,Limited polygyny,Insignificant
+Na7,Attawapiskat Cree,-83.0,53.0,swam1239,1900,Absent,Quasi-lineages,Limited polygyny,Bride-service
+Na8,Deg Xit'an,-160.0,62.0,dege1248,1880,Absent,Bilateral,Limited polygyny,Insignificant
+Na9,Aleut,-166.79,53.86,east2533,1830,Absent,Quasi-lineages,"Polygyny, non-sororal cohabit",Bride-service
+Nb1,Haida,-132.0,54.0,nort2938,1890,Absent,Matrilineal,Limited polygyny,Bride-service
+Nb10,Alkatcho,-126.0,53.0,sout2958,1865,Absent,Ambilineal,"Polygyny, non-sororal cohabit",Bride-service
+Ad38,Kara,33.0,-2.0,kara1481,1910,Absent,Patrilineal,Limited polygyny,Token bride-wealth
+Nb11,Nuu chah nulth,-125.85,49.16,nuuc1236,1880,Absent,Bilateral,Limited polygyny,Gift exchange
+Nb12,Klahoose,-125.0,51.0,slia1241,1880,Absent,Bilateral,"Polygyny, non-sororal cohabit",Gift exchange
+Nb13,Squamish,-123.0,50.0,squa1248,1880,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb14,Comox,-124.97,49.72,isla1276,1880,Absent,Ambilineal,"Polygyny, non-sororal cohabit",Gift exchange
+Nb15,Lummi,-123.27,48.84,lumm1243,1880,Absent,Bilateral,"Polygyny, non-sororal cohabit",Gift exchange
+Nb16,Klallam,-123.0,48.0,clal1241,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Gift exchange
+Nb17,Puyallup,-122.0,47.0,sout2965,1870,Absent,Bilateral,"Polygyny, non-sororal cohabit",Gift exchange
+Nb18,Quileute,-124.59,47.91,quil1240,1880,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb19,Lower Chinook,-123.77,45.99,chin1286,1850,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb2,Twana,-123.0,48.0,twan1247,1850,Absent,Bilateral,Limited polygyny,Gift exchange
+Ad39,Sonjo,36.0,-3.0,temi1247,1950,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Nb20,Tillamook,-123.72,44.75,till1254,1870,Absent,Bilateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nb21,Coos,-124.0,43.0,coos1249,1860,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb22,Tlingit,-133.92,58.12,tlin1245,1880,Absent,Matrilineal,Limited polygyny,Gift exchange
+Nb23,Heiltsuk,-128.0,52.0,bell1263,1880,Absent,Ambilineal,Limited polygyny,Gift exchange
+Nb24,Makah,-124.62,48.33,maka1318,1860,Absent,Ambilineal,Limited polygyny,Gift exchange
+Nb25,Quinault,-124.16,47.42,quin1251,1860,Absent,Bilateral,Limited polygyny,Token bride-wealth
+Nb26,Cowichan,-122.73,49.01,cowi1241,1880,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb27,Stó:lō,-122.0,49.0,chil1281,1880,Absent,Bilateral,"Polygyny, non-sororal cohabit",Gift exchange
+Nb28,Alsea,-124.0,44.0,alse1251,1860,Absent,Bilateral,Limited polygyny,Bride-wealth
+Nb29,Siuslaw,-124.0,44.0,sius1254,1860,Absent,Bilateral,Limited polygyny,Bride-wealth
+Ad4,Kikuyu,37.0,-1.0,kiku1240,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nb3,Kwakwaka'wakw,-127.49,51.0,kwak1269,1890,Absent,Ambilineal,Limited polygyny,Gift exchange
+Nb30,Takelma,-123.0,42.0,take1257,1860,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb31,Tututni,-124.0,42.0,tutu1242,1870,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb32,Shasta,-122.0,41.0,shas1239,1860,Absent,Bilateral,Limited polygyny,Bride-wealth
+Nb33,Chimariko,-123.0,41.0,chim1301,1860,Absent,Bilateral,Limited polygyny,Bride-wealth
+Nb34,Karuk,-123.0,42.0,karo1304,1860,Absent,Bilateral,Limited polygyny,Bride-wealth
+Nb35,Hupa,-123.0,41.0,hupa1239,1860,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb36,Wiyot,-123.55,39.81,wiyo1248,1860,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb37,Lassik,-123.0,40.0,wail1244,1860,Absent,Bilateral,Limited polygyny,Bride-wealth
+Nb38,Mattole-Bear River,-123.47,40.35,matt1238,1860,Absent,Bilateral,Limited polygyny,Bride-wealth
+Ab10,Pondo Xhosa,30.0,-31.0,mpon1252,1936,Not aboriginal but present,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad40,Tiriki,35.0,0.0,idak1243,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nb39,Sinkyone,-123.6,39.73,wail1244,1860,Absent,Bilateral,Limited polygyny,Bride-wealth
+Nb4,Yurok,-124.0,41.0,yuro1248,1850,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb5,Eyak,-144.85,60.34,eyak1241,1890,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Bride-service
+Nb6,Tolowa,-124.0,42.0,tolo1259,1870,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb7,Tsimshian,-130.25,54.64,nucl1649,1880,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Nb8,Haisla,-129.0,54.0,hais1244,1880,Absent,Matrilineal,,Gift exchange
+Nb9,Nuxalk,-127.0,52.0,bell1243,1880,Absent,Ambilineal,"Polygyny, non-sororal cohabit",Gift exchange
+Nc1,Nomlaki,-122.0,39.0,noml1242,1850,Absent,Patrilineal,Limited polygyny,Gift exchange
+Nc10,Achumawi,-121.0,41.0,achu1247,1860,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Nc11,Yana,-122.0,41.0,yana1271,1860,Absent,Bilateral,Limited polygyny,Bride-service
+Ad41,Vugusu,35.0,1.0,buku1249,1930,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Nc12,Maidu,-121.0,40.0,nort2952,1850,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-service
+Nc13,Nisenan,-121.0,39.0,nise1244,1850,Absent,Bilateral,Limited polygyny,Insignificant
+Nc14,Wintu,-122.0,41.0,nucl1651,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nc15,Coast Yuki,-123.77,39.34,yuki1243,1860,Absent,Bilateral,"Polygyny, non-sororal separate quarters",Insignificant
+Nc16,Huchnom,-123.0,39.0,yuki1243,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nc17,Northern Pomo,-123.0,39.0,nort2966,1860,Absent,Bilateral,"Polygyny, non-sororal cohabit",Insignificant
+Nc18,Eastern Pomo,-123.0,39.0,east2545,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nc19,Southern Pomo,-122.94,38.55,sout2984,1860,Absent,Bilateral,Monogamous,Insignificant
+Nc2,Tübalulabal,-118.0,39.0,tuba1278,1850,Absent,Bilateral,Monogamous,Bride-wealth
+Nc20,Wappo,-122.56,38.22,wapp1239,1860,Absent,Bilateral,Monogamous,Insignificant
+Ad42,Haya,32.0,-1.0,haya1250,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nc21,Lake Miwok,-123.2,38.75,lake1258,1860,Absent,Bilateral,Monogamous,Insignificant
+Nc22,Patwin,-122.0,39.0,patw1250,1850,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Nc23,Western Mono,-119.0,37.0,mono1275,1870,Absent,Patrilineal,Limited polygyny,Insignificant
+Nc24,Southern Valley Yokuts,-120.0,36.0,vall1251,1860,Absent,Patrilineal,Limited polygyny,Insignificant
+Nc25,Wukchumni,-119.0,36.0,tule1245,1860,Absent,Patrilineal,Limited polygyny,Insignificant
+Nc26,Salinan,-121.0,36.0,sali1253,1770,Absent,Patrilineal,Limited polygyny,Insignificant
+Nc27,Kawaiisu,-118.0,35.0,kawa1283,1860,Absent,Bilateral,Monogamous,Bride-wealth
+Nc28,Chumash,-119.71,34.44,cruz1243,1800,Absent,Patrilineal,Limited polygyny,Insignificant
+Nc29,Tongva,-118.0,34.0,tong1329,1770,Absent,Patrilineal,Limited polygyny,Insignificant
+Nc3,Northern Foothill Yokuts,-120.0,36.0,nort2937,1850,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Insignificant
+Ad43,Kerewe,33.0,-3.0,kere1283,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nc30,Serrano,-117.0,34.0,serr1255,1870,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Nc31,Cahuilla (Desert),-116.0,33.0,cahu1264,1870,Absent,Patrilineal,Limited polygyny,Insignificant
+Nc32,Cupeño,-117.0,33.0,cupe1243,1870,Absent,Patrilineal,Limited polygyny,Insignificant
+Nc33,Luiseño,-117.0,33.0,luis1253,1860,Absent,Patrilineal,"Polygyny, sororal cohabit",Bride-wealth
+Nc34,Kiliwa,-115.0,31.0,kili1268,1880,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Nc4,Atsugewi,-121.0,41.0,atsu1245,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Gift exchange
+Nc5,Central Sierra Miwok,-120.0,38.0,cent2140,1850,Absent,Patrilineal,"Polygyny, sororal cohabit",Insignificant
+Nc6,Kumeyaay,-116.0,32.0,kumi1248,1850,Absent,Patrilineal,"Polygyny, sororal separate quarters",Bride-wealth
+Nc7,Yuki,-123.0,40.0,yuki1243,1850,Absent,Bilateral,Limited polygyny,Gift exchange
+Nc8,Klamath,-122.0,43.0,klam1254,1860,Absent,Bilateral,Limited polygyny,Gift exchange
+Ad44,Konjo,30.0,-1.0,konz1239,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nc9,Modoc,-122.0,42.0,klam1254,1860,Absent,Bilateral,Limited polygyny,Gift exchange
+Nd1,Tenino,-121.0,45.0,teni1238,1850,Absent,Bilateral,"Polygyny, non-sororal cohabit",Gift exchange
+Nd10,Nlaka'pamux,-122.0,50.0,thom1243,1860,Absent,Bilateral,"Polygyny, non-sororal cohabit",Insignificant
+Nd11,Shuswap,-120.0,51.0,shus1248,1850,Absent,Bilateral,"Polygyny, non-sororal cohabit",Gift exchange
+Nd12,Bitterroot Salish,-113.0,46.0,kali1309,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Nd13,Kalispel,-117.0,49.0,kali1309,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Nd14,Coeur d’Alene,-117.0,48.0,coeu1236,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Nd15,Sinkaitk,-120.0,49.0,sout2963,1880,Absent,Bilateral,"Polygyny, sororal cohabit",Gift exchange
+Nd16,Wenatchi,-121.0,48.0,wena1241,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd17,Klikitat,-122.0,46.0,nucl1237,1870,Absent,Bilateral,Limited polygyny,Gift exchange
+Ad45,Nyankole,31.0,0.0,nyan1307,1920,Absent,Mixed,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nd18,Wishram,-121.0,46.0,wasc1239,1860,Absent,Bilateral,"Polygyny, non-sororal cohabit",Gift exchange
+Nd19,Umatilla,-119.0,46.0,umat1237,1860,Absent,Bilateral,Limited polygyny,Gift exchange
+Nd2,Southern Ute,-109.0,38.0,utee1244,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd20,Nez Perce,-115.0,45.0,nezp1238,1850,Absent,Bilateral,Limited polygyny,Bride-wealth
+Nd21,Tagotoka,-117.0,43.0,nort1551,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd22,Wadadokado,-119.0,43.0,nort1551,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd23,Atsakudokwa,-118.0,42.0,nort1551,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd24,Kidutokado,-120.0,42.0,nort1551,1870,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-service
+Nd25,Sawakudokwa,-118.0,41.0,nort1551,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Ad46,Soga,33.0,1.0,soga1242,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nd27,Kuyuidokado,-119.0,40.0,sout2967,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd28,Toedokado,-118.0,40.0,sout2967,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd29,Tunava (Deep Springs and Fish Lake),-118.0,37.0,mono1275,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd3,Havasupai,-112.0,36.0,hava1249,1870,Absent,Quasi-lineages,Limited polygyny,Token bride-wealth
+Nd30,Eastern Mono,-118.0,37.0,mono1275,1870,Absent,Bilateral,Limited polygyny,Token bride-wealth
+Nd31,Koso,-118.0,36.0,pana1305,1850,Absent,Bilateral,Limited polygyny,Insignificant
+Nd32,Tümpisa Shoshone (Saline and Panamint),-117.0,36.0,pana1305,1850,Absent,Bilateral,Limited polygyny,Insignificant
+Nd33,Beatty,-116.0,37.0,pana1305,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd34,Lida Shoshoni,-117.0,37.0,west2622,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd35,Mahaguaduka,-117.0,39.0,west2622,1870,Absent,Bilateral,Limited polygyny,Bride-service
+Ad47,Sumbwa,32.0,-4.0,sumb1240,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nd36,Wiyambituka,-117.0,39.0,west2622,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd37,Railroad Valley Shoshoni,-116.0,39.0,west2622,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd38,Ely Shoshoni,-115.0,39.0,west2622,1870,Absent,Bilateral,Limited polygyny,Bride-service
+Nd4,Sanpoil,-119.0,48.0,sanp1257,1870,Absent,Bilateral,"Polygyny, non-sororal cohabit",Token bride-wealth
+Nd40,Tubaduka,-113.0,40.0,west2622,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd41,Wadaduka,-116.0,41.0,west2622,1870,Absent,Bilateral,Limited polygyny,Bride-service
+Nd42,Elko Shoshoni,-116.0,41.0,west2622,1870,Absent,Bilateral,Limited polygyny,Bride-service
+Nd43,White Knife Shoshoni,-117.0,41.0,west2622,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd44,Yahanduka,-115.0,42.0,west2622,1850,Absent,Bilateral,Limited polygyny,Insignificant
+Ad48,Toro,31.0,1.0,toor1238,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nd45,Bohogue,-112.0,43.0,nort2955,1860,Absent,Bilateral,Limited polygyny,Bride-service
+Nd47,Tukudika,-111.0,44.0,nort2955,1850,Absent,Bilateral,Limited polygyny,Insignificant
+Nd46,Agaiduka,-112.0,44.0,nort2955,1860,Absent,Bilateral,Limited polygyny,Bride-service
+Nd48,Gosiute,-114.0,40.0,gosi1242,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd49,Antarianunts,-110.0,37.0,utee1244,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd5,Hukundika,-112.0,42.0,nort2955,1870,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Nd50,Panguitch,-112.0,38.0,utee1244,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd51,Moapa,-115.0,36.0,sout2969,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd52,Shivwits,-117.0,36.0,sout2969,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd53,Southern Paiute (Kaibab),-113.0,36.0,sout2969,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd55,Southern Paiute (Las Vegas),-115.0,36.0,sout2969,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Ad49,Zinza,31.0,-3.0,zinz1238,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nd54,Chemehuevi,-115.0,35.0,chem1251,1860,Absent,Bilateral,Monogamous,Insignificant
+Nd56,San Juan,-111.0,36.0,sout2969,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd57,Pahvant,-113.0,39.0,utee1244,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd58,Uintah Ute,-112.0,40.0,utee1244,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd59,Moanunts,-112.0,39.0,utee1244,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd6,Washo,-120.0,39.0,wash1253,1850,Absent,Bilateral,Limited polygyny,Insignificant
+Nd60,Moache,-105.0,37.0,utee1244,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd61,Taviwatsiu,-105.0,40.0,utee1244,1860,Absent,Bilateral,Limited polygyny,Token bride-wealth
+Nd62,Uncompahgre Ute,-107.0,39.0,utee1244,1860,Absent,Bilateral,Limited polygyny,Token bride-wealth
+Ab11,Xhosa Ngqika,27.91,-32.89,xesi1238,1850,Not aboriginal but present,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad5,Mbugwe,36.0,-4.0,mbug1242,1940,,Duolateral,Monogamous,Bride-wealth
+Nd63,Bannock,-112.0,43.0,bann1248,1860,Absent,Bilateral,Limited polygyny,Insignificant
+Nd64,Wind River Eastern Shoshone,-109.0,43.0,nort2955,1860,Absent,Bilateral,Limited polygyny,Bride-service
+Nd65,Hualapai,-114.0,36.0,wala1270,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Nd66,Yavapai,-112.0,35.0,yava1252,1870,Absent,Bilateral,Limited polygyny,Token bride-wealth
+Nd67,Tolkepaya,-114.0,34.0,yava1252,1870,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-wealth
+Nd7,Kutenai,-117.0,50.0,kute1249,1880,Absent,Bilateral,Limited polygyny,Insignificant
+Nd8,Chilcotin,-122.0,52.0,chil1280,1880,Absent,Bilateral,Limited polygyny,Gift exchange
+Nd9,Lillooet,-124.78,50.02,lill1248,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Ne1,Gros Ventre,-108.98,48.78,gros1243,1880,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-wealth
+Ne10,Arikara,-101.0,46.0,arik1262,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Ad50,Kaguru,37.0,-6.0,kagu1239,1900,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ne11,Assiniboine,-106.0,48.0,assi1247,1870,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-wealth
+Ne12,Blackfoot,-112.0,51.0,pieg1239,1850,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-wealth
+Ne13,Kainai,-115.0,51.0,bloo1239,1850,Absent,Bilateral,"Polygyny, sororal cohabit",Gift exchange
+Ne14,Bungi,-100.0,51.0,west1510,1850,Absent,Patrilineal,Limited polygyny,Insignificant
+Ne15,Hidatsa,-101.0,47.0,hida1246,1860,Absent,Matrilineal,"Polygyny, sororal cohabit",Insignificant
+Ne16,Karankawa,-96.0,29.0,kara1289,1800,Absent,Bilateral,Limited polygyny,Bride-service
+Ne17,Kiowa,-99.0,36.0,kiow1266,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Ne18,Piegan,-115.0,49.0,pieg1239,1850,Absent,Bilateral,"Polygyny, sororal cohabit",Gift exchange
+Ne19,Plains Cree,-94.0,45.0,plai1258,1850,Absent,Bilateral,Limited polygyny,Bride-wealth
+Ne2,Kiowa Apache,-99.0,36.0,kiow1264,1870,Absent,Bilateral,"Polygyny, sororal cohabit",Gift exchange
+Ad51,Ngulu,38.0,-6.0,ngul1246,1930,Absent,Matrilineal,Limited polygyny,Token bride-wealth
+Ne20,Santee,-94.0,45.0,dako1258,1850,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Ne21,Coahuilteco,-99.0,29.0,coah1252,1760,,Bilateral,,
+Ne3,Comanche,-100.0,33.0,coma1245,1870,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Ne4,Crow,-108.0,45.0,crow1244,1870,Absent,Matrilineal,"Polygyny, sororal cohabit",Token bride-wealth
+Ne5,Cheyenne,-104.0,39.0,chey1247,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Token bride-wealth
+Ne6,Mandan,-101.0,47.0,mand1446,1830,Absent,Matrilineal,"Polygyny, sororal cohabit",Insignificant
+Ne7,Sarcee,-110.0,54.0,sars1236,1880,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-wealth
+Ne8,Teton,-103.0,43.0,lako1247,1870,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-wealth
+Ne9,Arapaho,-103.0,40.0,arap1274,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Ad6,Nyakyusa,34.0,-9.0,nyak1261,1930,Absent,Mixed,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nf10,Iowa,-95.0,41.0,iowa1246,1870,Absent,Patrilineal,Limited polygyny,Insignificant
+Nf11,Otoe,-95.0,40.0,otoo1241,1870,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Nf12,Ponca,-99.0,43.0,ponc1241,1850,Absent,Patrilineal,Limited polygyny,Token bride-wealth
+Nf13,Shawnee,-85.0,37.0,shaw1249,1820,Absent,Patrilineal,Limited polygyny,Token bride-wealth
+Nf14,Caddo,-93.0,33.0,cadd1256,,Absent,Bilateral,Limited polygyny,Insignificant
+Nf15,Kickapoo,-90.0,43.0,kick1244,1870,,Patrilineal,"Polygyny, non-sororal cohabit",Bride-service
+Nf2,Ho Chunk,-88.0,44.0,hoch1243,1850,Absent,Patrilineal,Limited polygyny,Bride-service
+Nf3,Omaha,-96.0,41.0,omah1248,1850,Absent,Patrilineal,Limited polygyny,Gift exchange
+Nf4,Myaamia,-86.0,40.0,miam1252,1720,Absent,Patrilineal,"Polygyny, sororal cohabit",Gift exchange
+Nf5,Wichita,-98.0,34.0,wich1260,1860,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-service
+Ad7,Ganda,32.0,1.0,gand1255,1880,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nf6,Pawnee,-100.0,42.0,pawn1254,1867,Absent,Matrilineal,"Polygyny, sororal cohabit",Insignificant
+Nf7,Fox,-95.0,45.0,mesk1242,1830,Absent,Mixed,"Polygyny, sororal cohabit",Bride-service
+Nf8,Hasinai,-95.0,31.0,cadd1256,1770,Absent,Bilateral,Limited polygyny,Insignificant
+Nf9,Menominee,-88.0,46.0,meno1252,1870,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Insignificant
+Ng1,Huron,-78.0,44.0,wyan1247,1640,Absent,Matrilineal,Monogamous,Insignificant
+Ng10,Seneca,-77.0,43.0,sene1264,1750,Absent,Mixed,Monogamous,Insignificant
+Ng11,Yuchi,-86.0,35.0,yuch1247,1750,Absent,Matrilineal,Limited polygyny,Insignificant
+Ng12,Choctaw,-88.0,33.0,choc1276,1760,Absent,Matrilineal,Limited polygyny,Insignificant
+Ng13,Abenaki,-70.0,46.0,peno1243,,,Bilateral,,Bride-service
+Ng14,Chickasaw,-85.0,35.0,chic1270,,,Matrilineal,Limited polygyny,Insignificant
+Ad8,Hehe,35.0,-8.0,hehe1240,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ng15,Chitimacha,-90.0,30.0,chit1248,1750,,Bilateral,Limited polygyny,
+Ng2,Seminole,-81.0,27.0,mika1239,1940,,Matrilineal,Monogamous,Insignificant
+Ng3,Muscogee,-84.0,33.0,cree1270,1750,Absent,Matrilineal,Limited polygyny,Token bride-wealth
+Ng4,Penobscot,-68.0,45.0,peno1243,1900,,Bilateral,Limited polygyny,Bride-service
+Ng5,Cherokee,-83.0,36.0,cher1273,1750,Absent,Matrilineal,Limited polygyny,Insignificant
+Ng6,Delaware,-75.0,41.0,unam1242,1700,Absent,Matrilineal,Limited polygyny,Insignificant
+Ng7,Natchez,-91.0,32.0,natc1249,1700,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Ng8,Timucua,-82.0,27.0,timu1245,1560,Absent,Matrilineal,Limited polygyny,
+Ng9,Catawba,-80.0,35.0,cata1286,1920,,Bilateral,Limited polygyny,Insignificant
+Nh1,Chiricahua,-108.0,31.0,mesc1238,1880,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Ad9,Gisu,34.0,1.0,masa1299,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nh10,Isleta,-107.0,35.0,sout2961,1920,Absent,Bilateral,Monogamous,Insignificant
+Nh11,San Ildefonso,-106.0,36.0,sani1273,1900,Not aboriginal but present,Bilateral,Monogamous,Insignificant
+Nh12,Santa Ana,-107.0,35.0,sant1426,1920,Not aboriginal but present,Matrilineal,Monogamous,Insignificant
+Nh13,Acoma,-108.0,35.0,acom1246,1920,Absent,Matrilineal,Monogamous,Insignificant
+Nh14,Laguna,-107.0,35.0,acom1246,1920,,Matrilineal,Monogamous,Insignificant
+Nh15,Mescalero,-103.0,33.0,mesc1238,1870,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Nh16,Jicarilla,-104.0,36.0,jica1244,1870,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Nh17,Western Apache,-110.0,34.0,west2615,1870,Absent,Matrilineal,Limited polygyny,Token bride-wealth
+Nh18,Hopi,-111.0,36.0,hopi1249,1920,Absent,Matrilineal,Monogamous,Insignificant
+Nh19,Cocopa,-115.0,32.0,coco1261,1850,Absent,Patrilineal,Limited polygyny,Bride-service
+Ae1,Amba,30.0,1.0,amba1263,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Woman exchange
+Nh2,Hano,-111.0,36.0,ariz1237,1950,Absent,Matrilineal,Monogamous,Insignificant
+Nh20,Kamia,-115.0,33.0,kumi1248,1860,Absent,Patrilineal,Limited polygyny,Insignificant
+Nh21,Mojave,-114.0,35.0,moha1256,1850,Absent,Patrilineal,Limited polygyny,Insignificant
+Nh22,Quechan,-114.0,33.0,quec1382,1860,Absent,Patrilineal,Monogamous,Insignificant
+Nh23,Kewyipaya,-111.0,34.0,yava1252,1870,Absent,Matrilineal,Limited polygyny,Insignificant
+Nh24,Lipan Apache,-100.0,30.0,lipa1241,1880,Absent,Bilateral,Monogamous,Insignificant
+Nh25,Sia,-107.0,36.0,ziaa1251,1920,Absent,Matrilineal,Monogamous,Insignificant
+Nh26,Santa Clara,-106.0,36.0,sant1421,1910,,Bilateral,Monogamous,Insignificant
+Nh27,Kewa,-105.0,36.0,sant1425,1930,,Matrilineal,Monogamous,Insignificant
+Nh3,Navajo,-110.0,37.0,nava1243,1930,Absent,Matrilineal,"Polygyny, sororal separate quarters",Token bride-wealth
+Ae10,Banyaruanda,30.0,-2.0,kiny1244,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nh4,Zuni,-109.0,35.0,zuni1245,1910,Absent,Matrilineal,Monogamous,Insignificant
+Nh5,Maricopa,-113.0,33.0,mari1440,1850,Absent,Patrilineal,Limited polygyny,Insignificant
+Nh6,Taos,-106.0,37.0,taos1236,1890,Not aboriginal but present,Bilateral,Monogamous,Insignificant
+Nh7,Cochiti,-106.0,36.0,coch1273,1890,Not aboriginal but present,Matrilineal,Monogamous,Insignificant
+Nh8,Jemez,-107.0,36.0,jeme1245,1920,Absent,Matrilineal,Monogamous,Insignificant
+Nh9,Picuris,-106.0,36.0,picu1248,1920,,Bilateral,Monogamous,Insignificant
+Ni1,Tarahumara,-107.0,28.0,cent2131,1930,Absent,Bilateral,Limited polygyny,Bride-service
+Ni2,Tohono O'odham,-112.0,31.0,toho1246,1930,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Ni3,Huichol,-105.0,22.0,huic1243,1920,Absent,Bilateral,Limited polygyny,Insignificant
+Ni4,Seri,-112.0,29.0,seri1257,1900,Absent,Bilateral,Monogamous,Bride-wealth
+Ae11,Songola,26.0,-4.0,song1300,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ni5,Chichimeca,-100.0,22.0,chic1272,1570,Absent,Bilateral,Monogamous,Insignificant
+Ni6,Pima,-111.0,31.0,akim1239,1840,Absent,Bilateral,Limited polygyny,Insignificant
+Ni7,Yaqui,-110.0,28.0,yaqu1251,1870,Absent,Bilateral,Limited polygyny,Insignificant
+Ni8,Opata,-110.0,30.0,opat1246,1550,,Bilateral,Monogamous,Insignificant
+Ni9,Tepehuán,-107.0,27.0,nort2959,1920,,Bilateral,,
+Nj1,Chinantec,-96.0,18.0,ojit1237,1940,Absent,Bilateral,Monogamous,Insignificant
+Nj10,Zapotec,-96.0,17.0,yala1267,1940,,Bilateral,Monogamous,Insignificant
+Nj11,Huastec,-99.0,22.0,huas1242,,,Bilateral,Monogamous,Bride-wealth
+Nj12,Mixtec,-98.0,18.0,juxt1235,1950,,Bilateral,,
+Nj13,Otomí,-99.0,20.0,mezq1235,1900,,Bilateral,,
+Ab12,Zulu,31.0,-29.0,zulu1248,1830,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae12,Duala,10.0,4.0,dual1243,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nj14,Tequistlatec,-96.0,16.0,high1242,1960,,Patrilineal,,
+Nj2,Aztec,-99.0,19.0,clas1250,1520,Absent,Ambilineal,Limited polygyny,Token bride-wealth
+Nj3,Sierra Popoluca,-95.0,18.0,high1276,1940,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Nj4,Totonac,-97.0,20.0,papa1238,1940,Absent,Bilateral,,Insignificant
+Nj5,Mazateco,-97.0,18.0,huau1238,1940,,Bilateral,Limited polygyny,Insignificant
+Nj6,Huave,-95.02,16.22,sanm1287,1950,,Bilateral,Monogamous,Insignificant
+Nj7,Mixe,-95.0,17.0,isth1238,1930,Not aboriginal but present,Bilateral,Monogamous,Insignificant
+Nj8,Tarasco,-101.0,19.0,pure1242,1500,Absent,Bilateral,Limited polygyny,Insignificant
+Nj9,Tlaxcalans,-98.0,19.0,cent2132,1960,Not aboriginal but present,Patrilineal,Limited polygyny,Insignificant
+Sa1,Guna,-78.0,9.0,sanb1242,1940,Absent,Bilateral,Limited polygyny,Bride-service
+Ae13,Bashi,29.0,-2.0,shii1238,1920,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Sa10,Lacandon,-91.0,16.9,laca1243,1900,,Patrilineal,"Polygyny, non-sororal cohabit",Token bride-wealth
+Sa11,Kaqchikel,-91.0,14.0,kaqc1270,1880,,Patrilineal,Monogamous,Token bride-wealth
+Sa12,Lenca,-88.0,14.0,lenc1242,1948,Absent,Bilateral,"Polygyny, non-sororal cohabit",Insignificant
+Sa13,K'iche',-91.0,15.0,kich1262,1930,Absent,Patrilineal,Limited polygyny,Token bride-wealth
+Sa14,Ngäbe,-81.0,8.0,ngab1239,,,Matrilineal,"Polygyny, sororal separate quarters",Bride-service
+Sa15,Jakaltek,-90.0,14.0,popt1235,1920,,,Monogamous,Insignificant
+Sa16,Tolupan,-87.0,15.0,toll1241,,,Bilateral,"Polygyny, non-sororal cohabit",
+Sa17,Poqomam,-91.0,15.0,poqo1253,1950,,Patrilineal,Monogamous,Insignificant
+Sa2,Tzeltal,-92.0,17.0,tzel1254,1940,,Patrilineal,Limited polygyny,Bride-service
+Sa3,Ch'orti',-89.0,14.0,chor1273,1930,Absent,Bilateral,Monogamous,Bride-service
+Ae14,Ha,30.0,-5.0,haaa1252,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Sa4,Emberá,-78.0,8.0,nort2972,1960,Absent,Bilateral,Monogamous,Insignificant
+Sa5,Bribri,-83.0,9.0,brib1243,1950,Absent,Matrilineal,Monogamous,Bride-service
+Sa6,Yucatec Maya,-90.0,18.0,yuca1254,1520,Absent,Patrilineal,Monogamous,Bride-service
+Sa7,Garifuna,-89.0,16.0,gari1256,1940,Absent,Ambilineal,Limited polygyny,Insignificant
+Sa8,Mam,-92.0,15.0,mamm1241,1930,Absent,Patrilineal,Monogamous,Token bride-wealth
+Sa9,Miskito,-84.089,14.766,misk1235,1920,Absent,Bilateral,Limited polygyny,Token bride-wealth
+Sb1,Callinago,-61.27,15.41,isla1278,1650,Absent,Matrilineal,Limited polygyny,Bride-service
+Sb2,Cágaba,-74.0,11.0,cogu1240,1940,Absent,Bilateral,Limited polygyny,Bride-service
+Sb3,Barí (Motilon),-72.0,9.0,yukp1241,1940,Absent,Quasi-lineages,"Polygyny, non-sororal cohabit",Insignificant
+Sb4,Cariña,-64.0,9.0,taba1267,1950,Absent,Bilateral,Limited polygyny,Insignificant
+Ae15,Hunde,28.0,-2.0,hund1239,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Sb5,Paraujano,-72.0,11.0,para1316,1950,Absent,Bilateral,Limited polygyny,Bride-wealth
+Sb6,Wayuu,-72.0,12.0,wayu1243,1940,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Sb7,Yupa,-72.0,9.0,yukp1241,1950,Absent,Bilateral,Limited polygyny,Insignificant
+Sb8,Taíno,-75.37,19.94,tain1254,1520,Absent,,Limited polygyny,Bride-wealth
+Sb9,Haitians,-72.17,18.41,hait1244,1930,Absent,Bilateral,Limited polygyny,Insignificant
+Sc1,Warao,-62.0,9.0,wara1303,1950,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-service
+Sc10,Lokono,-56.98,5.95,araw1276,1900,Absent,Matrilineal,Limited polygyny,Bride-service
+Sc11,Camaracoto,-63.0,6.0,cama1252,1930,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-service
+Sc12,Macushi,-59.0,4.0,macu1259,1910,Absent,Bilateral,Limited polygyny,Bride-service
+Sc13,Panare,-66.0,6.0,enap1235,1950,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Ae16,Lulua,23.0,-6.0,luba1249,1910,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Sc14,Rucuyen,-55.0,3.0,waya1269,1890,,Bilateral,"Polygyny, sororal cohabit",
+Sc15,Taulípang,-62.0,4.0,taul1252,1910,Absent,Bilateral,Limited polygyny,Bride-service
+Sc16,Ye'kuana,-65.0,3.0,maqu1238,1920,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Sc17,Piapoco,-68.0,6.0,piap1246,1950,Absent,Bilateral,"Polygyny, non-sororal separate quarters",Insignificant
+Sc18,Ndyuka,-54.0,5.0,ndyu1242,1960,Absent,Matrilineal,"Polygyny, sororal separate quarters",Insignificant
+Sc2,Pumé,-68.0,7.0,pume1238,1950,Absent,Bilateral,Limited polygyny,Bride-service
+Sc3,Barama River Carib,-59.0,5.0,mura1272,1930,Absent,Quasi-lineages,Limited polygyny,Bride-service
+Sc4,Guahibo,-69.0,5.0,guah1255,1950,Absent,Bilateral,Limited polygyny,Bride-service
+Sc5,Wapishana,-60.0,3.0,wapi1253,1900,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-service
+Sc6,Saramaccan ,-56.0,4.0,sara1340,1920,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae17,Rega,28.0,-3.0,lega1249,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Sc7,Yabarana,-66.0,5.0,yaba1248,1950,Absent,Bilateral,Limited polygyny,Bride-service
+Sc8,Piaroa,-67.0,5.0,piar1243,1950,Absent,Bilateral,Limited polygyny,Insignificant
+Sc9,Curripaco,-67.0,5.0,curr1243,1950,Absent,Bilateral,Monogamous,
+Sd1,Munduruku,-58.0,-6.0,mund1330,1950,Absent,Patrilineal,Limited polygyny,Bride-service
+Sd2,Tapirapé,-52.0,-11.0,tapi1254,1930,Absent,Bilateral,Monogamous,Insignificant
+Sd3,Palikur,-52.0,3.0,pali1279,1920,Absent,Patrilineal,Monogamous,Insignificant
+Sd4,Guaica,-65.0,2.0,yano1262,1950,Absent,Bilateral,Limited polygyny,Insignificant
+Sd5,Sateré Mawé,-57.0,-4.0,sate1243,1950,Absent,Patrilineal,Limited polygyny,Bride-service
+Sd6,Shiriana,-63.0,4.0,nina1238,1960,Absent,Bilateral,Limited polygyny,Bride-service
+Sd7,Wai-wai,-59.0,1.0,waiw1244,1950,Absent,Bilateral,Limited polygyny,Bride-service
+Ae18,Songye,25.0,-6.0,song1303,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Sd8,Sanema,-66.0,4.0,sanu1240,1950,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-service
+Sd9,Yanomami,-65.0,2.0,yano1261,1965,Absent,Bilateral,"Polygyny, sororal cohabit",Woman exchange
+Se1,Sirionó,-64.0,-16.0,siri1273,1940,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Se10,Cocama,-79.0,1.0,coca1259,1670,Absent,Patrilineal,Limited polygyny,Bride-service
+Se11,Chácobo,-67.0,-12.0,chac1251,1960,Absent,Bilateral,Limited polygyny,Insignificant
+Se12,Tucano,-70.0,0.0,tuca1252,1950,,Patrilineal,"Polygyny, non-sororal cohabit",Woman exchange
+Se2,Ticuna,-70.0,-3.0,ticu1245,1940,Absent,Patrilineal,Limited polygyny,Woman exchange
+Se3,Shuar,-78.0,-3.0,shua1257,1930,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-service
+Se4,Yagua,-72.0,-3.0,yagu1244,1940,Absent,Patrilineal,Monogamous,Bride-service
+Se5,Cubeo,-71.0,1.0,cube1242,1940,Absent,Patrilineal,Limited polygyny,Woman exchange
+Ae19,Garanganze,28.0,-11.0,sang1331,1930,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Se6,Witoto,-74.0,-1.0,muru1274,1910,Absent,Patrilineal,Limited polygyny,Bride-service
+Se7,Camba,-63.0,-18.0,chiq1248,1950,,Bilateral,Monogamous,Insignificant
+Se8,Amahuaca,-72.0,-10.0,amah1246,1950,Absent,Bilateral,Limited polygyny,Bride-service
+Se9,Shipibo-Conibo,-74.0,-9.0,ship1254,1920,Absent,Bilateral,"Polygyny, sororal cohabit",Bride-service
+Sf1,Inca,-72.0,-13.0,cusc1236,1530,Absent,Bilateral,Monogamous,Insignificant
+Sf2,Aymara,-69.0,-16.0,cent2142,1940,Not aboriginal but present,Patrilineal,Monogamous,Insignificant
+Sf3,Chachi,-79.0,1.0,chac1249,1910,Absent,Bilateral,Monogamous,Insignificant
+Sf4,U'wa,-72.0,7.0,cent2150,1950,Absent,Bilateral,"Polygyny, non-sororal cohabit",Token bride-wealth
+Sf5,Páez,-76.0,3.0,paez1247,1900,Absent,Bilateral,"Polygyny, non-sororal cohabit",Insignificant
+Sf6,Muisca,-72.0,5.0,chib1270,1540,Absent,Bilateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Ae2,Kpe,9.27,4.22,mokp1239,1950,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Sf7,Asháninka,-75.0,-8.0,ajyi1238,1900,Absent,Bilateral,"Polygyny, non-sororal cohabit",Insignificant
+Sf8,Piro,-73.0,-12.0,yine1238,1950,,Bilateral,Limited polygyny,Insignificant
+Sf9,Uru,-69.0,-16.0,uruu1244,1930,,Bilateral,Limited polygyny,Insignificant
+Sg1,Yahgan,-68.98,-55.02,yama1264,1870,Absent,Bilateral,Limited polygyny,Bride-service
+Sg2,Mapuche,-68.0,-39.0,mapu1245,1880,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Sg3,Ona,-69.0,-54.0,onaa1245,1880,Absent,Bilateral,Limited polygyny,Insignificant
+Sg4,Tehuelche,-70.0,-46.0,tehu1242,1870,Absent,Bilateral,Limited polygyny,Gift exchange
+Sg5,Alacaluf,-74.0,-52.0,qawa1238,1900,Absent,Bilateral,Limited polygyny,Insignificant
+Sh1,Wichí,-63.0,-24.0,wich1264,1860,Absent,Bilateral,Limited polygyny,Bride-service
+Sh2,Terena,-58.0,-21.0,tere1279,1850,Absent,Ambilineal,Limited polygyny,Insignificant
+Ae20,Ekonda,18.0,-2.0,ekon1238,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Sh3,Abipón,-61.0,-29.0,abip1241,1800,Absent,Bilateral,Limited polygyny,Bride-wealth
+Sh4,Kadiwéu,-57.0,-22.0,kadi1248,1940,Absent,Bilateral,Limited polygyny,Insignificant
+Sh5,Choroti,-62.0,-22.0,iyow1239,1910,Absent,Bilateral,Monogamous,Bride-service
+Sh6,Chamacoco,-59.0,-20.0,cham1315,1890,Absent,Bilateral,Monogamous,Bride-service
+Sh7,Guaraní,-63.0,-20.0,east2555,1900,Absent,Bilateral,Limited polygyny,Bride-service
+Sh8,Toba,-60.0,-25.0,toba1269,1964,Absent,Bilateral,Limited polygyny,Insignificant
+Sh9,Lengua,-59.0,-23.0,nort2971,1890,Absent,Bilateral,Limited polygyny,Insignificant
+Si1,Bororo,-55.0,-16.0,boro1282,1920,Absent,Matrilineal,Limited polygyny,Insignificant
+Si10,Kuikuru,-54.0,-13.0,kuik1246,1950,Absent,Bilateral,Limited polygyny,Insignificant
+Si2,Trumai,-53.0,-12.0,trum1247,1930,Absent,Quasi-lineages,Limited polygyny,Token bride-wealth
+Ab13,Tswana,27.0,-24.0,tswa1253,1880,Absent,Quasi-lineages,"Polygyny, sororal separate quarters",Bride-wealth
+Ae21,Kela,23.0,-3.0,yela1238,1920,Absent,Patrilineal,"Polygyny, sororal separate quarters",Bride-wealth
+Si3,Bacairi,-55.0,-14.0,baka1277,1940,Absent,Quasi-lineages,Limited polygyny,Insignificant
+Si4,Nambikwara,-59.0,-12.0,sout2994,1940,Absent,Bilateral,Limited polygyny,Insignificant
+Si5,Kamayurá,-54.0,-12.0,kama1373,1940,Absent,Bilateral,Limited polygyny,Bride-service
+Si6,Guató,-58.0,-19.0,guat1253,1900,Absent,Bilateral,"Polygyny, sororal cohabit",
+Si7,Paresi,-58.0,-15.0,pare1272,1910,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Si8,Umotina,-57.0,-15.0,umot1240,1940,Absent,Bilateral,,Insignificant
+Si9,Aweti,-54.0,-12.0,awet1244,1940,,Bilateral,,
+Sj1,Carajá,-50.0,-12.0,kara1500,1950,Absent,Bilateral,Limited polygyny,Insignificant
+Sj10,Cayua,-54.0,-26.0,mbya1239,1950,Absent,Bilateral,Monogamous,Insignificant
+Sj11,Shavante,-52.0,-14.0,xava1240,1958,Absent,Patrilineal,"Polygyny, sororal cohabit",Bride-service
+Ae22,Kutsu,22.0,-4.0,kusu1252,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Sj2,Sherente,-48.0,-9.0,xere1240,1850,Absent,Patrilineal,Limited polygyny,Insignificant
+Sj3,Aweikoma,-50.0,-28.0,xokl1240,1910,Absent,Bilateral,"Polygyny, non-sororal cohabit",Insignificant
+Sj4,Canela,-45.0,-7.0,cane1242,1930,Absent,Matrilineal,Monogamous,Bride-service
+Sj5,Aimoré,-42.0,-18.0,kren1239,1880,Absent,Bilateral,"Polygyny, sororal cohabit",Insignificant
+Sj6,Tenetehara,-46.0,-3.0,temb1276,1930,Absent,Bilateral,Limited polygyny,Bride-service
+Sj7,Apinaye,-49.0,-6.0,apin1244,1920,Absent,,Monogamous,Token bride-wealth
+Sj8,Tupinambá,-35.0,-8.0,tupi1273,1600,Absent,Bilateral,"Polygyny, non-sororal separate quarters",Bride-service
+Sj9,Kayapo,-52.0,-8.0,kaya1330,1950,Absent,Bilateral,Monogamous,Insignificant
+Ae23,Lalia,23.0,-1.0,ngan1302,1930,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae24,Mongo,22.0,1.0,long1393,1920,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae25,Tetela,25.0,-4.0,tete1250,1920,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae26,Topoke,24.0,0.0,poke1238,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae27,Lokele,25.0,1.0,kele1255,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae28,Ngala,18.0,1.0,ling1263,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae29,Poto,22.0,2.0,luse1252,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae3,Fang,11.0,1.0,fang1246,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ab14,Lovedu,31.0,-24.0,lobe1242,1930,Not aboriginal but present,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae30,Bira,29.0,1.0,bila1255,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae31,Budu,28.0,2.0,budu1250,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae32,Kumu,27.0,-1.0,komo1260,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae33,Ndaka Babali,27.0,1.0,bali1274,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Woman exchange
+Ae34,Plains Bira,30.0,1.0,bera1259,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae35,Rumbi,28.0,0.0,lomb1254,1900,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ae36,Bombesa,23.0,1.0,mbes1238,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae37,Budja,23.0,3.0,budz1238,1930,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae38,Ndoko,21.0,2.0,doko1244,1920,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae39,Ngombe,20.0,2.0,binj1250,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ab15,Pedi,30.0,-25.0,tswe1238,1860,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae4,Nkundo,20.0,0.0,nkun1238,1930,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae40,Dzem,14.0,3.0,njye1238,1910,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae41,Kota,14.0,1.0,ndas1238,1940,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ae42,Ngumba,11.0,3.0,kwas1243,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae43,Sanga,16.0,2.0,bomw1238,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae44,Bubi,8.72,3.54,bube1242,1920,Absent,,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae45,Kundu,9.0,10.0,orok1266,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae46,Mpongwe,10.0,-2.0,myen1241,1870,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae47,Puku,10.0,2.0,bata1285,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae48,Bafia,11.0,5.0,bafi1243,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ab16,Lenge,34.0,-25.0,leng1257,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae49,Bali Nyonga,10.0,6.0,mung1266,1900,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae5,Bamileke,10.0,5.0,fefe1239,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae50,Bamum,11.0,6.0,bamu1253,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae51,Banen,11.0,5.0,tune1261,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Woman exchange
+Ae52,Fungom,10.0,7.0,mmen1238,1950,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae53,Koko,11.0,4.0,bako1249,1920,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae54,Kom,10.0,6.0,komc1235,1950,,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae55,Ndob,10.0,6.0,band1349,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae56,Nsaw,11.0,6.0,lamn1239,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Ae57,Nsungli,11.0,6.0,limb1268,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ab17,Ndau,34.0,-20.0,ndau1241,1920,,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae58,Tikar,12.0,6.0,tige1238,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ae59,Widikum,10.0,6.0,meta1238,1950,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae6,Luba,26.0,-8.0,luba1250,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae7,Baboa,25.0,3.0,bwaa1238,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ae8,Rundi,30.0,-3.0,rund1242,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ae9,Fut,10.0,6.0,bafu1246,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af1,Fon,2.0,7.0,fonn1241,1890,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af10,Igbo,7.0,6.0,nucl1417,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af11,Toma,-9.0,11.0,toma1245,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af12,Akyem,-1.0,7.0,akye1239,1930,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ab18,Shona,31.0,-19.0,shon1251,1920,Absent,Mixed,"Polygyny, sororal separate quarters",Bride-wealth
+Af13,Ebira,7.0,8.0,ebir1243,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-service
+Af14,Sherbro,-12.69,7.52,sher1258,1930,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af15,Kpelle,-9.0,7.0,libe1247,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af16,Banyang,9.0,6.0,keny1279,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af17,Boki,9.0,6.0,boky1238,1900,Absent,,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af18,Ekoi,8.0,6.0,ejag1239,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Af19,Efik,8.0,5.0,efik1245,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af2,Kissi,-10.0,9.0,nort2765,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af20,Ibibio,8.0,5.0,ibib1240,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af21,Ijaw,6.58,4.37,kala1381,1920,Absent,Ambilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Aa2,Dorobo,36.0,0.0,okie1245,1920,Absent,Patrilineal,Monogamous,Bride-wealth
+Ab19,Ambo,16.0,-17.0,ndon1254,1910,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af22,Itsekiri,5.0,6.0,isek1239,1940,Absent,Mixed,"Polygyny, non-sororal cohabit",Token bride-wealth
+Af23,Afikpo,8.0,6.0,afik1238,1950,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af24,Edo,6.0,6.0,bini1246,1900,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-service
+Af25,Isoko,6.0,5.0,isok1239,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af26,Kukuruku,6.0,7.0,yekh1238,1900,Absent,Ambilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af27,Eloyi,8.0,8.0,eloy1241,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Woman exchange
+Af28,Gbagyi,10.0,10.0,gbar1246,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Af29,Idoma,8.0,7.0,idom1241,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af3,Ashanti,-2.0,7.0,asan1239,1900,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af30,Igala,7.0,7.0,igal1242,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ab2,Swazi,32.0,-27.0,swat1243,1880,Not aboriginal but present,Patrilineal,"Polygyny, sororal separate quarters",Bride-wealth
+Af31,Koro,8.0,18.0,ashe1269,1960,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af32,Egba,3.0,7.0,egba1238,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af33,Ekiti,5.0,8.0,ekit1244,1950,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af34,Ife,5.0,7.0,ijes1238,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af35,Adangme,0.0,6.0,adan1247,1940,Absent,Duolateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Af36,Ewe,1.0,7.0,aguu1242,1900,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af37,Buem,0.46,7.22,siwu1238,1900,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af38,Abron,-2.15,7.53,abro1238,1900,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af39,Anyi,-4.0,7.0,anyi1245,1900,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af4,Yako,8.0,6.0,loka1252,1930,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ab20,Ngumbi,15.0,-15.0,nkhu1238,1880,,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af40,Assini,-3.58,5.27,abur1243,1890,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af41,Attie,-4.0,6.0,atti1239,1890,Absent,,"Polygyny, non-sororal cohabit",Bride-wealth
+Af42,Fante,-1.0,6.0,fant1241,1900,Absent,Duolateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Af43,Ga,0.0,6.0,gaaa1244,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af44,Alagya,-4.42,5.22,alla1248,1900,,Matrilineal,"Polygyny, non-sororal cohabit",Token bride-wealth
+Af45,Avikam,-5.25,5.15,avik1243,1900,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af46,Bakwe,-7.0,5.0,bakw1243,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af47,Krahn,-8.0,6.0,west2488,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af48,Kru,-9.0,5.0,klao1243,1850,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af49,Sapo,-9.0,6.0,sapo1251,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ab21a,Kisama,14.0,-10.0,sama1300,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af5,Mende,-11.0,8.0,mend1266,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af50,Dan,-8.0,8.0,dann1241,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af51,Gagu,-6.0,7.0,gagu1242,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af52,Guro,-6.0,7.0,guro1248,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af53,Tura,-7.0,8.0,tour1242,1950,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af54,Gbande,-10.0,8.0,band1352,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af55,Gola,-11.0,7.0,gola1255,1950,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af56,Ngere,-8.0,7.0,dann1241,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af57,Temne,-12.64,8.46,timn1235,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Af58,Vai,-11.2,6.89,vaii1241,1900,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ab21b,Bomvana,28.93,-32.17,bomv1238,1925,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af6,Oyo Yoruba,4.0,8.0,oyoo1238,1950,Absent,Mixed,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af7,Bete,-7.0,6.0,dalo1238,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af8,Nupe,6.0,9.0,nupe1254,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Af9,Baule,-5.0,8.0,baou1238,1900,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ag1,Bambara,-7.0,13.0,bamb1269,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag10,Konkomba,0.0,10.0,konk1269,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Ag11,Lobi,-4.0,10.0,lobi1245,1910,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Ag12,Nankanse,-1.0,10.0,nank1249,1910,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag13,Kasena,-1.0,11.0,kase1253,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag14,Baga,-14.0,10.0,mbul1258,1950,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Woman exchange
+Ab22,Chopi,34.47,-24.76,copi1238,1920,,Patrilineal,,Bride-wealth
+Ag15,Balanta,-16.0,12.0,bala1301,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag16,Banyun,-16.0,12.0,bain1259,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-service
+Ag17,Biafada,-15.0,12.0,biaf1240,1940,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-service
+Ag18,Bijogo,-16.15,11.1,bidy1244,1930,Absent,Matrilineal,Limited polygyny,Insignificant
+Ag19,Diola,-16.19,12.88,ejam1238,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag2,Mossi (Yatenga),-2.0,13.0,moss1236,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag20,Papel,-16.0,12.0,pape1239,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag21,Bassari,-13.0,12.0,bass1258,1910,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ag22,Serer,-12.0,14.0,sere1260,1920,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag23,Kasonke,-11.0,13.0,xaas1235,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ab3,Lozi,23.0,-15.0,lozi1239,1890,Absent,Ambilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ag24,Koranko,-11.0,9.0,kura1250,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag25,Soninke,10.0,15.0,soni1259,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag26,Susu,-13.0,15.0,susu1250,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag27,Diula,-4.0,9.0,dyul1238,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag28,Nononke,-4.0,14.0,jena1242,1930,Absent,,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag29,Samo,-3.0,13.0,sout2844,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Token bride-wealth
+Ag3,Dogon,-3.0,15.0,bank1259,1930,Absent,Patrilineal,Limited polygyny,Bride-service
+Ag30,Bobo,-4.0,13.0,nort2819,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Ag31,Minianka,-6.0,12.0,mama1271,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag32,Senufo,-6.0,10.0,ceba1235,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ab4,Tsonga,32.0,-24.0,tson1249,1920,Absent,Patrilineal,"Polygyny, sororal separate quarters",Bride-wealth
+Ag33,Dyan,-3.0,11.0,dyan1251,1920,Absent,,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag34,Dorosie,-4.0,11.0,dogo1295,1930,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Bride-service
+Ag35,Kulango,-3.0,7.0,boun1243,1910,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Token bride-wealth
+Ag36,Lowiili,-3.0,11.0,sout2790,1950,Absent,Duolateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag37,Awuna,-2.0,11.0,angl1262,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag38,Builsa,-2.0,11.0,buli1254,1910,Absent,Duolateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag39,Dagara,-3.0,11.0,sout2789,1910,Absent,Duolateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag4,Tallensi,-1.0,11.0,taln1239,1930,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag40,Isala,-2.0,10.0,tumu1242,1910,Absent,Duolateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag41,Kusasi,0.0,11.0,kusa1250,1920,Absent,Duolateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Ab5,Mbundu,16.0,-12.0,umbu1257,1930,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag42,Nunuma,-3.0,12.0,sout2795,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag43,Vagala,-2.0,8.0,vagl1239,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Token bride-wealth
+Ag44,Dagomba,0.0,9.0,dagb1246,1910,Absent,Duolateral,Limited polygyny,Bride-wealth
+Ag45,Gurma,2.0,12.0,gour1243,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ag46,Manprusi,-1.0,10.0,mamp1244,1920,Absent,Duolateral,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag47,Mossi (Ouagadougou),-2.0,12.0,moss1236,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag48,Basari,1.0,9.0,ntch1242,1890,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag49,Kabre,2.0,10.0,kabi1261,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Ag5,Birifor,-3.0,10.0,sout2790,1930,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag50,Moba,1.0,11.0,moba1244,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Woman exchange
+Ab6,Venda,30.0,-23.0,vend1245,1900,Absent,Duolateral,"Polygyny, sororal separate quarters",Bride-wealth
+Ag51,Somba,1.0,11.0,dita1238,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Ag52,Tem,1.0,11.0,temm1241,1950,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag53,Bisa,0.0,12.0,biss1248,1960,Absent,Patrilineal,"Polygyny, sororal separate quarters",Bride-wealth
+Ag54,Yalunka,-12.0,10.0,yalu1240,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag6,Futajalonke,-13.0,11.0,pula1262,1890,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ag7,Bozo,-5.0,14.0,tiey1235,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ag8,Coniagui,-13.0,13.0,wame1240,1910,Absent,Matrilineal,Limited polygyny,Bride-service
+Ag9,Malinke,-9.0,11.0,kita1249,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah1,Katab,8.0,10.0,kata1265,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ah10,Chawai,9.0,10.0,atsa1241,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aa3,Nama,18.0,-26.0,nama1265,1840,Absent,Patrilineal,Limited polygyny,Gift exchange
+Ab7,Nyaneka,14.0,-15.0,nyan1305,1920,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah11,Basa,8.0,8.0,basa1282,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Woman exchange
+Ah12,Basakomo,7.0,8.0,basa1282,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Woman exchange
+Ah13,Dakakari,5.0,12.0,clel1238,1930,Absent,,"Polygyny, non-sororal separate quarters",Bride-service
+Ah14,Kamuku,6.0,11.0,cind1241,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah15,Reshe,5.0,11.0,resh1242,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah16,Angas,9.0,9.0,ngas1240,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah17,Birom,9.0,10.0,bero1242,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah18,Burmawa,10.0,10.0,bogh1241,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah19,Adara,8.0,10.0,kada1284,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Ah2,Jukun,10.0,8.0,juku1254,1920,Absent,Ambilineal,Limited polygyny,Bride-wealth
+Ab8,Sotho,28.0,-29.0,sout2807,1860,Not aboriginal but present,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah20,Kagoro,8.0,10.0,kago1246,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah21,Kurama,9.0,10.0,kura1249,1920,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah22,Yergum,10.0,9.0,taro1263,1900,,,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah23,Jibu,11.0,8.0,jibu1239,1920,,Ambilineal,Monogamous,Bride-service
+Ah24,Kentu,10.0,7.0,etky1238,1920,,Patrilineal,,Woman exchange
+Ah25,Tigon,11.0,17.0,tigo1236,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah26,Ndoro,11.0,7.0,ndoo1241,1920,Absent,Matrilineal,,Token bride-wealth
+Ah27,Zuande,11.0,7.0,bita1251,1920,Absent,Patrilineal,,Bride-wealth
+Ah28,Chamba,11.0,8.0,samb1305,1920,Absent,Duolateral,Limited polygyny,Bride-wealth
+Ah29,Daka,11.0,8.0,samb1311,1920,Absent,Matrilineal,Monogamous,Bride-service
+Ab9,Ndebele,28.0,-20.0,nort2795,1870,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah3,Tiv,9.0,7.0,tivv1240,1920,Absent,Mixed,"Polygyny, non-sororal separate quarters",Woman exchange
+Ah30,Longuda,12.0,10.0,long1389,1920,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah31,Mumuye,12.0,9.0,nucl1240,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah32,Vere,13.0,9.0,momj1237,1920,Absent,Ambilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah33,Yungur,12.0,10.0,bena1260,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah34,Bata,13.0,10.0,bata1314,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah35,Bura,12.0,10.0,bura1292,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah36,Gude,13.0,10.0,gude1246,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah37,Hwana,13.0,10.0,hwan1240,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah38,Kapsiki,14.0,11.0,psik1239,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ac1,Ila,27.0,-16.0,ilaa1246,1920,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah39,Podokwo,14.0,11.0,park1239,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah4,Mambila,12.0,7.0,came1252,1920,Absent,Ambilineal,Limited polygyny,Woman exchange
+Ah5,Margi,13.0,11.0,marg1265,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah6,Gure,8.0,10.0,gbir1241,1920,Absent,Matrilineal,Limited polygyny,Token bride-wealth
+Ah7,Mafa,14.0,11.0,mafa1239,1940,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ah8,Bafute,12.0,6.0,vute1244,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ah9,Anaguta,9.0,10.0,igut1238,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Woman exchange
+Ai1,Banda,22.0,7.0,west2458,1920,Absent,Patrilineal,"Polygyny, sororal separate quarters",Woman exchange
+Ai10,Otoro,31.0,12.0,otor1240,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai11,Mangbetu,28.0,3.0,nucl1420,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ac10,Chewa,33.0,-14.0,chew1246,1920,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Ai12,Fali,14.0,10.0,sout2782,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai13,Laka,16.0,8.0,laka1254,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ai14,Mbum,14.0,7.0,mbum1254,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai15,Mundang,14.0,10.0,mund1325,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai16,Namshi,13.0,9.0,doya1240,1910,Absent,,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai17,Gisiga,14.0,10.0,sout3051,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai18,Kotoko,15.0,12.0,lagw1237,1880,Absent,,"Polygyny, non-sororal cohabit",Bride-wealth
+Ai19,Musgu,15.0,11.0,musg1254,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai2,Nyaro,31.0,11.0,kooo1244,1940,,Duolateral,Limited polygyny,Bride-wealth
+Ai20,Tupuri,15.0,10.0,tupu1244,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ac11,Luvale,22.0,-12.0,luva1239,1930,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ai21,Bagirmi,17.0,11.0,bagi1246,1880,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai22,Sara,18.0,9.0,sarr1246,1890,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai23,Bwaka,19.0,3.0,ngba1284,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai24,Mandja,18.0,6.0,manz1243,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai25,Mbandja,21.0,4.0,mban1263,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai26,Ngbandi,22.0,4.0,nort2774,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai27,Abarambo,27.0,4.0,bara1361,1890,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai28,Popoi,26.0,2.0,popo1291,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai29,Lendu,30.0,2.0,lend1245,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ai3,Azande,27.0,5.0,zand1248,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ac12,Chokwe,21.0,-10.0,chok1245,1920,Absent,Matrilineal,Limited polygyny,Token bride-wealth
+Ai30,Lese,29.0,2.0,lese1243,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai31,Logo,30.0,3.0,logo1259,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ai32,Lugbara,32.0,3.0,lugb1240,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai33,Madi,32.0,4.0,madi1260,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai34,Moru,30.0,5.0,moru1253,1880,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai35,Bongo,29.0,7.0,bong1285,1870,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai36,Jur,28.0,8.0,luwo1239,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai37,Koalib,31.0,12.0,koal1240,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai38,Korongo,30.0,10.0,kron1241,1930,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ai39,Mesakin,30.0,11.0,ngil1242,1940,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ac13,Tonga,34.0,-12.0,tong1321,1950,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ai4,Ingassana,34.0,11.0,gaam1241,1920,Absent,Ambilineal,Monogamous,Bride-service
+Ai40,Moro,30.0,11.0,moro1285,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai41,Tira,30.0,11.0,tira1254,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai42,Tullishi,29.0,12.0,tuli1249,1940,Absent,Duolateral,Limited polygyny,Bride-wealth
+Ai43,Nyimang,29.0,12.0,amas1236,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai44,Anuak,34.0,8.0,anua1242,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai45,Meban,34.0,10.0,maba1273,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai46,Koma,35.0,9.0,komo1258,1930,Absent,Patrilineal,Limited polygyny,Woman exchange
+Ai47,Mao,35.0,9.0,hozo1236,1939,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Woman exchange
+Ai5,Mamvu,29.0,3.0,mamv1243,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ac14,Bakongo,15.0,-7.0,sans1272,1900,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ai6,Shilluk,32.0,10.0,shil1265,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai7,Gbaya,16.0,6.0,nort2775,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai8,Dilling,30.0,12.0,dill1242,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ai9,Masa,16.0,10.0,masa1322,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj1,Teso,34.0,2.0,teso1249,1950,Not aboriginal but present,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj10,Acholi,32.0,3.0,dhop1238,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj11,Dinka,29.0,9.0,sout2832,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj12,Lotuko,33.0,4.0,otuh1238,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj13,Pojulu,31.0,4.0,poju1239,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj14,Kakwa,31.0,4.0,kakw1240,1931,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ac15,Mbala,18.0,-5.0,mbal1257,1900,,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj15,Kuku,32.0,4.0,kuku1285,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj16,Mondari,31.0,6.0,mand1425,1930,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Aj17,Alur,31.0,2.0,alur1250,1890,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj18,Bodi,35.0,5.0,meen1242,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj19,Didinga,34.0,4.0,didi1258,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj2,Maasi,36.0,-2.0,masa1300,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj20,Suri,35.0,6.0,suri1267,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj21,Jie,34.0,3.0,jiee1239,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj22,Labwor,34.0,3.0,labw1238,1930,Absent,Patrilineal,,Bride-wealth
+Aj23,Plains Suk,36.0,1.0,east2420,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aa4,Bergdama,16.0,-22.0,dama1270,1920,,Bilateral,"Polygyny, sororal separate quarters",Bride-service
+Ac16,Mitsogho,12.0,-1.0,tsog1243,1940,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj24,Toposa,34.0,5.0,topo1242,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj25,Keyu,36.0,0.0,keiy1238,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj26,Hill Suk,36.0,1.0,west2492,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj27,Sapei,35.0,1.0,kups1238,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj28,Tatoga,35.0,-5.0,dato1239,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj29,Samburu,37.0,1.0,samb1315,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj3,Nuer,32.0,8.0,nuer1246,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj30,Karamojong,34.0,2.0,nucl1430,1950,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj31,Pari,33.0,5.0,pari1256,1920,,Patrilineal,,Bride-wealth
+Aj4,Lango,33.0,2.0,lang1324,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ac17,Suku,18.0,-6.0,suku1259,1910,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj5,Turkana,35.0,4.0,turk1308,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj6,Luo,34.0,-1.0,luok1236,1940,Absent,Patrilineal,"Polygyny, sororal separate quarters",Bride-wealth
+Aj7,Nandi,35.0,0.0,nand1266,1910,Absent,Mixed,Limited polygyny,Bride-wealth
+Aj8,Bari,32.0,5.0,ligo1238,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Aj9,Kipsigis,36.0,-1.0,kips1239,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca1,Konso,37.0,6.0,kons1243,1930,Not aboriginal but present,Patrilineal,Limited polygyny,Insignificant
+Ca10,Somali (Esa),43.0,10.0,nort3051,1880,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca11,Arusi,40.0,8.0,bora1271,1890,Present,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca12,Gibe,37.0,8.0,west2721,1880,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ca13,Macha,37.0,9.0,west2721,1950,Present,Mixed,Limited polygyny,Bride-wealth
+Ac18,Sundi,14.0,-5.0,koon1244,1910,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca14,Burji,38.0,5.0,burj1242,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca15,Darasa,38.0,6.0,gede1246,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ca16,Sidama,38.0,7.0,sida1246,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca17,Tsamai,37.0,5.0,tsam1247,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca18,Arbore,37.0,5.0,arbo1245,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca19,Banna,36.0,6.0,hame1242,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca2,Somali (Dolbahanta),48.0,8.0,nort3051,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca20,Galab,36.0,5.0,daas1238,1890,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca21,Hamar,36.0,5.0,hame1242,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca22,Male,37.0,6.0,male1284,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ac19,Teke,15.0,-3.0,teke1278,1880,Absent,Matrilineal,,Bride-wealth
+Ca23,Bako,37.0,6.0,aari1239,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca24,Dime,36.0,6.0,dime1235,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca25,Shangama,37.0,6.0,aari1239,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca26,Ubamer,37.0,6.0,aari1239,1950,Absent,Patrilineal,,Bride-wealth
+Ca27,Anfillo,35.0,9.0,anfi1235,1930,Absent,Patrilineal,Limited polygyny,
+Ca28,Basketo,37.0,6.0,bask1236,1950,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ca29,Yem,38.0,8.0,toba1264,1920,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ca3,Tigrinya,39.0,14.0,tigr1271,1950,Present,Mixed,Monogamous,Dowry
+Ca30,Kafa,36.0,7.0,kafa1242,1890,Present,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ca31,Beta Israel,37.0,12.0,qima1242,1860,Present,Bilateral,Monogamous,Insignificant
+Ac2,Pende,20.0,-6.0,phen1239,1920,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ca32,Nara,38.0,16.0,nara1262,1860,Present,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca33,Kunama,37.0,15.0,kuna1268,1860,Present,Matrilineal,Limited polygyny,Bride-wealth
+Ca34,Ababda,34.0,24.0,abab1239,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ca35,Amarar,36.0,20.0,amar1281,1930,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ca36,Beni-Amer,38.0,18.0,mans1267,1860,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ca37,Blin,36.0,16.0,bili1260,1850,Absent,,Limited polygyny,Bride-wealth
+Ca38,Tigre,39.0,17.0,mans1267,1860,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ca39,Jimma,37.0,8.0,west2721,1930,Present,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ca4,Iraqw,35.0,-4.0,iraq1241,1950,Absent,Duolateral,Limited polygyny,Bride-wealth
+Ca40,Baditu,38.0,6.0,koor1239,1950,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Token bride-wealth
+Ac20,Yaka,17.0,-7.0,yaka1269,1920,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca41,Dorse,38.0,6.0,dorz1235,1950,Absent,Patrilineal,Limited polygyny,Insignificant
+Ca42,Shako,36.0,7.0,shek1245,1950,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ca43,Hadendowa,36.0,18.0,hade1248,1930,,Patrilineal,,Bride-service
+Ca5,Bisharin,35.0,20.0,bish1251,1930,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ca6,Afar,42.0,12.0,afar1241,1880,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ca7,Amhara,38.0,13.0,amha1245,1950,Present,Bilateral,Monogamous,Insignificant
+Ca8,Gurage,38.0,8.0,seba1251,1940,Absent,Patrilineal,,Bride-wealth
+Ca9,Goroa,36.0,-4.0,goro1270,1890,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb1,Maguzawa,10.0,12.0,kano1249,1940,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb10,Karekare,11.0,12.0,kare1348,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ac21,Bunda,19.0,-5.0,mpuo1241,1910,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb11,Midobi,27.0,16.0,mido1240,1900,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb12,Gimma,32.0,13.0,nort3133,1920,Absent,Patrilineal,,Bride-wealth
+Cb13,Habbaniya,25.0,11.0,nort3133,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Cb14,Hemat,20.0,11.0,bath1248,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Cb15,Messiria Humr,28.0,11.0,tama1331,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb16,Shuwa,15.0,13.0,char1283,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Cb17,Fur,24.0,12.0,furr1244,1880,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Cb18,Kanembu,14.0,14.0,kane1243,1930,Absent,Bilateral,"Polygyny, non-sororal cohabit",Gift exchange
+Cb19,Kanuri,13.0,12.0,cent2050,1870,Absent,Bilateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb2,Wolof,-17.0,15.0,nucl1347,1950,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ac22,Dzing,20.0,-4.0,ding1239,1930,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb20,Zerma,3.0,13.0,zarm1239,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Cb21,Djafun,13.0,8.0,adam1253,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb22,Liptako,0.0,14.0,west2454,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb23,Tukulor,-14.32,14.73,pula1263,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Cb24,Wodaabe Fulani,12.0,12.0,boro1274,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb25,Tazarawa Hausa,8.0,14.0,arew1238,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb26,Zazzagawa Hausa,8.0,11.0,haus1257,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb27,Bachama,12.0,10.0,baca1246,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb28,Dera,12.0,10.0,dera1248,1920,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb29,Ngizim,10.0,12.0,ngiz1242,1920,,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ac23,Lele,21.0,-5.0,lele1265,1950,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb3,Songhai,-1.0,17.0,koyr1242,1940,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Cb4,Hasania,32.0,14.0,khar1296,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Cb5,Buduma,15.0,13.0,budu1265,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Cb6,Tera,12.0,11.0,tera1251,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Cb7,Bolewa,11.0,11.0,nucl1695,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb8,Bororo Fulani,5.0,13.0,boro1274,1920,Absent,Bilateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cb9,Hausa Kanawa,9.0,12.0,kano1249,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cc1,Regeibat,-13.0,22.0,hass1238,1950,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cc10,Asben,8.0,18.0,taya1257,1900,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Cc11,Azjer,10.0,25.0,ghat1242,1860,Absent,Matrilineal,Monogamous,Bride-wealth
+Ac24,Sakata,18.0,-3.0,saka1287,1910,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cc12,Ifora,2.0,20.0,tadh1242,1944,Absent,,Monogamous,Bride-wealth
+Cc13,Udalan Tuareg,0.0,16.0,timb1263,1920,Absent,Matrilineal,Monogamous,Bride-wealth
+Cc14,Daza,18.0,17.0,daza1242,1880,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Cc15,Drawa,-7.0,31.0,susi1238,1920,,Patrilineal,,
+Cc16,Chaambra,3.0,32.0,algi1247,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Cc17,Delim,-15.0,22.0,hass1238,1930,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cc18,Kunta,-1.0,19.0,hass1238,1910,Absent,Patrilineal,Monogamous,Bride-wealth
+Cc19,Trarza,-15.0,18.0,hass1238,1950,Absent,Patrilineal,Monogamous,Bride-wealth
+Cc2,Teda,17.0,21.0,teda1241,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cc20,Zenaga,-8.0,18.0,zena1248,1910,Absent,Patrilineal,Monogamous,Bride-wealth
+Aa5,Mbuti,28.0,2.0,bila1255,1930,Absent,Bilateral,Limited polygyny,Woman exchange
+Ac25,Songo,18.0,-5.0,song1299,1930,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cc3,Siwans,26.0,29.0,siwi1239,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Cc4,Mzab,4.0,33.0,tumz1238,1920,Absent,Patrilineal,Monogamous,Bride-wealth
+Cc5,Kel Antessar,-3.0,18.0,timb1263,1910,Absent,Matrilineal,Monogamous,Bride-wealth
+Cc6,Kababish,31.0,17.0,nort3133,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cc7,Barabish,-5.0,20.0,hass1238,1950,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Cc8,Aulliminden,2.0,8.0,ioul1238,1890,,,Monogamous,Bride-wealth
+Cc9,Tuareg Ahaggar,6.0,23.0,hogg1238,1920,Absent,Matrilineal,Monogamous,Bride-wealth
+Cd1,Barabra,33.0,23.0,kenu1236,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Cd10,Zekara,-2.0,34.0,tari1263,1900,Present,Patrilineal,Monogamous,Bride-wealth
+Cd11,Guanche,-15.62,27.99,guan1277,1500,Absent,Matrilineal,Monogamous,Bride-wealth
+Ac26,Yanzi,18.0,-4.0,yans1239,1920,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cd12,Algerians,2.0,31.0,algi1247,1870,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cd13,Hamama,9.0,30.0,sout3114,1930,Present,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Cd14,Hamyan,2.0,35.0,oran1236,1870,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cd15,Jebala,-5.0,35.0,jebl1238,1910,Present,Patrilineal,Monogamous,Bride-wealth
+Cd16,Moroccans,-8.0,33.0,sout3117,1930,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cd17,Nail,5.0,35.0,cons1245,1920,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cd18,Saadi,28.0,30.0,said1239,1920,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cd19,Sahel,10.94,35.0,sahi1245,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Cd2,Egyptians,33.0,25.0,egyp1253,1950,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cd20,Sanusi,22.0,31.0,liby1240,1940,Present,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ac27,Luchazi,23.0,-13.0,luch1239,1930,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Cd21,Tunisians,10.0,37.0,tuni1260,1930,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cd3,Riffians,-4.0,35.0,tari1263,1920,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cd4,Kabyle,4.0,36.0,kaby1243,1890,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cd5,Shluh,-9.0,30.0,susi1238,1920,Present,Patrilineal,Monogamous,Bride-wealth
+Cd6,Ancient Egyptians,31.0,30.0,egyp1246,-1400,Present,Bilateral,Monogamous,Bride-wealth
+Cd7,Beraber,-7.0,33.0,cent2194,1910,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cd8,Shawiya,7.0,36.0,tach1249,1910,Present,Patrilineal,Monogamous,Bride-wealth
+Cd9,Tekna,-11.0,28.0,hass1238,1900,Present,Patrilineal,Monogamous,Bride-wealth
+Ce1,Gheg,20.0,42.0,gheg1238,1900,Present,Mixed,"Polygyny, non-sororal cohabit",Bride-wealth
+Ce2,Portuguese,-7.0,42.0,gali1257,1950,,Bilateral,Monogamous,Insignificant
+Ac28,Luimbe,18.0,-12.0,luim1238,1930,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ce3,Ancient Romans,12.0,42.0,lati1261,100,Present,Bilateral,Monogamous,Dowry
+Ce4,French Basques,-1.0,43.0,labo1236,1930,Present,Bilateral,Monogamous,Dowry
+Ce5,Neapolitans,14.25,40.89,neap1235,1960,Present,Bilateral,Monogamous,Insignificant
+Ce6,Spaniards,-6.0,37.0,stan1288,1950,Present,Bilateral,Monogamous,Insignificant
+Ce7,Greeks,23.0,39.0,mode1248,1950,Present,Bilateral,Monogamous,Dowry
+Ce8,Spanish Basques,-2.0,43.0,west1508,1934,Present,Bilateral,Monogamous,Dowry
+Cf1,New Englanders,-73.0,42.0,stan1293,1920,Present,Bilateral,Monogamous,Insignificant
+Cf2,Boers,28.0,-16.0,afri1274,1850,Present,Bilateral,Monogamous,Dowry
+Cf3,Tristan da Cunha,-12.27,-37.11,stan1293,1930,Present,Bilateral,Monogamous,Insignificant
+Cf4,Brazilians,-46.64,-23.68,braz1246,1940,Present,Bilateral,Monogamous,Insignificant
+Ac29,Luwa,19.0,-7.0,sond1250,1930,,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cf5,French Canadians,-72.0,47.0,queb1247,1930,Present,Bilateral,Monogamous,Dowry
+Cg1,Dutch,7.0,53.0,dutc1256,1950,Present,Bilateral,Monogamous,Insignificant
+Cg2,Icelanders,-20.0,64.0,icel1247,1100,Absent,Bilateral,Monogamous,Dowry
+Cg3,Irish,-9.0,53.0,iris1253,1930,Present,Bilateral,Monogamous,Dowry
+Cg4,Sami,22.0,68.0,nort2671,1950,Absent,Bilateral,Monogamous,Insignificant
+Cg5,Walloons,5.0,50.0,wall1255,1950,Present,Bilateral,Monogamous,Dowry
+Ch1,Serbs,20.0,44.0,serb1264,1950,Present,Patrilineal,Monogamous,Dowry
+Ch10,Romanians,26.0,45.0,baya1255,1910,,Bilateral,Monogamous,Insignificant
+Ch11,Russians,41.0,53.0,russ1263,1955,Present,Bilateral,Monogamous,Gift exchange
+ch12,Bashkir,56.0,54.0,bash1264,1899,Not aboriginal but present,Mixed,Limited polygyny,Bride-wealth
+Ac3,Bemba,31.0,-11.0,town1238,1900,Absent,Mixed,"Polygyny, sororal separate quarters",Bride-service
+ch13,Besermyan,52.0,58.0,nort2676,1894,Present,Mixed,Monogamous,Gift exchange
+ch14,Chuvash,53.0,57.0,chuv1255,1908,Present,Bilateral,Monogamous,Gift exchange
+ch15,Erzya Mordvins,50.0,53.0,erzy1239,1895,Present,Mixed,Monogamous,Dowry
+ch16,Estonians,26.0,59.0,esto1258,1908,Present,Bilateral,Monogamous,Dowry
+ch17,Gagauz,29.32,45.44,gaga1249,1894,Not aboriginal but present,Bilateral,Monogamous,Gift exchange
+ch18,Ingrians,29.0,59.0,ingr1248,1927,Present,Bilateral,Monogamous,Dowry
+ch19,Karelians,33.0,64.0,livv1243,1874,Present,Mixed,Monogamous,Dowry
+Ch2,Hutsuls,24.0,49.0,sout2604,1890,Present,Bilateral,Monogamous,Dowry
+ch20,Kazan tatar,50.0,55.0,midd1325,1910,Present,Bilateral,Limited polygyny,Bride-wealth
+ch21,Latvians,24.0,57.0,latv1249,1881,Present,Bilateral,Monogamous,Dowry
+Ac30,Plateau Tonga,28.0,-18.0,tong1318,1940,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+ch22,Lithuanian Karaim,23.0,55.0,kara1464,1895,Not aboriginal but present,Bilateral,Limited polygyny,Dowry
+ch23,Lithuanian Tatar,24.0,55.0,west2405,1905,Not aboriginal but present,Bilateral,Monogamous,Dowry
+ch24,Livs,23.0,57.0,livv1244,1847,Present,Bilateral,Monogamous,Dowry
+ch25,Moldovans,29.0,47.0,mold1248,1900,Present,Bilateral,Monogamous,Dowry
+ch26,Udmurt,53.0,57.0,sout2681,1890,Present,Mixed,Monogamous,Bride-wealth
+ch27,Veps,35.0,61.0,veps1250,1900,Present,Bilateral,Monogamous,Dowry
+ch28,Votes,29.0,59.0,voti1245,1900,Present,Bilateral,Monogamous,Insignificant
+Ch3,Czechs,16.0,50.0,czec1258,1940,Present,Bilateral,Monogamous,Dowry
+Ch4,Mari,48.0,56.5,east2328,1900,Present,Bilateral,Monogamous,Dowry
+Ch5,Bulgarians,24.0,43.0,bulg1262,1940,Present,Bilateral,Monogamous,Insignificant
+Ac31,Buye,28.0,-7.0,buyu1239,1910,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ch6,Byelorussians,28.0,55.0,bela1254,1910,Present,Bilateral,Monogamous,Dowry
+Ch7,Ukrainians,36.0,48.0,east2270,1930,Present,Bilateral,Monogamous,Dowry
+Ch8,Magyar,20.0,47.0,hung1274,1940,Present,Bilateral,Monogamous,Gift exchange
+Ch9,Lithuanians,24.0,55.0,lith1251,1930,Present,Bilateral,Monogamous,Dowry
+Ci1,Kalmyk,46.0,46.0,kalm1243,1920,Absent,Patrilineal,Monogamous,Gift exchange
+Ci10,Armenians,45.0,40.0,nucl1235,1900,Present,Bilateral,Monogamous,Dowry
+Ci11,Kurd,44.0,32.0,cent1972,1940,Present,Mixed,Limited polygyny,Bride-wealth
+Ci12,Abkhaz,41.0,43.0,abkh1244,1880,Present,Patrilineal,Limited polygyny,Gift exchange
+Ci2,Khevsur,45.0,43.0,xevs1238,1930,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ci3,Kumyk,48.0,42.0,kumy1244,1900,Present,Bilateral,Limited polygyny,Bride-wealth
+Ac32,Kaonde,26.0,-13.0,kaon1241,1920,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ci4,Cherkess,42.0,44.0,kaba1278,1920,Present,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ci5,Turks,30.0,38.0,nucl1301,1950,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ci6,Ossetians,44.0,43.0,digo1242,1880,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ci7,Chechen,46.0,43.0,chec1245,1900,Present,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ci8,Georgians,45.0,42.0,imer1248,1850,Present,,Monogamous,Dowry
+Ci9,Svan,43.0,43.0,svan1243,1910,Present,Patrilineal,Monogamous,Bride-wealth
+Cj1,Syrians,36.0,36.0,nort3142,1950,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cj10,Madan,47.0,31.0,meso1252,1950,Present,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cj2,Rwala,37.0,33.0,east2690,1920,Absent,Mixed,"Polygyny, non-sororal separate quarters",Bride-wealth
+Cj3,Hebrews,35.0,32.0,anci1244,-800,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ac33,Lala,31.0,-15.0,lala1264,1940,Absent,Matrilineal,Limited polygyny,Bride-service
+Cj4,Babylonians,45.0,32.0,akka1240,-2000,Present,Bilateral,Limited polygyny,Token bride-wealth
+Cj5,Mutair,47.0,28.0,sout3119,1930,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Cj6,Jordanians,36.0,32.0,sout3123,1950,Present,Patrilineal,Limited polygyny,Bride-wealth
+Cj7,Lebanese,36.0,34.0,nort3139,1950,Present,Patrilineal,Monogamous,Insignificant
+Cj8,Druze,35.03,32.77,sunn1238,1930,Present,Patrilineal,Monogamous,Bride-wealth
+Cj9,Yemeni,45.0,15.0,sana1295,1950,Present,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ea1,Sindhi,68.0,25.0,sind1272,1950,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ea10,Marri,69.0,30.0,east2304,1950,Present,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ea11,Ghilzai,68.0,33.0,ghil1238,1950,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ea12,Qashqui,52.0,30.0,qash1240,1940,Absent,Patrilineal,Monogamous,Bride-wealth
+Aa6,Sandawe,36.0,-5.0,sand1273,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ac34,Luapula,29.0,-10.0,luun1238,1940,Absent,Matrilineal,Limited polygyny,Bride-service
+Ea13,Punjabi,73.0,32.0,west2386,1950,Present,Patrilineal,Monogamous,Dowry
+Ea2,Yusufzai,72.0,35.0,yusu1238,1950,Present,Mixed,Limited polygyny,Bride-wealth
+Ea3,Hazara,66.0,35.0,haza1239,1930,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ea4,Kohistani,73.0,35.0,indu1241,1950,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ea5,Nuristani,71.0,36.0,kamv1242,1890,Present,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ea6,Basseri,54.0,30.0,bass1257,1958,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ea7,Moghol,63.0,34.0,mogh1245,1950,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ea8,Bakhtiari,48.0,33.0,bakh1245,1920,Absent,Patrilineal,,Bride-wealth
+Ea9,Iranians,52.0,36.0,tehr1242,1950,Present,Patrilineal,Limited polygyny,Bride-wealth
+Eb1,Kazakh,70.0,48.0,kaza1248,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ac35,Shila,28.0,-10.0,luba1250,1900,,Matrilineal,Limited polygyny,Bride-service
+Eb2,Tu,100.0,39.0,tuuu1240,1920,Present,Patrilineal,Limited polygyny,Bride-wealth
+Eb3,Khalka,97.0,46.0,halh1238,1940,Present,Mixed,Monogamous,Bride-wealth
+Eb4,Dagur,125.0,49.0,daur1238,1940,,Patrilineal,Monogamous,Bride-wealth
+Eb5,Turkmen,62.0,38.0,turk1304,1910,Present,Patrilineal,Limited polygyny,Bride-wealth
+Eb6,Buryat,107.0,52.0,russ1264,1900,,Patrilineal,Limited polygyny,Bride-wealth
+Eb7,Chahar,115.0,41.0,peri1253,1930,Present,Patrilineal,Monogamous,Bride-wealth
+Eb8,Uzbek,60.0,43.0,nort2690,1800,,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ec1,Nivkh,142.0,53.0,gily1242,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ec10,Ob Ostyak,74.0,62.0,khan1273,1880,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ec11,Selkup,90.0,59.0,selk1253,1900,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ac36,Tumbuka,34.0,-12.0,tumb1250,1920,Absent,Patrilineal,"Polygyny, sororal separate quarters",Bride-wealth
+ec12,Nganasan,90.0,72.0,ngan1291,1930,Absent,Quasi-lineages,Limited polygyny,Bride-wealth
+ec13,Itelmen,161.79,54.98,itel1242,1710,Absent,Bilateral,Limited polygyny,Bride-service
+ec14,Ungazikmit,-173.0,64.0,cent2128,1880,Absent,Bilateral,Limited polygyny,Bride-service
+ec15,Mansi,62.0,63.0,mans1258,1880,Absent,Mixed,Monogamous,Bride-wealth
+ec16,Evenk,112.0,55.0,even1259,1890,Absent,Patrilineal,Monogamous,Bride-wealth
+ec17,Negidal,134.0,52.0,negi1245,1890,Absent,Patrilineal,Limited polygyny,Bride-wealth
+ec18,Ulch,136.0,50.0,ulch1241,1890,Absent,Patrilineal,Limited polygyny,Bride-wealth
+ec19,Orok,142.71,54.01,orok1265,1890,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ec2,Yakut,125.0,65.0,yaku1245,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Gift exchange
+ec20,Oroch,138.0,51.0,oroc1248,1890,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ac37,Kunda,32.0,-15.0,kund1255,1950,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+ec21,Udihe,136.0,47.0,udih1248,1890,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ec3,Chukchi,177.0,66.0,chuk1273,1900,Absent,Bilateral,"Polygyny, non-sororal separate quarters",Bride-service
+Ec4,Yurak-Samoyeds,75.0,68.0,nene1249,1900,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ec5,Koryak,164.24,61.99,kory1246,1900,Absent,Bilateral,Limited polygyny,Bride-service
+Ec6,Yukaghir,145.0,70.0,nort2745,1850,Absent,Bilateral,Limited polygyny,Bride-service
+Ec7,Ainu,144.0,44.0,ainu1240,1900,Absent,Matrilineal,Limited polygyny,Insignificant
+Ec8,Ket,90.0,62.0,kett1243,1900,Absent,Patrilineal,Monogamous,Bride-wealth
+Ec9,Nanai,132.0,47.0,nana1257,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ed1,Koreans,126.960754,38.134147,kore1280,1950,Present,Patrilineal,Monogamous,Insignificant
+Ed10,Shantung,118.0,37.0,mand1415,1930,Present,Patrilineal,Monogamous,Dowry
+Ac38,Nyanja,36.0,-16.0,nucl1395,1910,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Ed13,Ishigakians,124.14,24.46,yaey1239,1940,,Patrilineal,Monogamous,Insignificant
+Ed14,Man,105.0,22.0,kimm1245,,,Patrilineal,Limited polygyny,Bride-wealth
+Ed15a,Miyakans,125.32,24.79,miya1259,1950,,Bilateral,Monogamous,Insignificant
+Ed15b,Kiangsu,120.0,31.0,wuch1236,1936,Absent,Patrilineal,Monogamous,Dowry
+Ed16,Cantonese,113.0,23.0,yuec1235,1940,,Patrilineal,Limited polygyny,Bride-wealth
+Ed2,Lolo,103.0,29.0,sich1238,1940,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ed3,Manchu,126.0,45.0,manc1252,1920,Present,Patrilineal,Monogamous,Bride-wealth
+Ed4,Miao,107.0,26.0,horn1235,1940,Absent,Mixed,Limited polygyny,Bride-wealth
+Ed5,Japanese,136.0,35.0,nucl1643,1950,Present,Bilateral,Monogamous,Gift exchange
+Ed6,Min Chinese,115.0,24.0,chao1239,1920,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ac39,Nyasa,35.0,-13.0,mwer1247,1920,,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Ed7,Okinawans,127.8,26.16,cent2126,1950,Present,Mixed,Monogamous,Token bride-wealth
+Ed8,Minchia,100.0,26.0,cent2004,1930,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ed9,Li,109.0,19.0,hlai1239,1930,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ee1,Adi,95.0,28.0,bori1243,1940,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ee2,Burusho,75.0,37.0,buru1296,1930,Present,Patrilineal,Limited polygyny,Token bride-wealth
+Ee3,Lepcha,89.0,28.0,lepc1244,1930,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ee4,Central Tibetans,91.0,30.0,dbus1238,1920,Present,Patrilineal,Polyandrous,Dowry
+Ee5,Shina,73.0,35.0,shin1264,1870,Present,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ee6,Sherpa,87.0,28.0,sher1255,1950,Present,Patrilineal,Polyandrous,Dowry
+Ee7,Kachari,90.0,27.0,kach1279,1840,,Patrilineal,Limited polygyny,Bride-wealth
+Ac4,Kuba,22.0,-5.0,bush1247,1910,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ee8,Magar,84.0,28.0,west2418,1950,Present,Patrilineal,Limited polygyny,Dowry
+Ef1,Santal,87.0,24.0,sant1410,1940,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ef10,Bihari,86.0,25.0,mait1250,1880,,Patrilineal,,Bride-wealth
+Ef11,Uttar Pradesh,83.0,26.0,bhoj1244,1945,Present,Mixed,Limited polygyny,Gift exchange
+Ef2,Bengali,88.0,23.0,beng1280,1940,Present,Mixed,Limited polygyny,Dowry
+Ef3,Indo-Iranian,75.0,30.0,sans1269,-800,,Mixed,"Polygyny, non-sororal cohabit",Bride-wealth
+Ef4,Ho,85.0,22.0,hooo1248,1920,,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ef5,Bhil,74.0,22.0,bhil1251,1900,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ef6,Kurukh,85.0,23.0,kuru1302,1940,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ef7,Pahari,78.0,30.0,garh1243,1950,Present,Mixed,Limited polygyny,Bride-wealth
+Ac40,Sena,35.0,-18.0,nucl1396,1900,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Ef8,Kashmiri,75.0,34.0,kash1277,1950,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ef9,Gujarati,77.0,20.0,guja1252,1920,Present,Patrilineal,Limited polygyny,Bride-wealth
+Eg1,Chenchu,79.0,16.0,chen1255,1940,Absent,Patrilineal,Monogamous,Token bride-wealth
+Eg10,Telugu,79.0,18.0,telu1262,1950,Present,Patrilineal,Limited polygyny,Dowry
+Eg11,Koya,78.0,19.0,koya1251,1960,,Patrilineal,"Polygyny, sororal cohabit",
+Eg12,Khond,82.0,18.0,kuii1252,1940,,Patrilineal,Limited polygyny,Bride-wealth
+Eg13,Muria Gond,81.0,20.0,west2408,1941,Present,Patrilineal,Limited polygyny,Bride-wealth
+Eg14,Reddi,82.0,18.0,mukh1238,1940,Present,Patrilineal,Limited polygyny,Token bride-wealth
+Eg2,Tamil,79.0,11.0,tami1289,1880,Present,Patrilineal,Limited polygyny,Dowry
+Eg3,Madia,81.0,19.0,mari1414,1938,Absent,Patrilineal,"Polygyny, sororal cohabit",Bride-wealth
+Ac41,Makonde,40.0,-11.0,mako1251,1900,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Eg4,Toda,77.0,12.0,toda1252,1900,Absent,Duolateral,Polyandrous,Token bride-wealth
+Eg5,Kodavas,76.0,12.0,koda1255,1930,Present,Patrilineal,Monogamous,Insignificant
+Eg6,Kerala,76.0,11.0,mala1464,1799,Present,Matrilineal,Limited polygyny,Insignificant
+Eg7,Hill Bhuiya,85.0,21.0,oriy1255,1930,Present,Patrilineal,Monogamous,Bride-wealth
+Eg8,Kol,85.0,22.0,mund1320,1940,Present,Ambilineal,Limited polygyny,Bride-wealth
+Eg9,Baiga,81.0,22.0,chha1249,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Eh1,Andamanese,93.0,12.0,akab1249,1870,Absent,Bilateral,Monogamous,Insignificant
+Eh10,Betsileo,47.0,-22.0,bets1235,,,Patrilineal,"Polygyny, non-sororal cohabit",Token bride-wealth
+Eh2,Merina,46.0,-19.0,meri1243,1900,Absent,Duolateral,Limited polygyny,Token bride-wealth
+Eh3,Tanala,47.0,-22.0,tana1285,1930,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ac42,Makua,39.0,-15.0,makh1264,1900,,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-service
+Eh4,Vedda,81.0,8.0,vedd1240,1900,Absent,Matrilineal,Monogamous,Token bride-wealth
+Eh5,Nicobarese,92.77,9.17,carn1240,1890,Absent,Bilateral,Limited polygyny,Insignificant
+Eh6,Sinhalese,80.0,7.0,sinh1246,1950,Present,Quasi-lineages,Monogamous,Dowry
+Eh7,Antandroy,46.0,-25.0,tand1256,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Eh8,Sakalava,43.93,-21.0,saka1291,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Insignificant
+Eh9,Antaisaka,47.75,-22.9,tesa1236,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ei1,Garo,91.0,26.0,garo1247,1900,Absent,Matrilineal,Limited polygyny,Insignificant
+Ei10,Chakma,92.0,23.0,chak1266,1870,Not aboriginal but present,Patrilineal,Limited polygyny,Bride-wealth
+Ei11,Aimol,94.0,25.0,aimo1244,1910,Absent,Patrilineal,Limited polygyny,Bride-service
+Ei12,Thado,94.0,25.0,thad1238,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Aa7,Naron,24.0,-20.0,naro1249,1910,Absent,Bilateral,Limited polygyny,Token bride-wealth
+Ac43,Mambwe,32.0,9.0,mamb1296,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ei13,Angami,94.0,26.0,anga1288,1910,Absent,Patrilineal,Monogamous,Token bride-wealth
+Ei14,Ao,94.0,27.0,aona1235,1920,Absent,Patrilineal,Monogamous,Token bride-wealth
+Ei15,Rengma,94.0,26.0,sout2732,1930,,Patrilineal,Limited polygyny,Bride-wealth
+Ei16,Sema,95.0,26.0,sumi1235,1910,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ei17,Karbi,94.0,26.0,karb1241,1900,,Patrilineal,Limited polygyny,Insignificant
+Ei18,Palaung,97.0,23.0,shwe1236,1920,Absent,Bilateral,Limited polygyny,Bride-wealth
+Ei19,Chin,94.0,22.0,asho1236,1940,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ei2,Lhota,94.0,27.0,loth1237,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ei20,Kuki,92.0,23.0,lush1249,1940,,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ei3,Burmese,95.0,20.0,nucl1310,1950,Present,Bilateral,Monogamous,Dowry
+Ac5,Lamba,28.0,-13.0,lamb1271,1920,Absent,Matrilineal,Limited polygyny,Bride-service
+Ei4,Maras,93.0,22.0,mara1382,1930,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ei5,Kachin,97.0,26.0,kach1280,1940,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ei6,Purum,94.0,25.0,puru1266,1930,Not aboriginal but present,Patrilineal,Limited polygyny,Bride-service
+Ei7,Karen,97.19,17.12,pwow1235,1910,Absent,Bilateral,Monogamous,Insignificant
+Ei8,Khasi,92.0,26.0,khas1269,1900,Absent,Matrilineal,Monogamous,Insignificant
+Ei9,Mogh,92.64,20.49,rakh1245,1880,Not aboriginal but present,Patrilineal,Limited polygyny,Bride-wealth
+Ej1,Lamet,101.0,20.0,lame1256,1940,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ej10,Rade,108.0,13.0,rade1240,1950,Absent,Matrilineal,Limited polygyny,Dowry
+Ej11,Cham,108.0,11.0,east2563,1950,Present,Matrilineal,Limited polygyny,Token bride-wealth
+Ej12,Lawa,98.0,18.0,west2396,1960,Present,Patrilineal,Monogamous,Bride-wealth
+Ac6,Ndembu,26.0,-11.0,lund1266,1930,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ej13,Muong,105.0,21.0,muon1246,1940,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ej14,Senoi,102.0,4.0,sema1266,1960,Absent,Bilateral,Limited polygyny,Insignificant
+Ej15,Ancient Khmer,104.0,13.0,oldk1249,1292,Present,Bilateral,Limited polygyny,Token bride-wealth
+Ej16,Negri Sembilan,102.25,2.58,nege1240,1958,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ej2,Mnong Gar,107.0,12.0,east2333,1940,Absent,Matrilineal,Limited polygyny,Gift exchange
+Ej3,Semang,101.0,5.0,kens1248,1920,Absent,Bilateral,Limited polygyny,Insignificant
+Ej4,Annamese,107.0,17.0,viet1252,1950,Present,Patrilineal,"Polygyny, non-sororal cohabit",Token bride-wealth
+Ej5,Khmer,105.0,12.0,cent1989,1950,Present,Bilateral,Limited polygyny,Bride-wealth
+Ej6,Moken,98.28,11.78,moke1242,1920,Absent,Bilateral,Limited polygyny,Insignificant
+Ej7,Akha,100.0,21.0,akha1245,1950,Absent,Patrilineal,Limited polygyny,Insignificant
+Ac7,Yao,36.0,-13.0,yaoo1241,1920,Absent,Matrilineal,Limited polygyny,Insignificant
+Ej8,Malays,103.0,5.0,mala1479,1940,Present,Bilateral,Limited polygyny,Bride-wealth
+Ej9,Thai,100.0,15.0,thai1261,1940,Present,Bilateral,Limited polygyny,Token bride-wealth
+Ia1,Atayal,121.0,24.0,atay1247,1930,Absent,Mixed,Monogamous,Bride-wealth
+Ia10,Bunun,121.0,24.0,bunu1267,1930,Absent,Patrilineal,Monogamous,Bride-wealth
+Ia11,Puyuma,121.0,23.0,puyu1239,1930,Present,Ambilineal,Monogamous,Insignificant
+Ia12,Sugbuanon,123.65,10.2,cebu1242,1950,Present,Bilateral,Monogamous,Bride-wealth
+Ia13,Badjau Tawi-Tawi,119.97,5.09,sout2918,1960,Absent,Bilateral,Monogamous,Bride-wealth
+Ia14,Tao,121.55,22.05,yami1254,1930,Absent,Bilateral,Monogamous,Insignificant
+Ia15,Manobo,126.0,8.0,agus1235,1920,Absent,Bilateral,Limited polygyny,Bride-wealth
+Ia16,Kalinga,121.0,18.0,lubu1243,1910,Absent,Bilateral,Monogamous,Insignificant
+Ac8,Yombe,13.0,-5.0,yomb1244,1930,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ia17,Bilaan,125.0,6.0,koro1310,1910,,Bilateral,Limited polygyny,Bride-wealth
+Ia18,Bisayan,123.0,10.0,akla1241,1950,,Bilateral,Monogamous,Insignificant
+Ia2,Sagada,121.0,17.0,nort2877,1950,Present,Bilateral,Monogamous,Gift exchange
+Ia3,Ifugao,121.0,17.0,tuwa1243,1920,Absent,Bilateral,Monogamous,Bride-wealth
+Ia4,Subanun,123.0,8.0,cent2089,1950,Absent,Bilateral,Limited polygyny,Bride-wealth
+Ia5,Hanunoo,121.0,13.0,hanu1241,1950,Absent,Bilateral,Limited polygyny,Bride-service
+Ia6,Paiwan,120.77,22.44,paiw1248,1930,Absent,Ambilineal,Limited polygyny,Bride-wealth
+Ia7,Tagbanua,119.0,10.0,tagb1258,1950,Absent,Bilateral,Limited polygyny,Bride-service
+Ia8,Bontok,121.0,17.0,cent2292,1900,Absent,Bilateral,Monogamous,Bride-service
+Ia9,Ami,121.05,22.7,amis1246,1930,Present,Matrilineal,Monogamous,Insignificant
+Ac9,Ngoni,33.0,-12.0,ngon1269,1940,Absent,Quasi-lineages,"Polygyny, non-sororal separate quarters",Token bride-wealth
+Ib1,Iban,112.0,2.0,iban1264,1950,Absent,Bilateral,Monogamous,Insignificant
+Ib2,Javanese,110.0,-7.0,java1254,1950,Present,Bilateral,Limited polygyny,Insignificant
+Ib3,Balinese,115.02,-8.18,bali1278,1950,Present,Patrilineal,Limited polygyny,Token bride-wealth
+Ib4,Toba Batak,99.0,2.0,bata1289,1930,Present,Patrilineal,Limited polygyny,Bride-wealth
+Ib5,Kadazan-Dusun,117.0,6.0,cent2100,1920,Not aboriginal but present,Bilateral,Limited polygyny,Bride-wealth
+Ib6,Minangkabau,101.0,-1.0,mina1268,1920,Present,Matrilineal,Limited polygyny,Insignificant
+Ib7,Mentaweians,100.23,-2.93,ment1249,1920,Absent,Ambilineal,Monogamous,Bride-service
+Ib8,Anak Dalam,103.0,-3.0,kubu1239,1900,Absent,Bilateral,Limited polygyny,Bride-service
+Ib9,Punan,115.0,3.0,puna1275,1950,,Bilateral,Limited polygyny,Bride-wealth
+Ic1,Macassarese,119.69,-5.31,maka1311,1940,Present,Ambilineal,Limited polygyny,Bride-wealth
+Ad1,Bajuni,41.0,-2.0,baju1245,1950,Absent,Patrilineal,Monogamous,Bride-wealth
+Ic10,Tobelorese,128.0,1.0,tobe1252,1910,Absent,Bilateral,Monogamous,Bride-wealth
+Ic11,Ambonese,128.18,-3.71,ambo1250,1950,Absent,Mixed,Monogamous,Bride-wealth
+Ic12,Sumbawanese,117.27,-8.63,sumb1241,1951,Absent,Bilateral,Monogamous,Insignificant
+Ic13,Kodi,119.07,-9.66,kodi1247,1950,,Duolateral,,Bride-wealth
+Ic2,Alorese,124.26,-8.22,abui1241,1940,Absent,Mixed,Limited polygyny,Bride-wealth
+Ic3,Belu,126.0,-9.0,tetu1245,1950,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ic4,Rotinese,123.18,-10.71,term1237,1920,,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ic5,Toradja,121.0,-2.0,pamo1252,1910,Absent,Bilateral,Monogamous,Bride-wealth
+Ic6,Tanimbarese,130.96,-8.19,sela1259,1930,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ic7,Ili-Mandiri,122.85,-8.33,lama1277,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ad10,Shambaa,38.0,-5.0,sham1280,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ic8,Kei,133.07,-5.58,keii1239,1890,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ic9,Sumbanese,120.0,-10.0,kamb1299,1930,Present,Patrilineal,Limited polygyny,Gift exchange
+Id1,Northern Aranda,134.0,-24.0,east2379,1900,Absent,Duolateral,"Polygyny, sororal cohabit",Dowry
+Id10,Walbiri,132.0,-22.0,warl1254,1930,Absent,Duolateral,"Polygyny, sororal cohabit",Token bride-wealth
+Id11,Gidjingali,134.32,-12.29,gunn1248,1950,Absent,Duolateral,"Polygyny, non-sororal cohabit",Woman exchange
+Id12,Yir Yoront,142.0,-15.0,jirj1239,1930,Absent,Patrilineal,Limited polygyny,Insignificant
+Id13,Anindilyagwa,136.6,-13.99,anin1240,1930,Absent,Duolateral,"Polygyny, sororal cohabit",Insignificant
+Id2,"Yolngu, Dhuwal",135.96,-12.48,dhuw1249,1930,Absent,Duolateral,"Polygyny, sororal cohabit",Bride-service
+Id3,Tiwi,130.81,-11.56,tiwi1244,1920,Absent,Matrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Id4,Diyari,138.0,-28.0,dier1241,1900,Absent,Matrilineal,"Polygyny, sororal cohabit",Woman exchange
+Ad11,Bena,36.0,-9.0,bena1262,1930,Absent,Mixed,"Polygyny, non-sororal separate quarters",Bride-wealth
+Id5,Kariyarra,118.0,-21.0,kari1304,1910,Absent,Duolateral,"Polygyny, sororal cohabit",Woman exchange
+Id6,Wikmunkan,142.0,-14.0,wikm1247,1920,Absent,Patrilineal,"Polygyny, sororal cohabit",Dowry
+Id7,Murriny Patha,130.0,-14.0,murr1258,1940,Absent,Patrilineal,"Polygyny, non-sororal cohabit",
+Id8,Tasmanians (northwestern),146.0,-42.0,port1278,1830,Absent,,Limited polygyny,Insignificant
+Id9,Ngiyambaa,146.0,-32.0,wang1291,1910,Absent,Duolateral,Limited polygyny,Woman exchange
+Ie1,Mee,136.0,-4.0,ekar1243,1950,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ie10,Motu,147.0,-9.0,motu1246,1950,Absent,Mixed,,Bride-wealth
+Ie11,Kakoli,144.0,-6.0,umbu1258,1950,Absent,Patrilineal,Limited polygyny,Gift exchange
+Ie12,Kwoma,142.0,-4.0,kwom1262,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ie13,Kiwai,143.0,-9.0,sout2949,1920,Absent,Patrilineal,Limited polygyny,Woman exchange
+Ad12,Gusii,35.0,-1.0,gusi1247,1940,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ie14,Miriam,144.06,-9.91,meri1244,1900,Absent,Patrilineal,Limited polygyny,Woman exchange
+Ie15,Abelam,143.09,-3.79,ambu1247,1930,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ie16,Kutubu,143.0,-6.0,foii1241,1940,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ie17,Siane,145.0,-6.0,sian1257,1940,Absent,Patrilineal,,Bride-wealth
+Ie18,Kimam,138.46,-7.52,kima1246,1940,Absent,Mixed,Limited polygyny,Woman exchange
+Ie19,Marind-Amin,139.0,-8.0,nucl1622,1910,Absent,Patrilineal,Monogamous,Woman exchange
+Ie2,Wantoat,146.53,-6.15,want1252,1920,Absent,Mixed,"Polygyny, non-sororal separate quarters",Woman exchange
+Ie20,Koita,147.0,-9.0,koit1244,1900,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ie21,Mailu,149.0,-10.0,mail1248,1900,Absent,Patrilineal,Monogamous,Gift exchange
+Ie22,Mekeo,147.0,-9.0,meke1243,1900,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Aa8,/Xam,23.0,-30.0,xamm1241,1850,Absent,Bilateral,Limited polygyny,Bride-service
+Ad13,Kiga,30.0,-3.0,chig1238,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ie23,Muju,141.0,-6.0,sout2940,1950,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ie24,Koiari,148.0,-9.0,gras1249,1870,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ie25,Mafulu,147.0,-8.0,fuyu1242,1920,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ie26,Ngarawapum,146.0,-6.0,adze1240,1940,Absent,Patrilineal,Limited polygyny,Woman exchange
+Ie27,Banaro,144.34,-4.56,bana1292,1910,Absent,Patrilineal,Monogamous,Woman exchange
+Ie28,Busama,147.26,-6.69,buga1250,1940,Absent,Duolateral,Limited polygyny,Woman exchange
+Ie29,Manam,145.03,-4.08,mana1295,1930,Absent,Patrilineal,Limited polygyny,Insignificant
+Ie3,Arapesh,144.0,-4.0,buki1249,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Insignificant
+Ie30,Mimika,135.0,-4.0,kamo1255,1950,Absent,Matrilineal,Monogamous,Woman exchange
+Ie31,Fore,145.0,-6.0,fore1270,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad14,Luguru,38.0,-8.0,lugu1238,1930,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ie32,Sio,147.0,-6.0,sioo1240,1964,Absent,Mixed,Monogamous,Bride-wealth
+Ie33,Soromadja,138.0,-2.0,nucl1595,1950,Absent,Patrilineal,Limited polygyny,Woman exchange
+Ie34,Bgu,139.6,-2.34,bong1287,1960,,Bilateral,Limited polygyny,Bride-wealth
+Ie35,Iatmul,143.0,-4.0,iatm1242,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ie36,Samarokena,140.0,-3.0,sama1240,1950,,Bilateral,Limited polygyny,Woman exchange
+Ie37,Star Mountain,141.0,-5.0,ngal1298,1960,,Patrilineal,Limited polygyny,Bride-wealth
+Ie38,Dani,139.0,-4.0,midg1235,1960,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Gift exchange
+Ie39,Elema,145.31,-7.82,orok1267,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ie4,Wogeo,144.1,-3.24,woge1237,1930,Absent,Duolateral,"Polygyny, non-sororal cohabit",Gift exchange
+Ie5,Keraki,142.0,-9.0,namb1293,1930,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Woman exchange
+Ad15,Iwa,32.0,-10.0,nyam1275,1900,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ie6,Waropen,137.23,-2.14,waro1242,1930,Absent,Patrilineal,Limited polygyny,Gift exchange
+Ie7,Enga,144.0,-6.0,enga1252,1950,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ie8,Purari,145.0,-7.0,pura1257,1910,Absent,Patrilineal,"Polygyny, non-sororal cohabit",Bride-wealth
+Ie9,Orokaiva,148.0,-9.0,orok1269,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+If1,Palauans,134.54,7.45,pala1344,1940,Absent,Mixed,Limited polygyny,Bride-wealth
+If10,Nomoians,152.74,6.89,mort1237,1940,,Matrilineal,Monogamous,Insignificant
+If11,Kosraeans,162.98,5.31,kosr1238,1860,Absent,Matrilineal,Limited polygyny,Insignificant
+If12,Bikinians,165.29,11.7,rali1241,1940,Absent,Matrilineal,Monogamous,Insignificant
+If13,Nauruans,166.92,-0.53,naur1243,1900,Absent,Mixed,Limited polygyny,Insignificant
+If14,Makin,172.99,3.38,bana1287,1890,Absent,Ambilineal,Limited polygyny,Gift exchange
+Ad16,Ngonde,34.0,-10.0,ngon1268,1920,Absent,Patrilineal,"Polygyny, sororal separate quarters",Bride-wealth
+If15,Carolinians,145.76,15.21,caro1242,1930,Absent,Matrilineal,Monogamous,Insignificant
+If16,Lamotrek,146.38,7.46,lamo1243,1960,Absent,Matrilineal,Monogamous,Insignificant
+If17,Marshallese - Jaluit atoll,169.49,6.28,rali1241,1900,Absent,Matrilineal,Limited polygyny,Insignificant
+If2,Trukese,151.6,7.34,chuu1238,1940,Absent,Mixed,Monogamous,Insignificant
+If3,Majuro,171.13,7.09,rata1243,1940,Absent,Mixed,Monogamous,Insignificant
+If4,Ifaluk,144.46,7.25,nucl1479,1940,Absent,Mixed,Monogamous,Insignificant
+If5,Ponapeans,158.22,6.88,pohn1238,1910,Absent,Matrilineal,Limited polygyny,Insignificant
+If6,Yapese,138.13,9.55,yape1248,1910,Absent,Duolateral,Monogamous,Insignificant
+If7,Gilbert Onotoa,175.06,-1.47,nuii1237,1940,Absent,Ambilineal,Limited polygyny,Bride-wealth
+If8,Chamorro,145.71,15.13,cham1312,1950,Absent,Bilateral,Monogamous,Insignificant
+Ad17,Safwa,33.0,-8.0,safw1238,1920,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+If9,Ulithians,139.79,10.02,ulit1238,1900,Absent,Matrilineal,Monogamous,Bride-service
+Ig1,Siuai,155.0,-6.0,siwa1245,1940,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ig10,Usiai,147.0,-2.0,lele1270,1950,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Gift exchange
+Ig11,Rossel Islanders,154.14,-11.36,yele1255,1920,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ig12,Choiseulese,156.52,-6.69,vagh1249,1900,Absent,Ambilineal,Limited polygyny,Bride-wealth
+Ig13,Aua,142.85,-1.74,wuvu1239,1900,Absent,Matrilineal,"Polygyny, sororal cohabit",Insignificant
+Ig14,Dahuni,149.91,-10.41,suau1242,1900,Absent,Matrilineal,Limited polygyny,Gift exchange
+Ig15,Bakovi,150.05,-5.42,bola1250,1950,,Patrilineal,,
+Ig16,Bwaidoga,150.33,-9.44,bwai1242,1950,,Ambilineal,,
+Ig17,Kombe,149.53,-4.67,mudu1242,1950,,Patrilineal,,Bride-wealth
+Ad18,Bende,31.0,-7.0,bend1258,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ig18,Kwaio,161.0,-9.0,kwai1243,1960,,Mixed,Limited polygyny,Bride-wealth
+Ig19,Molima,151.0,-10.0,moli1248,1950,,Ambilineal,,Bride-wealth
+Ig2,Trobriands,151.09,-8.43,kili1267,1910,Absent,Matrilineal,Limited polygyny,Gift exchange
+Ig20,Kaoka,159.82,-9.49,long1395,1920,Absent,Matrilineal,Monogamous,Bride-wealth
+Ig21,Tangu,153.31,-3.38,tang1348,1930,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ig3,Kurtatchi,154.91,-5.6,tinp1237,1930,Absent,Mixed,"Polygyny, sororal separate quarters",Bride-wealth
+Ig4,Lesu,151.66,-3.06,nots1237,1930,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ig5,Dobuans,151.0,-10.0,dobu1241,1920,Absent,Matrilineal,Monogamous,Gift exchange
+Ig6,Ulawans,161.44,-9.63,saaa1240,1900,Absent,Ambilineal,Limited polygyny,Bride-wealth
+Ig7,Lakalai,150.81,-5.5,naka1262,1950,Absent,Mixed,"Polygyny, sororal cohabit",Bride-wealth
+Ad19,Fipa,31.0,-8.0,fipa1238,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ig8,Simboese,157.0,-8.0,simb1256,1910,,Ambilineal,Limited polygyny,Bride-wealth
+Ig9,Manus,147.0,-2.0,tita1241,1920,Absent,Duolateral,Limited polygyny,Gift exchange
+Ih1,Mota,167.7,-13.84,mota1237,1890,Absent,Matrilineal,"Polygyny, sororal cohabit",Bride-wealth
+Ih10,Tannese,169.44,-19.6,sout2869,1920,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ih11,Epi,168.17,-16.61,lame1260,1920,,Patrilineal,,Bride-wealth
+Ih12,Eromangans,169.16,-18.85,siee1239,1920,,Patrilineal,Limited polygyny,Bride-wealth
+Ih13,Ranon,168.15,-16.18,nort2839,1920,,Duolateral,Limited polygyny,Woman exchange
+Ih14,Mbau Fijians,178.32,-17.81,bauu1243,1840,Absent,Patrilineal,Limited polygyny,Bride-wealth
+Ih2,Seniang,167.47,-16.51,sout2857,1930,Absent,Patrilineal,"Polygyny, sororal cohabit",Bride-wealth
+Ih3,Bunlap,168.22,-15.95,saaa1241,1950,Absent,Duolateral,Limited polygyny,Woman exchange
+Ad2,Nyoro,32.0,2.0,nyor1246,1950,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ih4,Lau,-179.31,-17.74,laua1243,1920,Absent,Patrilineal,"Polygyny, sororal cohabit",Gift exchange
+Ih5,Ajie,165.47,-21.37,ajie1238,1860,Absent,Patrilineal,,Woman exchange
+Ih6,Rotumans,177.07,-12.5,rotu1241,1890,Absent,Mixed,Monogamous,Insignificant
+Ih7,Lifu,167.23,-20.94,dehu1237,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ih8,Vanua Levu,178.32,-17.81,nort2843,1940,Absent,Duolateral,Limited polygyny,Gift exchange
+Ih9,Santa Cruz Islanders,165.85,-10.73,natu1246,1930,Absent,Matrilineal,Limited polygyny,Bride-wealth
+Ii1,American Samoans,-172.41,-13.68,samo1305,1920,Absent,Ambilineal,Limited polygyny,Gift exchange
+Ii10,Rennell Islanders,160.42,-11.74,renn1242,1950,Absent,Bilateral,Limited polygyny,Insignificant
+Ii12,Tongans,-175.07,-19.74,tong1325,1920,Absent,Ambilineal,Limited polygyny,Insignificant
+Ii13,Uveans,-176.17,-13.28,wall1257,1830,Absent,Ambilineal,Limited polygyny,Insignificant
+Ad20,Nyamwezi,33.0,-5.0,nyam1276,1920,Absent,Ambilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ii14,Upolu Samoans,-171.77,-13.94,samo1305,1829,Absent,Ambilineal,Limited polygyny,Gift exchange
+Ii2,Tikopia,168.83,-12.29,tiko1237,1930,Absent,Mixed,"Polygyny, non-sororal separate quarters",Gift exchange
+Ii3,Pukapukans,-165.84,-10.89,puka1242,1930,Absent,Mixed,Monogamous,Gift exchange
+Ii4,Ellice,178.68,-7.48,tuva1244,1890,Absent,Ambilineal,Limited polygyny,Gift exchange
+Ii5,Ontong Java,159.7,-5.48,onto1237,1920,Absent,Ambilineal,Limited polygyny,Insignificant
+Ii6,Tokelau,-171.85,-9.2,toke1240,1900,Absent,Ambilineal,Limited polygyny,Insignificant
+Ii7,Kapingamarangi,154.8,1.09,kapi1249,1910,Absent,Bilateral,Limited polygyny,Insignificant
+Ii8,Futunans,-178.11,-14.31,east2447,1840,Absent,Ambilineal,Limited polygyny,Insignificant
+Ii9,Niueans,-169.86,-19.05,niue1239,1840,Absent,Ambilineal,Limited polygyny,Insignificant
+Ij1,Mangaians,-157.91,-21.93,raro1241,1820,Absent,Ambilineal,"Polygyny, sororal cohabit",Insignificant
+Ad21,Pimbwe,31.0,-7.0,pimb1238,1930,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ij10,Tongarevans,-158.03,-9.02,penr1237,1900,Absent,Bilateral,Limited polygyny,Insignificant
+Ij2,Māori,176.31,-38.41,maor1246,1820,Absent,Ambilineal,"Polygyny, non-sororal cohabit",Insignificant
+Ij3,Marquesans,-140.08,-8.9,nort2845,1900,Absent,Bilateral,Polyandrous,Insignificant
+Ij4,Manihikians,-160.98,-10.41,raka1237,1850,Absent,Bilateral,Limited polygyny,Insignificant
+Ij5,Raroians,-142.31,-15.94,tuam1242,1900,Absent,Ambilineal,Limited polygyny,Insignificant
+Ij6,Hawaiians,-155.83,19.89,hawa1245,1800,Absent,Ambilineal,Limited polygyny,Insignificant
+Ij7,Mangarevans,-134.97,-23.12,mang1401,1900,Absent,Ambilineal,Limited polygyny,Insignificant
+Ij8,Tahitians,-149.54,-17.71,tahi1242,1900,Absent,Ambilineal,Limited polygyny,Insignificant
+Ij9,Easter Islanders,-109.36,-27.12,rapa1244,1860,Absent,Ambilineal,Limited polygyny,Insignificant
+Aa9,Hadza,35.0,-3.0,hadz1240,1910,Absent,Bilateral,Limited polygyny,Bride-wealth
+Ad22,Sukuma,34.0,-3.0,suku1261,1950,Absent,Ambilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad23,Sangu,34.0,-8.0,sang1330,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad24,Gogo,36.0,-7.0,gogo1263,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad25,Rangi,36.0,-5.0,lang1320,1900,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad26,Turu,34.0,-5.0,nyat1246,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad27,Kwere,39.0,-7.0,kwer1261,1880,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad28,Zigula,38.79,-5.84,zigu1242,1880,Absent,Matrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad29,Hadimu,39.43,-6.07,pemb1239,1930,Absent,Ambilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad3,Chagga,37.0,-3.0,moch1256,1910,Absent,Patrilineal,"Polygyny, non-sororal separate quarters",Bride-wealth
+Ad30,Digo,39.0,-4.0,digo1243,1890,Absent,Duolateral,"Polygyny, non-sororal separate quarters",Bride-wealth
+Nd26,Wadatkuht,-120.0,41.0,sout2967,1870,Absent,Bilateral,Monogamous,Insignificant
+Nd39,Spring Valley Shoshoni,-115.0,40.0,west2622,1870,Absent,Bilateral,Limited polygyny,Insignificant

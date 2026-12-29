@@ -1,0 +1,452 @@
+---
+title: "Regression Tables"
+engine: knitr
+---
+
+::: {.callout-tip collapse="true" appearance="simple"}
+## Run this notebook yourself
+
+Download the [course repository](https://github.com/basm92/aerc) (green *Code* button, then *Download ZIP*), open the folder as a project in Positron, RStudio or VS Code, and run this set-up code first. It only sets the colours and style of the figures. The packages you need are listed in [requirements.md](https://github.com/basm92/aerc/blob/main/requirements.md).
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+source("notebooks/_common.R")
+```
+
+## Python
+
+```{python}
+exec(open("notebooks/_common.py").read())
+```
+
+:::
+:::
+
+Your regression table is the part of your paper that readers look at first, and often the only part they study closely. A good table can be understood **without reading the text around it**. This notebook shows how to get there with `modelsummary` in R and `etable` from `pyfixest` in Python.
+
+::: {.callout-note appearance="simple"}
+## What you will learn
+
+1. What belongs in a regression table, and what does not
+2. How to turn raw software output into a readable table
+3. How to make a table with descriptive statistics
+4. How to export a proper regression table to Word
+5. How to describe a table in words
+:::
+
+**Never copy numbers by hand.** If you change your sample next week, a table made by code updates itself. A table typed into Word does not, and typing errors are very hard to find.
+
+## The models
+
+We continue with the question from the [notebook on fixed effects](03_regression_fixed_effects.qmd): how is the share of women with higher education related to fertility in EU regions?
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+library(tidyverse)
+library(fixest)
+library(modelsummary)
+
+panel <- read_csv("data/nuts2_panel.csv") |>
+  mutate(log_gdp = log(gdp_pps))
+
+models <- list(
+  feols(tfr ~ tertiary_f,                   data = panel, cluster = ~geo),
+  feols(tfr ~ tertiary_f | geo + year,      data = panel, cluster = ~geo),
+  feols(tfr ~ tertiary_f + log_gdp + unemp | geo + year,         data = panel, cluster = ~geo),
+  feols(tfr ~ tertiary_f + log_gdp + unemp | geo + country^year, data = panel, cluster = ~geo)
+)
+```
+
+## Python
+
+```{python}
+import numpy as np
+import pandas as pd
+import pyfixest as pf
+
+panel = pd.read_csv("data/nuts2_panel.csv")
+panel["log_gdp"] = np.log(panel["gdp_pps"])
+
+cl = {"CRV1": "geo"}
+models = [
+    pf.feols("tfr ~ tertiary_f",              data=panel, vcov=cl),
+    pf.feols("tfr ~ tertiary_f | geo + year", data=panel, vcov=cl),
+    pf.feols("tfr ~ tertiary_f + log_gdp + unemp | geo + year",         data=panel, vcov=cl),
+    pf.feols("tfr ~ tertiary_f + log_gdp + unemp | geo + country:year", data=panel, vcov=cl),
+]
+```
+
+:::
+
+## Step 1: the default table
+
+One line gives you a table with one column per model.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+modelsummary(models)
+```
+
+## Python
+
+```{python}
+pf.etable(models)
+```
+
+:::
+
+This is fine for yourself while you are working. It is not ready for a reader:
+
+- `tertiary_f` and `log_gdp` are names from your data file. A reader does not know what they mean.
+- Some statistics are of no use here. Nobody will discuss the AIC of your model.
+- It is not clear what was estimated: what is the outcome? How were standard errors computed? Which observations were used?
+
+## Step 2: a table for readers
+
+Good tables have the same few ingredients:
+
+| Ingredient | Why |
+|---|---|
+| Outcome variable, in words | Otherwise the numbers mean nothing |
+| Readable variable names, **with units** | "Women with higher education (%)", not `tertiary_f` |
+| Coefficient, with the standard error in brackets below | The estimate and its precision |
+| Which fixed effects are included | Tells the reader what is compared with what |
+| Number of observations | Shows whether the sample changes between columns |
+| Notes | Sample, period, type of standard errors, meaning of the stars, data source |
+
+::: {.panel-tabset group="language"}
+
+## R
+
+`coef_map` chooses, renames and orders the variables; everything you leave out is dropped. `gof_map` does the same for the statistics at the bottom.
+
+```{r}
+#| label: tbl-main
+#| tbl-cap: "Female higher education and fertility in EU regions, 2000-2024"
+names(models) <- c("(1)", "(2)", "(3)", "(4)")
+
+variables <- c(
+  tertiary_f = "Women with higher education (%)",
+  log_gdp    = "GDP per capita (log)",
+  unemp      = "Unemployment rate (%)"
+)
+
+statistics <- tribble(
+  ~raw,               ~clean,              ~fmt,
+  "FE: geo",          "Region FE",         0,
+  "FE: year",         "Year FE",           0,
+  "FE: country^year", "Country x year FE", 0,
+  "nobs",             "Observations",      0,
+  "r2.within",        "Within R2",         3
+)
+
+modelsummary(
+  list("Outcome: total fertility rate" = models),
+  shape    = "cbind",
+  coef_map = variables,
+  gof_map  = statistics,
+  fmt      = 4,
+  stars    = c("*" = 0.1, "**" = 0.05, "***" = 0.01),
+  notes    = "Standard errors clustered by region in brackets. Sample: NUTS-2 regions
+              of the EU, without the French overseas regions. Source: Eurostat."
+)
+```
+
+## Python
+
+`labels` renames variables, `felabels` renames fixed effects, and `model_stats` chooses the statistics at the bottom. In `coef_fmt`, `b` is the coefficient, `se` the standard error, and `*` asks for stars.
+
+```{python}
+#| label: tbl-main-py
+#| tbl-cap: "Female higher education and fertility in EU regions, 2000-2024"
+labels = {
+    "tfr": "Total fertility rate",
+    "tertiary_f": "Women with higher education (%)",
+    "log_gdp": "GDP per capita (log)",
+    "unemp": "Unemployment rate (%)",
+}
+fe_labels = {"geo": "Region FE", "year": "Year FE", "country:year": "Country x year FE"}
+
+table_options = dict(
+    drop="Intercept",
+    labels=labels,
+    felabels=fe_labels,
+    coef_fmt="b:.4f* \n (se:.4f)",
+    signif_code=[0.01, 0.05, 0.1],
+    model_stats=["N", "r2_within"],
+    model_stats_labels={"N": "Observations", "r2_within": "Within R2"},
+    notes="Standard errors clustered by region in brackets. *** p<0.01, ** p<0.05, * p<0.1. "
+          "Sample: NUTS-2 regions of the EU, without the French overseas regions. Source: Eurostat.",
+)
+pf.etable(models, **table_options)
+```
+
+:::
+
+Compare this with the default table. It contains fewer numbers and tells you more.
+
+A few choices deserve an explanation:
+
+- **Do not report the constant or the fixed effects.** They are not what the paper is about. Just say which ones are included.
+- **Within R²** is the share of the variation explained *after* taking out the fixed effects. The ordinary R² looks impressive in a fixed effects model (above 0.8 here), but only because the region effects do most of the work.
+- **Stars are optional.** Packages use different cut-offs: `etable` in Python has three stars for *p* < 0.001 by default, many journals use *p* < 0.01, and `modelsummary` shows none unless you ask. If you use stars, always explain them in the notes. Some journals, including those of the American Economic Association, prefer tables without stars.
+- **Order the columns as a story.** From the simplest comparison to the most demanding one. The reader sees what happens to the coefficient when the comparison becomes stricter.
+- **Watch the number of observations.** It changes between columns, because income and unemployment are missing for some region-years. If the coefficient changes as well, is that because of the control variables or because of the different sample? Estimate the first model again on the smaller sample to find out.
+
+### Decimals and units
+
+Too many decimals suggest a precision you do not have. Two or three *meaningful* digits are enough. Our coefficient is small (`r sprintf("%.4f", coef(models[[2]])[["tertiary_f"]])`) because education is measured in single percentage points. Instead of writing many zeros, you can change the unit: divide education by 10, and the coefficient becomes the change in fertility for *10 percentage points* more educated women. This changes nothing about the result, only how easy it is to read.
+
+## Step 3: descriptive statistics
+
+Before the regression table, a paper usually has a table that describes the data. The reader wants to know what a typical value is, how much the variables vary, and how many observations are missing.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+The formula reads as "rows ~ columns".
+
+```{r}
+#| label: tbl-desc
+#| tbl-cap: "Descriptive statistics"
+describe <- panel |>
+  transmute(
+    "Total fertility rate"            = tfr,
+    "Mean age at childbirth"          = age_birth,
+    "Women with higher education (%)" = tertiary_f,
+    "Female employment rate (%)"      = emp_f,
+    "Unemployment rate (%)"           = unemp,
+    "GDP per capita (1,000 PPS)"      = gdp_pps / 1000
+  )
+
+datasummary(All(describe) ~ N + Mean + SD + Min + Max, data = describe,
+            notes = "NUTS-2 regions of the EU, 2000-2024. PPS: purchasing power standards.")
+```
+
+## Python
+
+`pyfixest` uses the package `maketables` for its tables. That package also has a function for descriptive statistics.
+
+```{python}
+#| label: tbl-desc-py
+#| tbl-cap: "Descriptive statistics"
+import maketables as mt
+
+describe = panel.assign(gdp_1000=panel["gdp_pps"] / 1000)
+
+mt.DTable(
+    describe,
+    vars=["tfr", "age_birth", "tertiary_f", "emp_f", "unemp", "gdp_1000"],
+    stats=["count", "mean", "std", "min", "max"],
+    stats_labels={"count": "N", "mean": "Mean", "std": "SD", "min": "Min", "max": "Max"},
+    labels={"tfr": "Total fertility rate", "age_birth": "Mean age at childbirth",
+            "tertiary_f": "Women with higher education (%)", "emp_f": "Female employment rate (%)",
+            "unemp": "Unemployment rate (%)", "gdp_1000": "GDP per capita (1,000 PPS)"},
+    notes="NUTS-2 regions of the EU, 2000-2024. PPS: purchasing power standards.",
+).make(type="gt")
+```
+
+:::
+
+Always read this table critically before you run regressions. A minimum fertility rate of 0, or a maximum unemployment rate of 400, means that something went wrong in the data work. (This is how we discovered that Eurostat reports a fertility rate of 0 for some Slovenian regions; see [Getting data](01_getting_data.qmd).)
+
+## Step 4: a figure instead of a table
+
+If you want to compare *one* coefficient across many models, a figure is often clearer. The dot is the estimate and the line is the 95% confidence interval. If the line crosses zero, the estimate is not statistically different from zero at the 5% level.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+#| fig-height: 2.8
+modelplot(models, coef_map = variables["tertiary_f"], colour = col$blue) +
+  geom_vline(xintercept = 0, colour = col$grey) +
+  facet_wrap(~model, ncol = 1, strip.position = "left") +
+  labs(x = "Change in TFR per percentage point of women with higher education") +
+  theme(axis.text.y = element_blank(), strip.text.y.left = element_text(angle = 0))
+```
+
+## Python
+
+```{python}
+#| fig-height: 2.8
+fig, ax = plt.subplots(figsize=(7.2, 2.8))
+ax.axvline(0, color=col["grey"], lw=0.8)
+for i, m in enumerate(models):
+    lo, hi = m.confint().loc["tertiary_f"]
+    ax.plot([lo, hi], [i, i], color=col["blue"], lw=2)
+    ax.scatter(m.coef()["tertiary_f"], i, color=col["blue"], s=45, zorder=3)
+ax.set_yticks(range(len(models)), [f"({i + 1})" for i in range(len(models))])
+ax.set_xticks([-0.010, -0.005, 0, 0.005])
+ax.invert_yaxis()
+ax.set_xlabel("Change in TFR per percentage point of women with higher education")
+plt.show()
+```
+
+:::
+
+## Step 5: exporting to Word
+
+Most students write their paper in Word. The goal is a table that is a **real Word table**: you can still edit it, it uses the same font as your text, and it looks like a table in an economics journal. By convention that means:
+
+- horizontal rules only (at the top, below the header, and at the bottom), no vertical lines and no coloured cells;
+- the outcome variable and column numbers in the header;
+- standard errors in brackets under the coefficients;
+- notes in a smaller font directly below the table.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+`modelsummary` can write a Word file directly with `output = "table1.docx"`, but at the moment that file has no rules and loses the column numbers. The better route is to ask for a `flextable`, a table format made for Word, give it the journal style, and save it. Install the package once with `install.packages("flextable")`.
+
+```{r}
+#| eval: false
+library(flextable)
+
+# The journal style. Copy this function to the top of your script.
+save_word_table <- function(table, file) {
+  table |>
+    font(fontname = "Times New Roman", part = "all") |>
+    fontsize(size = 11, part = "all") |>
+    fontsize(size = 9, part = "footer") |>
+    padding(padding.top = 1, padding.bottom = 1, part = "all") |>
+    align(j = -1, align = "center", part = "all") |>
+    autofit() |>
+    save_as_docx(path = file)
+}
+
+modelsummary(
+  models,
+  coef_map = variables,
+  gof_map  = statistics,
+  fmt      = 4,
+  stars    = c("*" = 0.1, "**" = 0.05, "***" = 0.01),
+  notes    = "Standard errors clustered by region in brackets. Source: Eurostat.",
+  output   = "flextable"
+) |>
+  add_header_row(values = c("", "Total fertility rate"),
+                 colwidths = c(1, length(models))) |>
+  save_word_table("table1.docx")
+```
+
+`add_header_row` puts the outcome variable above the columns: one empty cell above the variable names, and one cell that spans all models.
+
+## Python
+
+`etable` writes Word files in this style by itself. Ask for `type="docx"` and give a file name. The other options are the same as before.
+
+```{python}
+#| eval: false
+pf.etable(
+    models,
+    type="docx",
+    file_name="table1.docx",
+    caption="Female higher education and fertility in EU regions",
+    docx_style={"font_name": "Times New Roman", "font_size_pt": 11, "first_col_width": "6cm"},
+    **table_options,
+)
+```
+
+The caption gets an automatic table number. If Word does not show it yet, select everything (Ctrl+A) and press F9 to update the numbering.
+
+You can also **replace a table inside a paper you are already writing**. This is useful when your sample changes and you want to update Table 1 without touching the text. Close the document in Word first, and keep a backup.
+
+```{python}
+#| eval: false
+import maketables as mt
+
+mt.ETable(models, **table_options).update_docx("./my_paper.docx", tab_num=1)
+```
+
+`tab_num=1` means the first table in the document. The file name needs a folder; `./` is the current one. This works well if the new table has the **same number of columns** as the old one. If it does not, export a new file and paste it in.
+
+:::
+
+This is what the exported table looks like in Word:
+
+![A regression table exported to Word with `modelsummary` and `flextable`.](images/word_table.png){width=75% fig-alt="Word table with four columns of coefficients, standard errors in brackets, fixed effects rows, observations and notes."}
+
+Some practical advice for Word:
+
+- **Copy the table from the exported file into your paper** as a table, not as a picture. When you paste, choose *Keep Source Formatting*.
+- **Let Word number your tables**: *References → Insert Caption*, and refer to them with *References → Cross-reference*. If you add a table later, all numbers update.
+- **Keep the table on one page**: select its rows, then *Paragraph → Line and Page Breaks → Keep with next*.
+- **Is the table too wide?** Remove columns before you make the font smaller. As a last resort, put it on a landscape page.
+- **Never change a number in Word.** Change the code and export again.
+
+The descriptive statistics are exported in the same way: in R with `datasummary(..., output = "flextable") |> save_word_table("table0.docx")`, and in Python with `mt.DTable(...).save(type="docx", file_name="./table0.docx", show=False)`.
+
+### Other formats
+
+**If you write in Quarto**, you do not have to export anything. Put the code in your document, and the table appears when you render to PDF, HTML or Word. Give the chunk a label that starts with `tbl-` and a caption, and you can refer to it in the text:
+
+```` markdown
+```{{r}}
+#| label: tbl-main
+#| tbl-cap: "Female higher education and fertility"
+modelsummary(models)
+```
+
+As @tbl-main shows, ...
+````
+
+**If you write in LaTeX**, use `output = "table1.tex"` in `modelsummary`, or `type="tex", file_name="table1.tex"` in `etable`.
+
+**For your presentation**, a table must often be made smaller to fit on a slide. The [example presentation](../slides/example_presentation/example_presentation.pdf) does this with `theme_latex(resize_width = ...)`; its [source file](../slides/example_presentation/example_presentation.txt) contains the code. On a slide, show fewer rows and columns than in the paper: only the numbers you are going to talk about.
+
+## Step 6: describing the table in words
+
+A table does not speak for itself. For your main coefficient, write down four things: the **comparison**, the **direction and size**, the **precision**, and **what it means**.
+
+```{r}
+#| include: false
+b2 <- coef(models[[2]])[["tertiary_f"]]; s2 <- se(models[[2]])[["tertiary_f"]]
+b4 <- coef(models[[4]])[["tertiary_f"]]; s4 <- se(models[[4]])[["tertiary_f"]]
+sd_tfr <- sd(panel$tfr)
+bg <- coef(models[[3]])[["log_gdp"]]
+```
+
+> Column 2 compares changes within regions over time, net of shocks common to all regions. A 10 percentage point larger increase in the share of women with higher education is associated with `r sprintf("%.2f", abs(10 * b2))` fewer children per woman (s.e. `r sprintf("%.3f", 10 * s2)`), which is about `r round(100 * abs(10 * b2) / sd_tfr)`% of a standard deviation of the fertility rate. The estimate is close to zero and statistically insignificant once regions are compared only with other regions in the same country and year (column 4). The relationship in column 2 therefore seems to reflect differences between countries rather than between regions.
+
+Compare it with a weak description of the same table:
+
+> Education has a significant negative effect on fertility (p < 0.01). GDP also has a significant effect. The R² is high, so the model is good.
+
+What is wrong here? It says nothing about size, claims causality ("effect"), ignores column 4, and confuses a high R² with a good research design.
+
+### Reading coefficients with logs
+
+GDP per capita is in logs, so its coefficient is about *percentage* changes. As a rule of thumb, divide by 100 to get the change in the outcome for a 1% increase. In column 3, a region whose income grows 10% more than elsewhere sees its fertility rate change by about `r sprintf("%.3f", bg)` × 0.10 = `r sprintf("%.2f", bg * 0.1)` children per woman.
+
+### Significant is not the same as important
+
+A coefficient can be statistically significant and still too small to matter. It can also be insignificant because the data are not precise enough, which is not evidence that there is no relationship. Look at the confidence interval: which values can you rule out? In column 4, with 95% confidence, a 10 percentage point increase in education goes together with a change in fertility between `r sprintf("%.2f", 10 * (b4 - 1.96 * s4))` and `r sprintf("%.2f", 10 * (b4 + 1.96 * s4))`. The larger negative estimate of column 2 lies outside this range.
+
+## Common mistakes
+
+- Variable names straight from the data file, or names without units
+- A screenshot of software output instead of a table
+- No mention of how standard errors were computed
+- Stars that are not explained, or that differ between tables
+- Ten columns, of which the text discusses two (move the rest to the appendix)
+- Interpreting every control variable as if it were a causal effect
+- Different samples in different columns without telling the reader
+
+## Exercises
+
+1. Change the unit of `tertiary_f` to 10 percentage points and make @tbl-main again. Which numbers change, and which do not?
+2. Estimate column 2 only on the region-years that are used in column 3. Add it to the table. Does the sample matter?
+3. Split the sample into two periods (until 2012, and after 2012) and show both in one table. Write four sentences that describe the result.
+4. Take a regression table from one of the papers in the [references](../references.qmd). Which of the ingredients in Step 2 are there, and which are missing?

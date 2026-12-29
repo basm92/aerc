@@ -1,0 +1,858 @@
+country,region,lon,lat,language,transition,distance_french
+Austria,Bohemia,14.533,50.0,Common Czech,1905,9
+Austria,Bukovina,13.217,50.217,Rusyn,1915,9
+Austria,Carinthia,13.817,46.75,Southern Bavarian,1915,9
+Austria,Carniola,14.367,46.233,Slovene,1915,9
+Austria,Dalmatia,16.817,43.517,Shtokavian,1925,9
+Austria,Galicia,19.933,50.05,Upper Dniestrian,1915,9
+Austria,Gorizia-Grad.,13.617,45.933,Venetian,1915,3
+Austria,Istria,13.9,45.25,Chakavian,1925,9
+Austria,Lower Austria,15.75,48.333,Central Bavarian,1885,9
+Austria,Moravia,16.6,49.183,Lach dialect,1905,9
+Austria,Salzburg,13.033,47.8,Central Bavarian,1905,9
+Austria,Silesia,17.033,51.117,Lower Silesian,1905,9
+Austria,Styria,15.167,47.25,Southern Bavarian,1905,9
+Austria,Trentino Alto Adige,11.283,46.733,Ladin,1915,2
+Austria,Triest,13.8,45.633,Furlan,1915,2
+Austria,Tyrol,11.383,47.267,Southern Bavarian,1915,9
+Austria,Upper Austria,13.967,48.017,Central Bavarian,1905,9
+Austria,Vienna,16.367,48.2,Viennese German,1885,9
+Austria,Vorarlberg,9.883,47.233,Alemannic German,1885,9
+Belgium,Aalst,4.033,50.933,Oost-Vlams,1895,9
+Belgium,Antwerp,4.4,51.217,Brabantian,1895,9
+Belgium,Arlon,5.817,49.683,Luxembourgish,1885,9
+Belgium,Ath,3.767,50.617,Picard,1875,0
+Belgium,Bastogne,5.717,50.0,Walloon,1885,0
+Belgium,Bruges,3.233,51.217,Flemish,1905,9
+Belgium,Brussels,4.35,50.85,Francais,1885,0
+Belgium,Charleroi,4.433,50.4,Walloon,1875,0
+Belgium,Dendermonde,4.1,51.033,Oost-Vlams,1895,9
+Belgium,Diksmuide,2.867,51.033,Flemish,1905,9
+Belgium,Dinant,4.917,50.267,Walloon,1875,0
+Belgium,Eeklo,3.55,51.183,Oost-Vlams,1895,9
+Belgium,Ghent,3.733,51.05,Oost-Vlams,1895,9
+Belgium,Hasselt,5.333,50.917,Limburgish,1915,9
+Belgium,Huy,5.233,50.517,Walloon,1875,0
+Belgium,Kortrijk,3.267,50.833,Flemish,1905,9
+Belgium,Leuven,4.7,50.883,Brabantian,1885,9
+Belgium,Liege,5.567,50.633,Walloon,1875,0
+Belgium,Maaseik,5.8,51.1,Limburgish,1915,9
+Belgium,Marche,5.333,50.217,Walloon,1885,0
+Belgium,Mechelen,4.467,51.017,Brabantian,1895,9
+Belgium,Mons,3.95,50.45,Picard,1875,0
+Belgium,Namur,4.867,50.467,Walloon,1875,0
+Belgium,Neufchateau,5.433,49.833,Walloon,1885,0
+Belgium,Nivelles,4.317,50.583,Walloon,1885,0
+Belgium,Ostend,2.917,51.233,Flemish,1905,9
+Belgium,Ovdenaarde,3.6,50.85,Oost-Vlams,1895,9
+Belgium,Philippeville,4.55,50.2,Walloon,1875,0
+Belgium,Roeselare,3.117,50.933,Flemish,1905,9
+Belgium,Soignies,4.067,50.567,Walloon,1875,0
+Belgium,St. Niklaas,4.133,51.167,Oost-Vlams,1895,9
+Belgium,Thuin,4.283,50.333,Walloon,1875,0
+Belgium,Tielt,3.317,51.0,Flemish,1905,9
+Belgium,Tongeren,5.467,50.783,Limburgish,1915,9
+Belgium,Tournai,3.383,50.6,Picard,1875,0
+Belgium,Turnhout,4.95,51.317,Brabantian,1895,9
+Belgium,Verviers,5.517,50.583,Walloon,1875,0
+Belgium,Veurne,2.65,51.067,Flemish,1905,9
+Belgium,Virton,5.517,49.567,Lorrain,1885,0
+Belgium,Waremme,5.25,50.7,Walloon,1875,0
+Belgium,Ypres,2.883,50.85,Flemish,1905,9
+Bulgaria,Blagoevgrad,23.1,42.017,Southwestern,1915,9
+Bulgaria,Bourgas,27.467,42.483,Balkan,1915,10
+Bulgaria,Choumen,26.933,43.283,Moesian,1915,9
+Bulgaria,City Of Sofia,23.333,42.7,Southwestern,1915,9
+Bulgaria,Haskovo,25.567,41.933,Balkan,1915,10
+Bulgaria,Kolarovgrad,26.933,43.283,Moesian,1915,9
+Bulgaria,Kustendil,22.683,42.283,Southwestern,1905,9
+Bulgaria,Pleven,24.617,43.417,Northwestern,1915,9
+Bulgaria,Plovdiv,24.75,42.15,Balkan,1915,10
+Bulgaria,Province Of Sofia,22.683,42.283,Southwestern,1905,9
+Bulgaria,Rousse,25.967,43.85,Moesian,1915,9
+Bulgaria,Sofia,23.1,42.017,Southwestern,1915,9
+Bulgaria,Stara-Zagora,25.567,41.933,Balkan,1915,10
+Bulgaria,Tirnovo,25.65,43.083,Northwestern,1915,9
+Bulgaria,Varna,27.917,43.217,Balkan,1915,10
+Bulgaria,Vidin,22.867,43.983,Northwestern,1915,9
+Bulgaria,Vratza,22.867,43.983,Northwestern,1915,9
+Czechoslovakia,Bohemia,14.533,50.0,Common Czech,1905,9
+Czechoslovakia,Central Bohemia,14.533,50.0,Common Czech,1905,9
+Czechoslovakia,Central Slovakia,18.4,48.383,Central Slovak,1915,9
+Czechoslovakia,East Bohemia,14.417,50.083,East Bohemian,1905,9
+Czechoslovakia,East Slovakia,20.217,48.5,Central Slovak,1915,9
+Czechoslovakia,Moravia-Silesia,16.6,49.183,Lach dialect,1905,9
+Czechoslovakia,North Bohemia,14.417,50.083,German,1905,9
+Czechoslovakia,North Moravia,16.6,49.183,Lach dialect,1905,9
+Czechoslovakia,Prague,14.417,50.083,Common Czech,1905,9
+Czechoslovakia,Ruthenia,22.65,48.2,Eszakkeleti,1915,10
+Czechoslovakia,Slovakia,18.4,48.383,Central Slovak,1915,9
+Czechoslovakia,South Bohemia,14.667,49.083,South Bohemian,1905,9
+Czechoslovakia,South Moravia,16.583,49.167,Eastern Moravian,1905,9
+Czechoslovakia,West Bohemia,13.367,49.733,Chod dialect,1905,9
+Czechoslovakia,West Slovakia,18.083,48.317,Western Slovak,1915,9
+Denmark,Aabenraa Soenderborg A,9.783,54.9,South Jutlandic,1895,9
+Denmark,Aalborg Amt,9.7,54.3,North/East Jutlandic,1905,9
+Denmark,Aarhus Amt,12.1,55.683,North/East Jutlandic,1895,9
+Denmark,Bornholms Amt,14.867,55.15,Bornholmsk,1905,9
+Denmark,Frederiksborg Amt,12.317,55.933,Insular Danish,1895,9
+Denmark,Haderslev Amt,9.583,55.717,South Jutlandic,1895,9
+Denmark,Hjoerring Amt,9.917,57.033,North/East Jutlandic,1915,9
+Denmark,Holbaek Amt,11.383,55.667,Insular Danish,1905,9
+Denmark,Hovedstaden (Kbh.Fr.B),12.3,55.933,Insular Danish,1895,9
+Denmark,Koebenhavns Amt,12.117,55.633,Insular Danish,1895,9
+Denmark,Maribo Amt,9.6,55.733,Insular Danish,1905,9
+Denmark,Odense Amt,10.383,55.4,Insular Danish,1905,9
+Denmark,Praestoe Amt,12.05,55.117,Insular Danish,1905,9
+Denmark,Randers Amt,10.183,56.5,North/East Jutlandic,1905,9
+Denmark,Ribe Amt,10.433,55.367,West Jutlandic,1915,9
+Denmark,Ringkoebing Amt,8.25,56.083,West Jutlandic,1915,9
+Denmark,Soroe Amt,11.55,55.417,Insular Danish,1905,9
+Denmark,Svendborg Amt,10.233,55.317,Insular Danish,1895,9
+Denmark,Thisted Amt,8.683,56.95,West Jutlandic,1905,9
+Denmark,Toender Amt,9.333,54.85,South Jutlandic,1895,9
+Denmark,Vejle Amt,9.533,55.7,West Jutlandic,1885,9
+Denmark,Viborg Amt,9.4,56.433,West Jutlandic,1905,9
+England and Wales,Bedfordshire,-0.45,52.133,Southern English,1895,9
+England and Wales,Berkshire,-1.267,51.45,West Country English,1895,9
+England and Wales,Buckinghamshire,-0.8,51.8,Southern English,1895,9
+England and Wales,Cambridgeshire,0.0,52.333,East Anglian English,1895,9
+England and Wales,Cheshire,-2.583,53.167,Midlands English,1895,9
+England and Wales,Cornwall,-4.9,50.3,Cornish,1885,9
+England and Wales,Cumberland,-3.0,54.75,Cumbrian English,1895,9
+England and Wales,Derbyshire,-1.6,53.133,East Midlands English,1895,9
+England and Wales,Devonshire,-3.8,50.7,West Country English,1895,9
+England and Wales,Dorsetshire,-2.333,50.833,West Country English,1895,9
+England and Wales,Durham,-1.567,54.767,Northern English,1895,9
+England and Wales,East Riding,-0.5,53.917,Yorkshire English,1895,9
+England and Wales,Essex,0.583,51.75,East Anglian English,1895,9
+England and Wales,Gloucestershire,-2.167,51.833,West Country English,1895,9
+England and Wales,Hampshire,-1.25,51.083,West Country English,1885,9
+England and Wales,Herefordshire,-2.75,52.083,Welsh English,1905,9
+England and Wales,Hertfordshire,-0.2,51.9,Southern English,1895,9
+England and Wales,Huntingdonshire,-0.25,52.417,East Anglian English,1895,9
+England and Wales,Kent,0.717,51.183,Kentish,1895,9
+England and Wales,Lancashire,-2.6,53.8,Lancashire English,1885,9
+England and Wales,Leicestershire,-1.183,52.717,East Midlands English,1895,9
+England and Wales,Lincolnshire,-0.183,53.067,East Midlands English,1895,9
+England and Wales,London,-0.117,51.5,Estuary English,1895,9
+England and Wales,Middlesex,-0.417,51.5,Southern English,1895,9
+England and Wales,Monmouthshire,-2.867,51.783,Welsh,1905,9
+England and Wales,Norfolk,1.0,52.667,East Anglian English,1895,9
+England and Wales,North Riding,-1.417,54.333,Yorkshire English,1895,9
+England and Wales,North Wales,-3.65,52.933,Welsh,1895,9
+England and Wales,Northamptonshire,-0.833,52.283,East Midlands English,1895,9
+England and Wales,Northumberland,-2.0,55.167,Northern English,1895,9
+England and Wales,Nottinghamshire,-1.0,53.167,East Midlands English,1895,9
+England and Wales,Oxfordshire,-1.267,51.75,West Country English,1895,9
+England and Wales,Rutlandshire,-0.633,52.65,East Midlands English,1895,9
+England and Wales,Shropshire,-2.717,52.617,Welsh English,1905,9
+England and Wales,Somersetshire,-3.0,51.167,West Country English,1895,9
+England and Wales,South Wales,-3.383,51.683,Welsh,1905,9
+England and Wales,Staffordshire,-2.0,52.833,Midlands English,1895,9
+England and Wales,Suffolk,1.0,52.167,East Anglian English,1895,9
+England and Wales,Surrey,-0.417,51.25,Estuary English,1885,9
+England and Wales,Sussex,0.0,51.0,Southern English,1885,9
+England and Wales,Warwickshire,-1.583,52.333,Midlands English,1895,9
+England and Wales,West Riding,-0.35,51.7,Yorkshire English,1885,9
+England and Wales,Westmorland,-2.583,54.5,Cumbrian English,1885,9
+England and Wales,Wiltshire,-1.917,51.333,West Country English,1895,9
+England and Wales,Worcestershire,-2.167,52.2,Midlands English,1885,9
+Finland,Ahuenamaa,19.9,60.117,Eastern Swedish,1910,9
+Finland,Hameen,24.467,61.0,Tavastian,1915,10
+Finland,Kuopion,27.667,62.883,Savonian,1925,10
+Finland,Lapin,21.833,61.1,Far-Northern dialects,1915,10
+Finland,Mikkelin,27.267,61.683,Savonian,1915,10
+Finland,Oulun,25.467,65.0,Ostrobothnian,1915,9
+Finland,Turin-Dorin,24.15,65.85,Southwestern dialects,1915,10
+Finland,Uudenmaa,24.5,60.25,Eastern Swedish,1905,9
+Finland,Vaasan,21.617,63.1,Southern Ostrobothnian,1895,9
+Finland,Viipurin (Kymen),28.733,60.7,Southeastern dialects,1915,10
+France,Ain,5.333,46.083,Lyonnais,1830,1
+France,Aisne,3.5,49.5,Picard,1830,0
+France,Allier,3.167,46.333,Bourbonnais,1835,0
+France,Alpes Basses,6.167,46.0,Provencau,1895,4
+France,Alpes Hautes,6.333,44.667,Vivaroalpenc,1895,4
+France,Alpes-Maritimes,7.167,43.833,Nissart,1885,4
+France,Ardeche,4.417,44.667,Vivaroalpenc,1885,4
+France,Ardennes,5.667,50.25,Champaignat,1830,0
+France,Ariege,1.5,43.0,Lengadocian Meridionau,1845,4
+France,Aube,4.167,48.333,Champaignat,1830,0
+France,Aude,2.417,43.083,Lengadocian Meridionau,1830,4
+France,Aveyron,2.7,44.25,Lengadocian Septentrionau,1885,4
+France,"Belfort, Territoire De",7.0,47.75,Frainc-comtou,1885,0
+France,Bouches Du Rhone,5.083,43.5,Provencau,1865,4
+France,Calvados,0.25,49.033,Normand,1830,0
+France,Cantal,3.1,45.033,Auvergnat,1845,4
+France,Charente,0.333,45.833,Saintongeais,1830,0
+France,Charente Inf,-0.967,45.95,Saintongeais,1830,0
+France,Cher,2.583,47.0,Berrichon,1865,0
+France,Correze,1.833,45.333,Limousin,1835,4
+France,Corse,9.083,42.15,Corsu,1895,7
+France,Cote D Or,4.833,47.417,Bourguignon-Morvandiau,1830,0
+France,Cotes Du Nord,-2.833,48.333,Tregerieg,1905,9
+France,Creuse,2.05,46.583,Limousin,1830,4
+France,Deux Sevres,0.333,46.5,Poitevin,1830,0
+France,Dordogne,0.667,45.0,Lengadocian Septentrionau,1830,4
+France,Doubs,6.417,47.167,Frainc-comtou,1835,0
+France,Drome,5.167,44.75,Dauphinois,1830,1
+France,Eure,1.0,49.083,Normand,1830,0
+France,Eure Et Loir,1.417,48.333,Orleanais,1830,0
+France,Finistere,-4.0,48.25,Leoneg,1905,9
+France,Gard,4.067,44.117,Provencau,1885,4
+France,Garonne,-0.6,45.033,Lengadocian Meridionau,1830,4
+France,Gers,0.583,43.65,Gascon,1830,4
+France,Gironde,0.667,44.833,Gascon,1830,4
+France,Haute Loire,4.0,45.0,Forez,1845,1
+France,Haute Saone,6.0,47.583,Frainc-comtou,1830,0
+France,Haute Vienne,1.267,45.833,Limousin,1830,4
+France,Herault,3.217,43.35,Lengadocian Orientau,1830,4
+France,Ille Et Vilaine,-1.667,48.167,Gallo,1895,0
+France,Indre,1.6,46.767,Berrichon,1830,0
+France,Indre Et Loire,0.667,47.25,Tourangeau,1830,0
+France,Isere,5.5,45.333,Dauphinois,1835,1
+France,Jura,5.55,46.667,Jurassien,1885,1
+France,Landes,0.833,44.0,Gascon,1835,4
+France,Loir Et Cher,0.667,47.267,Orleanais,1830,0
+France,Loire,4.083,45.083,Dauphinois,1845,1
+France,Loire Inferieure,1.667,47.333,Angevin,1865,0
+France,Loiret,2.167,47.917,Orleanais,1830,0
+France,Lot,1.583,44.583,Lengadocian Septentrionau,1830,4
+France,Lot Et Garonne,0.5,44.333,Gascon,1830,4
+France,Lozere,3.6,44.333,Lengadocian Septentrionau,1905,4
+France,Maine Et Loire,0.6,47.45,Angevin,1830,0
+France,Manche,1.25,49.05,Contentinais,1885,0
+France,Marne,4.25,49.0,Champaignat,1830,0
+France,Marne Haute,5.25,48.083,Champaignat,1830,0
+France,Mayenne,0.667,48.167,Mayennais,1845,0
+France,Meurthe,6.167,48.583,Lorrain,1835,0
+France,Meuse,5.333,49.0,Lorrain,1830,0
+France,Morbihan,-2.833,47.833,Gwenedeg,1895,9
+France,Moselle,6.65,49.033,Lorrain,1905,0
+France,Nievre,3.5,47.083,Berrichon,1835,0
+France,Nord,3.317,50.383,Frans-Vlaams,1885,9
+France,Oise,2.417,49.383,Picard,1830,0
+France,Orne,0.0,48.7,Normand,1830,0
+France,Pas De Calais,1.85,50.95,Picard,1830,0
+France,Puy De Dome,3.217,45.7,Auvergnat,1830,4
+France,Pyr Orient,2.75,42.5,Catalan,1885,4
+France,Pyrennees Bsses,0.833,43.25,Euskara,1895,10
+France,Pyrennees Hautes,0.133,43.2,Gascon,1835,4
+France,Rhin Bas,7.783,48.817,Elsaesserditsch,1885,9
+France,Rhin Haut,7.317,47.95,Elsaesserditsch,1885,9
+France,Rhone,4.667,45.833,Dauphinois,1835,1
+France,Saone Et Loire,4.7,46.667,Bourguignon-Morvandiau,1830,0
+France,Sarthe,0.217,48.283,Mayennais,1830,0
+France,Savoie,6.333,45.583,Savoyard,1885,1
+France,Savoie-Haut,6.333,46.0,Savoyard,1875,1
+France,Seine,2.35,48.85,Francien,1830,0
+France,Seine Et Marne,3.0,48.6,Francien,1830,0
+France,Seine Et Oise,2.133,48.8,Francien,1830,0
+France,Seine Infer,1.583,49.917,Caocheis,1895,0
+France,Somme,2.417,49.883,Picard,1830,0
+France,Tarn,2.2,43.817,Lengadocian Occidentau,1830,4
+France,Tarn Et Garonne,1.333,44.0,Lengadocian Occidentau,1830,4
+France,Var,6.333,43.5,Provencau,1830,4
+France,Vaucluse,5.167,44.0,Provencau,1875,4
+France,Vendee,-1.417,46.667,Poitevin,1835,0
+France,Vienne,0.5,46.5,Poitevin,1830,0
+France,Vosges,6.417,48.167,Lorrain,1835,0
+France,Yonne,3.567,47.8,Bourguignon-Morvandiau,1830,0
+Germany,Aachen,6.067,50.767,Limburgish,1905,9
+Germany,Anhalt,11.467,51.967,Nordmarkisch,1895,9
+Germany,Arnsberg,8.083,51.383,Westfalisch,1905,9
+Germany,Aurich,7.483,53.467,Ostfriesisch,1915,9
+Germany,Berlin,13.383,52.517,Sudmarkisch,1895,9
+Germany,Braunschweig,10.517,52.267,Ostfalsich,1885,9
+Germany,Bremen,8.8,53.067,Oldenburgisch,1905,9
+Germany,Bresslau,17.033,51.117,Lower Silesian,1905,9
+Germany,Bromberg,18.0,53.117,Low Prussian,1910,9
+Germany,Danzig,18.667,54.35,Low Prussian,1905,9
+Germany,Donaukreis,9.85,48.4,Schwabisch-Alemannisch,1885,9
+Germany,Dresden,13.733,51.033,Lausitzisch,1895,9
+Germany,Dusseldorf,6.783,51.233,Ripuarisch,1895,9
+Germany,Erfurt,11.033,50.983,Thuringisch,1895,9
+Germany,F.Birkenfeld,7.183,49.65,Oldenburgisch,1915,9
+Germany,F.Lubeck,10.683,53.867,Schleswig-holsteinisch,1885,9
+Germany,Frankfurt,8.683,50.1,Hessisch,1895,9
+Germany,Freiburg,7.85,47.983,Niederalemannisch,1885,9
+Germany,H.Oldenburg,8.2,53.133,Oldenburgisch,1905,9
+Germany,Hamburg,10.0,53.55,Hamburger Platt,1895,9
+Germany,Hannover,9.717,52.367,Ostfalsich,1895,9
+Germany,Hildesheim,9.95,52.15,Ostfalsich,1905,9
+Germany,Jagstkreis,10.117,48.95,Schwabisch-Alemannisch,1895,9
+Germany,Karlsruhe,8.4,49.017,Sudfrankisch,1885,9
+Germany,Kassel,9.5,51.317,Hessisch,1895,9
+Germany,Koblenz,7.583,50.35,Moselfrankische,1905,9
+Germany,Koln,6.967,50.95,Ripuarisch,1895,9
+Germany,Konstanz,9.167,47.65,Niederalemannisch,1885,9
+Germany,Koslin,16.183,54.2,Low Prussian,1905,9
+Germany,Liegnitz,16.15,51.2,Lower Silesian,1895,9
+Germany,Liepzig,12.383,51.333,Obersachsische,1895,9
+Germany,Lippe,8.917,52.0,Westfalisch,1895,9
+Germany,Lothringen,6.65,49.033,Lorrain,1905,0
+Germany,Lubeck,10.683,53.867,Schleswig-holsteinisch,1905,9
+Germany,Luneburg,10.4,53.25,Hamburger Platt,1905,9
+Germany,Magdeburg,11.617,52.133,Mittelmarkisch,1895,9
+Germany,Mannheim,8.467,49.483,Sudfrankisch,1905,9
+Germany,Marienwerder,13.6,52.833,Low Prussian,1905,9
+Germany,Mecklenburg,12.417,53.6,Mecklenburgisch-Vorpommersch,1875,9
+Germany,Merseburg,12.0,51.367,Obersachsische,1895,9
+Germany,Minden,8.917,52.283,Westfalisch,1905,9
+Germany,Mittelfrankn,10.65,49.35,Ostfrankisch,1885,9
+Germany,Munster,7.633,51.967,Westfalisch,1915,9
+Germany,Neckarkreis,8.733,49.367,Schwabisch-Alemannisch,1885,9
+Germany,Niederbayern,12.15,48.517,Mittelbairisch,1915,9
+Germany,Oberbayern,11.567,48.133,Mittelbairisch,1885,9
+Germany,Oberelsass,7.317,47.95,Elsaesserditsch,1885,9
+Germany,Oberfranken,11.583,49.95,Ostfrankisch,1905,9
+Germany,Oberhessen,9.233,50.733,Hessisch,1875,9
+Germany,Oberpfalz,12.2,49.3,Nordbairisch,1915,9
+Germany,Oppeln,14.6,53.4,Lower Silesian,1915,9
+Germany,Osnabruck,8.033,52.267,Westfalisch,1915,9
+Germany,Ostpreussen,20.517,54.717,Low Prussian,1915,9
+Germany,Pfalz,7.767,49.433,Rheinpfaelzisch,1905,9
+Germany,Posen,16.917,52.4,Low Prussian,1905,9
+Germany,Potsdam,13.067,52.4,Mittelmarkisch,1895,9
+Germany,Rheinhessen,8.0,49.9,Hessisch,1885,9
+Germany,Schleswig,9.25,55.167,Schleswig-holsteinisch,1895,9
+Germany,Schwaben,10.7,48.367,Schwabisch-Alemannisch,1905,9
+Germany,Schwarzwald,8.15,48.3,Niederalemannisch,1885,9
+Germany,Shmbrg/Lippe,9.2,52.3,Westfalisch,1895,9
+Germany,Sigmaringen,9.2,48.083,Niederalemannisch,1885,9
+Germany,Stadte,8.867,48.75,Hamburger Platt,1905,9
+Germany,Starkenburg,7.133,49.95,Hessisch,1885,9
+Germany,Stet/Stralsn,13.083,54.3,Mecklenburgisch-Vorpommersch,1895,9
+Germany,Thuringen,11.617,50.85,Thuringisch,1905,9
+Germany,Trier,6.633,49.75,Moselfrankische,1905,9
+Germany,Unterelsass,7.783,48.817,Elsaesserditsch,1885,9
+Germany,Unterfranken,9.933,49.783,Ostfrankisch,1905,9
+Germany,Wiesbaden,8.233,50.067,Hessisch,1885,9
+Germany,Zwickau,12.483,50.717,Obersachsische,1895,9
+Greece,Aegean Islands,25.0,38.0,Greek,1915,9
+Greece,Attica (Inc. Athens),23.717,37.983,Arvanitika Albanian,1905,9
+Greece,Central Greece East,23.6,38.467,Arvanitika Albanian,1905,9
+Greece,Central Greece Middle,22.367,38.533,Demotic Greek,1905,9
+Greece,Central Greece West,21.4,38.617,Demotic Greek,1905,9
+Greece,Crete,24.917,35.217,Crete,1930,9
+Greece,Cyclades,25.167,37.0,Greek,1915,9
+Greece,Dodecanesus,27.217,36.367,Dodecanese,1915,9
+Greece,Epirus,20.8,39.6,Cham Albanian,1915,9
+Greece,Fonian Islands,20.3,38.7,Greek,1915,9
+Greece,Macedonia East,25.0,41.2,Pontic Greek,1930,9
+Greece,Macedonia Middle,23.0,40.7,Pontic Greek,1930,9
+Greece,Macedonia Salonica,22.9,40.75,Demotic Greek,1930,9
+Greece,Macedonia West,21.5,40.4,Demotic Greek,1930,9
+Greece,Peloponesus North,21.733,38.25,Greek,1915,9
+Greece,Peloponesus South,22.117,37.033,Greek,1925,9
+Greece,Thessaly,22.2,39.6,Demotic Greek,1915,9
+Greece,Thrace,26.0,42.0,Greek,1930,9
+Hungary,Abauj-Torna,21.183,48.267,Paloc,1905,10
+Hungary,Also Feher,23.733,46.317,Crisana Rumanian,1905,7
+Hungary,Arad,21.317,46.167,Banat Rumanian,1905,7
+Hungary,Arva,19.3,49.217,Central Slovak,1910,9
+Hungary,Bacs-Bodrog,19.117,45.767,Deli,1885,10
+Hungary,Bacs-Kiskun,19.117,45.767,Deli,1885,10
+Hungary,Baranya,18.233,46.083,Deli,1865,10
+Hungary,Bars,18.4,48.383,Central Slovak,1915,9
+Hungary,Bekes,21.133,46.767,Tiszai,1905,10
+Hungary,Bereg,22.65,48.2,Eszakkeleti,1915,10
+Hungary,Beszterce N.,24.5,47.133,Crisana Rumanian,1905,7
+Hungary,Bihar,21.933,47.05,Crisana Rumanian,1915,7
+Hungary,Bjelovar K.,16.833,45.883,Eastern Herzegovinian,1855,9
+Hungary,Borsod,20.783,48.1,Paloc,1915,10
+Hungary,"Borsod,Gomor Es Kishon",20.783,48.1,Paloc,1915,10
+Hungary,Borsod-Abauj-Zemplen,21.183,48.267,Paloc,1905,10
+Hungary,Brasso,25.583,45.65,Szekely,1905,10
+Hungary,Budapest,19.05,47.467,Deli,1905,10
+Hungary,Csanad,20.483,46.217,Deli,1905,10
+Hungary,"Csanad,Arad,Es Torron.",20.483,46.217,Deli,1905,10
+Hungary,Csik,25.8,46.367,Szekely,1905,10
+Hungary,Csongrad,20.133,46.7,Tiszai,1905,10
+Hungary,Debrecen,21.633,47.517,Eszakkeleti,1915,10
+Hungary,Esztergom,18.733,47.783,Dunantuli,1905,10
+Hungary,Fejer,18.583,47.167,Dunantuli,1905,10
+Hungary,Fiume City,14.433,45.35,Eastern Herzegovinian,1905,9
+Hungary,Fogaras,24.967,45.85,Szekely,1915,10
+Hungary,Gomor Es Kh,20.217,48.5,Central Slovak,1915,9
+Hungary,Gyor,17.633,47.683,Dunantuli,1905,10
+Hungary,"Gyor,Moson Es Pozsony",17.633,47.683,Dunantuli,1905,10
+Hungary,Gyor-Sopron,17.633,47.683,Dunantuli,1905,10
+Hungary,Hajdu,21.633,47.517,Eszakkeleti,1915,10
+Hungary,Hajdu-Bihar,21.633,47.533,Eszakkeleti,1915,10
+Hungary,Haromszek,25.783,45.867,Szekely,1905,10
+Hungary,Heves,20.283,47.6,Paloc,1905,10
+Hungary,Hont,18.983,48.05,Central Slovak,1915,9
+Hungary,Hunyad,22.9,45.883,Crisana Rumanian,1855,7
+Hungary,Jasz Nk Sz,20.5,47.25,Tiszai,1915,10
+Hungary,Jasz-Nagykon-Szolnok,20.5,47.25,Tiszai,1915,10
+Hungary,Kiskuk,19.417,46.55,Szekely,1905,10
+Hungary,Kolozs,23.6,46.767,Crisana Rumanian,1905,7
+Hungary,Komarom,18.15,47.733,Dunantuli,1905,10
+Hungary,Komarom Es Esztergom,18.733,47.783,Dunantuli,1905,10
+Hungary,Krasso Sz.,21.9,45.683,Banat Rumanian,1855,7
+Hungary,Lika Krbava,15.367,44.55,Eastern Herzegovinian,1905,9
+Hungary,Lipto,19.617,49.083,Central Slovak,1915,9
+Hungary,Maramaros,23.883,47.933,Maramures Rumanian,1905,7
+Hungary,Marostorda,24.567,46.55,Szekely,1905,10
+Hungary,Miskolo,20.783,48.1,Paloc,1905,10
+Hungary,Modrus Rij.,15.233,45.267,Eastern Herzegovinian,1905,9
+Hungary,Moson,17.267,47.883,Dunantuli,1905,10
+Hungary,Nagy Kuk.,24.8,46.217,Szekely,1905,10
+Hungary,Nograd,19.05,47.9,Paloc,1915,10
+Hungary,Nograd Es Hont,19.05,47.9,Paloc,1915,10
+Hungary,Nyitra,18.083,48.317,Western Slovak,1915,9
+Hungary,Pecs,18.217,46.067,Deli,1865,10
+Hungary,Pest,19.533,47.283,Deli,1905,10
+Hungary,Pest Pilis S,19.533,47.283,Deli,1905,10
+Hungary,Pest-Pilis-Solt-Kiskun,19.05,47.467,Deli,1905,10
+Hungary,Pozega,17.667,45.317,Eastern Herzegovinian,1915,9
+Hungary,Pozsony,17.117,48.15,Western Slovak,1905,9
+Hungary,Saros,21.233,49.0,Eastern Slovak,1915,9
+Hungary,Somogy,17.583,46.417,Deli,1875,10
+Hungary,Sopron,16.567,47.683,Nyugati,1905,10
+Hungary,Srijem,19.283,45.167,Eastern Herzegovinian,1915,9
+Hungary,Sz. Doboka,23.867,47.15,Crisana Rumanian,1905,7
+Hungary,Szabolcs,21.717,47.95,Eszakkeleti,1915,10
+Hungary,Szabolcs Es Ung,21.717,47.95,Eszakkeleti,1915,10
+Hungary,Szabolcs-Szatmar,21.717,47.95,Eszakkeleti,1915,10
+Hungary,Szatmar,22.467,47.683,Eszakkeleti,1915,10
+Hungary,"Szatmar,Ugocsa,Es Ber.",19.017,47.483,Eszakkeleti,1905,10
+Hungary,Szeben,24.15,45.8,Szekely,1915,10
+Hungary,Szeged,20.133,46.25,Tiszai,1905,10
+Hungary,Szepes,20.583,49.017,Eastern Slovak,1915,9
+Hungary,Szilagy,23.05,47.183,Crisana Rumanian,1905,7
+Hungary,Szolnok,20.5,47.25,Tiszai,1915,10
+Hungary,Temes,21.233,45.75,Banat Rumanian,1875,7
+Hungary,Tolna,18.783,46.417,Deli,1875,10
+Hungary,Torda Ar.,23.783,46.567,Crisana Rumanian,1905,7
+Hungary,Torontal,20.4,45.383,Deli,1885,10
+Hungary,Trencsen,18.033,48.9,Western Slovak,1915,9
+Hungary,Turocz,18.917,49.067,Central Slovak,1915,9
+Hungary,Udvarhely,25.3,46.3,Szekely,1905,10
+Hungary,Ugosca,19.017,47.483,Eszakkeleti,1905,10
+Hungary,Ung,22.3,48.617,Eszakkeleti,1905,10
+Hungary,Varazdin,16.333,46.3,Kajkavian,1915,9
+Hungary,Vas,16.75,47.167,Nyugati,1915,10
+Hungary,Vesprem,17.9,47.083,Dunantuli,1905,10
+Hungary,Veszprem,17.9,47.083,Dunantuli,1905,10
+Hungary,Virovitica,17.383,45.833,Eastern Herzegovinian,1925,9
+Hungary,Zagreb,15.983,45.817,Kajkavian,1905,9
+Hungary,Zala,16.833,46.667,Nyugati,1915,10
+Hungary,Zemplen,21.65,48.383,Paloc,1905,10
+Hungary,Zolyom,19.15,48.733,Central Slovak,1915,9
+Ireland,Antrim-Down-Belfast,-5.933,54.567,Ullans,1905,9
+Ireland,Armagh County,-6.65,54.283,Mid Ulster English,1915,9
+Ireland,Carlow County,-6.833,52.667,Hiberno English,1930,9
+Ireland,Cavan County,-7.25,53.917,Hiberno English,1924,9
+Ireland,Clare County,-9.0,52.833,Hiberno English,1925,9
+Ireland,Cork County All,-8.583,51.967,Hiberno English,1915,9
+Ireland,Donegal County,-8.0,54.917,Mid Ulster English,1921,9
+Ireland,Dublin County All,-6.25,53.333,Hiberno English,1943,9
+Ireland,Fermanagh County,-7.7,54.45,Mid Ulster English,1925,9
+Ireland,Galway County,-9.0,53.333,Irish,1930,9
+Ireland,Kerry County,-9.75,52.167,Hiberno English,1926,9
+Ireland,Kildare County,-6.75,53.167,Hiberno English,1930,9
+Ireland,Kilkenny County,-7.25,52.583,Hiberno English,1930,9
+Ireland,Laoighis Co.-Queens,-7.4,53.0,Hiberno English,1930,9
+Ireland,Leitrim County,-8.0,54.117,Hiberno English,1921,9
+Ireland,Limerick County T.,-8.733,52.5,Hiberno English,1924,9
+Ireland,Londonderry County,-7.317,55.0,Mid Ulster English,1925,9
+Ireland,Longford County,-7.75,53.667,Hiberno English,1926,9
+Ireland,Louth County,-6.5,53.833,South Ulster English,1925,9
+Ireland,Mayo County,-9.25,53.9,Irish,1920,9
+Ireland,Meath County,-6.667,53.667,Hiberno English,1926,9
+Ireland,Monaghan County,-7.033,54.233,Mid Ulster English,1926,9
+Ireland,Offaly County-Kings,-7.5,53.25,Hiberno English,1923,9
+Ireland,Roscommon County,-8.25,53.75,Hiberno English,1930,9
+Ireland,Sligo County,-8.667,54.25,Hiberno English,1918,9
+Ireland,Tipperary County,-7.833,52.667,Hiberno English,1925,9
+Ireland,Tyrone County,-7.283,54.583,Mid Ulster English,1925,9
+Ireland,Waterford County,-7.5,52.25,Hiberno English,1930,9
+Ireland,Westmeath County,-7.5,53.5,Hiberno English,1930,9
+Ireland,Wexford County,-6.75,52.5,Hiberno English,1928,9
+Ireland,Wicklow County,-6.417,53.0,Hiberno English,1905,9
+Italy,Abruzzi,14.017,42.667,Abbruzzese,1905,6
+Italy,Basilicata,16.5,40.5,Lucanian,1928,6
+Italy,Calabria,15.65,38.1,Calabrian,1925,6
+Italy,Campania,14.25,40.833,Neopolitan,1927,6
+Italy,Emilia,11.0,44.75,Emiliano-Romagnolo,1915,3
+Italy,Lazio,12.717,41.9,Laziale,1895,6
+Italy,Liguria,8.917,44.4,Ligurian,1885,3
+Italy,Lombardia,9.183,45.467,Lombard,1915,3
+Italy,Marche,13.517,43.617,Marchigiano,1915,6
+Italy,Piemonte,7.317,44.75,Piedmontese,1905,3
+Italy,Puglia,16.5,41.0,Salentino,1925,6
+Italy,Sardegna,9.0,40.0,Sardinian,1934,7
+Italy,Sicilia,13.117,37.633,Sicilianu,1925,6
+Italy,Toscana,11.25,43.783,Tuscan,1885,6
+Italy,Trentino Alto Adige,11.283,46.733,Ladin,1915,2
+Italy,Umbria,12.5,43.0,Umbroi,1915,6
+Italy,Veneto,12.333,45.433,Venetian,1925,3
+Italy,Venezia Giulia,13.617,45.933,Venetian,1915,3
+Luxemburg,Luxemburg (Province),5.417,49.917,Luxembourgish,1905,9
+Netherlands,Drenthe,6.567,52.817,Drents,1915,9
+Netherlands,Friesland,8.0,53.5,West Frisian,1895,9
+Netherlands,Gelderland,5.9,51.967,West-Veluws,1905,9
+Netherlands,Groningen,6.55,53.217,Groningen,1905,9
+Netherlands,Limburg,5.933,51.2,Limburgish,1915,9
+Netherlands,Noordbrbant,5.0,51.667,Brabants,1915,9
+Netherlands,Noordholland,4.783,52.517,Hollands,1875,9
+Netherlands,Overyssel,6.5,52.417,Sallands,1905,9
+Netherlands,Utrecht,5.117,52.083,Ultrechts-Alblasserwaards,1905,9
+Netherlands,Zeeland,3.75,51.567,Flemish,1895,9
+Netherlands,Zuidholland,4.667,52.0,Hollands,1895,9
+Norway,Akershus County,11.467,60.15,Ostlandsk,1905,9
+Norway,Aust-Agder Co Nedened,8.083,58.667,Vestlandsk,1905,9
+Norway,Bergen,5.317,60.383,Vestlandsk,1905,9
+Norway,Buskerud County,9.067,60.5,Ostlandsk,1905,9
+Norway,Finnmark County,26.0,70.467,Sami,1915,10
+Norway,Hedmark County,11.667,60.833,Ostlandsk,1915,9
+Norway,Hordaland Co Bergenh,6.0,60.25,Vestlandsk,1905,9
+Norway,More Og Romsdal Count,7.167,62.5,Trondersk,1915,9
+Norway,Nord-Trondelag County,11.667,64.5,Trondersk,1915,9
+Norway,Nordland County,14.667,66.833,Nordnorsk,1905,9
+Norway,Oppland Kristians,9.0,61.0,Ostlandsk,1915,9
+Norway,Oslo Kristiana,10.75,59.95,Ostlandsk,1905,9
+Norway,Ostfold Co Smaelenene,11.317,59.25,Ostlandsk,1905,9
+Norway,Rogaland Co Stravanger,5.717,58.95,Vestlandsk,1905,9
+Norway,Sogn Og Fjordan (N Ber,5.833,61.333,Vestlandsk,1915,9
+Norway,Sor-Trondelag County,10.333,63.167,Trondersk,1915,9
+Norway,Telemark Co Bratsberg,8.517,59.467,Ostlandsk,1905,9
+Norway,Troms County,9.317,69.317,Nordnorsk,1905,9
+Norway,Vest-Agder Co List/Man,7.567,58.567,Vestlandsk,1905,9
+Norway,Vestfold Co Jarls/Larv,10.4,59.267,Ostlandsk,1905,9
+Poland,Bialostockie,23.8,53.067,Masovian,1915,9
+Poland,Bialystok,23.8,53.067,Masovian,1915,9
+Poland,Bydgoskie,18.0,53.117,Low Prussian,1910,9
+Poland,Gdanskie,18.667,54.35,Low Prussian,1905,9
+Poland,Kalissk,18.083,51.767,Greater Polish,1905,9
+Poland,Katowickie,14.6,53.4,Lower Silesian,1915,9
+Poland,Kelitsk,20.617,50.883,Lesser Polish,1905,9
+Poland,Kieleckie,20.617,50.883,Lesser Polish,1905,9
+Poland,Kielle,20.617,50.883,Lesser Polish,1905,9
+Poland,Koszalinskie,16.183,54.2,Low Prussian,1905,9
+Poland,Krakow,19.933,50.05,Upper Dniestrian,1915,9
+Poland,Krakowskie,19.933,50.05,Lesser Polish,1915,9
+Poland,Ljublinsk,22.567,51.233,Lesser Polish,1905,9
+Poland,Lodz,18.083,51.767,Greater Polish,1905,9
+Poland,Lodzkie,19.417,51.6,Greater Polish,1905,9
+Poland,Louizinsk,23.8,53.067,Masovian,1915,9
+Poland,Lubelskie,22.567,51.233,Lesser Polish,1905,9
+Poland,Lublin,22.567,51.233,Lesser Polish,1905,9
+Poland,Lwow,24.017,49.833,Upper Dniestrian,1915,9
+Poland,M.Krakow,19.933,50.05,Lesser Polish,1915,9
+Poland,M.Lodz,19.467,51.783,Greater Polish,1905,9
+Poland,M.Poznan,16.917,52.4,Greater Polish,1905,9
+Poland,M.St.Warszawa,21.0,52.25,Masovian,1905,9
+Poland,M.Wroclaw,19.933,50.05,Upper Dniestrian,1915,9
+Poland,Nowogrodek,23.833,53.667,South-Western Belarusian,1905,9
+Poland,Olsztynskie,19.383,51.367,Low Prussian,1915,9
+Poland,Opolskie,17.917,50.65,Lower Silesian,1915,9
+Poland,Petrokovsk,19.683,51.4,Greater Polish,1905,9
+Poland,Plotsk,19.7,52.55,Masovian,1905,9
+Poland,Polesie,19.4,51.75,West Palyesian,1905,9
+Poland,Pomorze,18.0,53.117,Low Prussian,1910,9
+Poland,Poznan,16.917,52.4,Greater Polish,1905,9
+Poland,Poznanskie,18.083,51.767,Greater Polish,1905,9
+Poland,Radomsk,19.45,51.067,Masovian,1905,9
+Poland,Rzeszowskie,22.0,50.033,Upper Dniestrian,1905,9
+Poland,S'Lask,14.6,53.4,Lower Silesian,1915,9
+Poland,Sidletsk,15.817,51.767,Lesser Polish,1905,9
+Poland,Stanistawow,24.717,48.917,Upper Dniestrian,1915,9
+Poland,Suvalsk,22.933,54.1,Masovian,1915,9
+Poland,Szczecinskie,13.083,54.3,Mecklenburgisch-Vorpommersch,1895,9
+Poland,Tarnopol,25.6,49.567,Upper Dniestrian,1915,9
+Poland,Warshau,21.0,52.25,Masovian,1905,9
+Poland,Warszawa,21.0,52.25,Masovian,1905,9
+Poland,Warszawskie,19.7,52.55,Masovian,1905,9
+Poland,Wilno,25.283,54.683,Wilno,1905,9
+Poland,Wolyn,19.467,51.883,Volynian,1905,9
+Poland,Wroclawskie,16.767,51.033,Lower Silesian,1905,9
+Poland,Zielonogorskie,16.15,51.2,Lower Silesian,1895,9
+Portugal,Angra,-27.217,38.483,Madeirense,1925,4
+Portugal,Aveiro,-8.65,40.633,Beirao,1925,4
+Portugal,Beja,5.067,36.75,Centro-interior,1925,4
+Portugal,Braga,-8.417,41.533,Nortenho,1905,4
+Portugal,Braganca,-6.733,41.75,Transmontano,1905,4
+Portugal,Castelo Branco,-7.483,39.817,Baixo-Beirao,1925,4
+Portugal,Coimbra,-8.417,40.2,Estremenho,1895,4
+Portugal,Evora,-7.9,38.567,Centro-interior,1915,4
+Portugal,Faro,-7.917,37.033,Algarvio,1905,4
+Portugal,Funchal,-16.917,32.65,Micaelense,1930,4
+Portugal,Guarda,-7.267,40.533,Beirao,1925,4
+Portugal,Horta,-28.7,38.567,Madeirense,1915,4
+Portugal,Leiria,-8.883,39.767,Estremenho,1905,4
+Portugal,Lisbon,-9.133,38.7,Estremenho,1885,4
+Portugal,Ponta Delgada,-25.733,37.817,Madeirense,1930,4
+Portugal,Portalegre,-7.417,39.317,Alentejano,1925,4
+Portugal,Porto,-8.617,41.133,Nortenho,1915,4
+Portugal,Santarem,-8.683,39.233,Centro-interior,1905,4
+Portugal,Setubal,-8.883,38.533,Centro-interior,1885,4
+Portugal,Viano De Castelo,-8.833,41.683,Nortenho,1895,4
+Portugal,Vila Real,-7.733,41.283,Transmontano,1934,4
+Portugal,Viseu,-7.917,40.667,Beirao,1915,4
+Romania,Autonoma Maghiara,25.8,46.367,Szekely,1905,10
+Romania,Bacau,26.917,46.583,Moldavian Rumanian,1925,7
+Romania,Baia Mare,23.883,47.933,Maramures Rumanian,1905,7
+Romania,Banat,21.317,46.167,Banat Rumanian,1905,7
+Romania,Basarabia,27.733,47.55,Moldavian Rumanian,1925,7
+Romania,Bucovina,13.217,50.217,Rusyn,1915,9
+Romania,Bucuresti,26.1,44.417,Muntenia Rumanian,1915,7
+Romania,City Of Bucuresti,26.1,44.417,Muntenia Rumanian,1915,7
+Romania,Cluj,23.733,46.317,Crisana Rumanian,1905,7
+Romania,Constanta,28.633,44.167,Muntenia Rumanian,1905,7
+Romania,Craiova,23.817,44.333,Oltenia Rumanian,1905,7
+Romania,Crisana-Maramures,23.883,47.933,Maramures Rumanian,1905,7
+Romania,Dobrogea,28.633,44.167,Muntenia Rumanian,1905,7
+Romania,Galati,28.033,45.417,Moldavian Rumanian,1915,7
+Romania,Hunedoara,22.9,45.883,Crisana Rumanian,1855,7
+Romania,Iasi,27.583,47.15,Moldavian Rumanian,1925,7
+Romania,Moldova,26.917,46.583,Moldavian Rumanian,1925,7
+Romania,Muntenia,26.1,44.417,Muntenia Rumanian,1915,7
+Romania,Oltenia,23.817,44.333,Oltenia Rumanian,1905,7
+Romania,Oradea,21.933,47.05,Crisana Rumanian,1915,7
+Romania,Pitesti,24.867,44.85,Muntenia Rumanian,1915,7
+Romania,Ploesti,26.033,44.933,Muntenia Rumanian,1915,7
+Romania,Stalin,25.583,45.65,Szekely,1905,10
+Romania,Suceava,26.25,47.65,Moldavian Rumanian,1915,7
+Romania,Timisoara,21.317,46.167,Banat Rumanian,1905,7
+Romania,Transilvania,23.733,46.317,Crisana Rumanian,1905,7
+Russia,Archangel,40.533,64.533,North Pomor,1925,9
+Russia,Astrakhan,48.033,46.317,Southern Russian,1925,9
+Russia,Bashkir Assr,56.15,54.217,Bashkir,1930,10
+Russia,Belgorod,36.6,50.6,South Central,1915,9
+Russia,Brest,19.4,51.75,West Palyesian,1905,9
+Russia,Briansk,34.367,53.25,South Western,1885,9
+Russia,Cheliabinsk,61.367,55.15,Southern Russian,1930,9
+Russia,Cherkassy,32.05,49.433,Middle Dnieprian,1915,9
+Russia,Chernigov,31.3,51.5,Eastern Polissian,1905,9
+Russia,Chernovits,25.933,48.283,Pokuttia,1915,9
+Russia,Chuvash Assr,47.1,55.55,Chuvash,1925,10
+Russia,Crimean,34.1,44.933,Steppe,1905,9
+Russia,Dnepropetrovsk,34.983,48.45,Steppe,1915,9
+Russia,Donets,39.933,48.333,Steppe,1905,9
+Russia,Estonia,25.0,58.583,Estonian,1885,10
+Russia,Gomel,30.983,52.433,South-Western Belarusian,1905,9
+Russia,Gorkii,44.0,56.333,Central Eastern,1925,9
+Russia,Grodno,23.833,53.667,South-Western Belarusian,1905,9
+Russia,Ivan-Franko,24.717,48.917,Upper Dniestrian,1915,9
+Russia,Ivanov,40.983,56.983,Central Eastern,1925,9
+Russia,Kalinin,35.583,56.85,Central Tver,1915,9
+Russia,Kaliningrad,20.517,54.717,Low Prussian,1915,9
+Russia,Kalmykh Assr,44.267,46.317,Kamyk-Oirat,1925,10
+Russia,Kaluga,36.283,54.55,Southern,1925,9
+Russia,Karelian Assr,-33.0,63.817,North Olonets,1925,9
+Russia,Kharkov,36.217,50.0,Slobozhan,1915,9
+Russia,Kherson,32.583,46.633,Steppe,1905,9
+Russia,Khmelnitskii,27.0,49.417,Podillian,1915,9
+Russia,Kiev,30.517,50.45,Eastern Polissian,1905,9
+Russia,Kirov,34.3,54.067,North Viatka,1930,9
+Russia,Komi Assr,50.817,61.667,Komi,1933,10
+Russia,Kostroma,40.933,57.767,North Kostroma-Yaroslavl,1925,9
+Russia,Kuibishev,50.133,53.2,South Ryazan,1915,9
+Russia,Kursk,36.183,51.717,South Central,1925,9
+Russia,Leningrad,30.3,59.95,North Ladoga-Tikhvin,1875,9
+Russia,Lipetsk,39.6,52.617,South Eastern,1925,9
+Russia,Lugansk,39.3,48.567,Slobozhan,1905,9
+Russia,Lvov,24.017,49.833,Upper Dniestrian,1915,9
+Russia,Mari Assr,47.933,56.567,Mari,1925,10
+Russia,Minsk,27.567,53.9,South-Western Belarusian,1925,9
+Russia,Mogilev,30.333,53.9,North-Eastern Belarusian,1925,9
+Russia,Moldavia,27.733,47.55,Moldavian Rumanian,1925,7
+Russia,Mordavian Assr,28.917,47.0,Central Eastern,1925,9
+Russia,Moscow,37.617,55.75,Central Moscow,1885,9
+Russia,Murmansk,33.083,68.967,North Pomor,1925,9
+Russia,Nikolaev,32.0,46.967,Steppe,1905,9
+Russia,Novgorod,25.817,53.583,North Novgorod,1905,9
+Russia,Odessa,30.733,46.467,Podillian,1905,9
+Russia,Orel,36.067,52.967,South Orel,1925,9
+Russia,Orenburg,55.1,51.783,Southern Russian,1925,9
+Russia,Penza,45.017,53.2,South Ryazan,1925,9
+Russia,Perm,56.317,58.0,Southern Russian,1925,9
+Russia,Poltava,34.55,49.583,Middle Dnieprian,1905,9
+Russia,Pskov,28.333,57.817,Central Western,1925,9
+Russia,Riazan,39.7,54.6,South Ryazan,1925,9
+Russia,Rostov,39.417,57.183,Southern Russian,1905,9
+Russia,Rovensk,38.833,58.05,Central Polissian,1915,9
+Russia,Saratov,46.017,51.533,South Ryazan,1925,9
+Russia,Smolensk,32.05,54.783,South Smolensh,1925,9
+Russia,Sumy,34.75,50.917,Slobozhan,1925,9
+Russia,Sverdlov,60.583,56.833,Southern Russian,1925,9
+Russia,Tambov,41.433,52.717,South Eastern,1925,9
+Russia,Tatar Assr,50.933,55.55,Tatar,1925,10
+Russia,Ternopol,25.6,49.567,Upper Dniestrian,1915,9
+Russia,Trans-Carpathian,22.65,48.2,Eszakkeleti,1915,10
+Russia,Tula,37.617,54.2,South Tula,1925,9
+Russia,Udmurt Assr,53.183,56.833,Udmurt,1925,10
+Russia,Ulyanovsk,48.367,54.317,South Ryazan,1930,9
+Russia,Vinnitza,28.483,49.233,Podillian,1915,9
+Russia,Vitebsk,30.167,55.183,North-Eastern Belarusian,1885,9
+Russia,Vladimir,40.417,56.15,North Vladimir-Volgar,1925,9
+Russia,Volhynia,19.467,51.883,Volynian,1905,9
+Russia,Vologda,39.9,59.217,North Vologda,1930,9
+Russia,Volograd,44.517,48.7,Southern Russian,1925,9
+Russia,Voronezh,39.2,51.667,South Eastern,1915,9
+Russia,Yaroslavl,39.85,57.617,North Kostroma-Yaroslavl,1925,9
+Russia,Zaporozhie,35.167,47.833,Steppe,1905,9
+Russia,Zhitomir,28.667,50.25,Central Polissian,1915,9
+Scotland,Aberdeen,-2.1,57.117,Northern Scots,1895,9
+Scotland,Angus Forfar,-2.883,56.633,Northern Scots,1895,9
+Scotland,Argyll,-5.25,56.25,Scottish Gaelic,1905,9
+Scotland,Ayr,-4.617,55.45,Central Scots,1895,9
+Scotland,Banff,-2.517,57.667,Northern Scots,1895,9
+Scotland,Berwick,-2.0,55.767,Central Scots,1885,9
+Scotland,Bute,-5.05,55.833,Central Scots,1905,9
+Scotland,Caithness,-3.5,58.417,Northern Scots,1905,9
+Scotland,Clackmannan,-3.733,56.1,Scots,1895,9
+Scotland,Dumfries,-3.6,55.067,Southern Scots,1885,9
+Scotland,Dunbarton,-4.567,55.95,Central Scots,1895,9
+Scotland,East Lothian Hadding,-2.767,55.95,Central Scots,1895,9
+Scotland,Fife,-3.2,56.25,Central Scots,1895,9
+Scotland,Inverness,-4.217,57.467,Scottish Gaelic,1895,9
+Scotland,Kincardine,-3.717,56.067,Northern Scots,1895,9
+Scotland,Kinross,-3.417,56.2,Scots,1895,9
+Scotland,Kirkcudbright,-4.033,54.817,Central Scots,1895,9
+Scotland,Lanark,-3.767,55.667,Central Scots,1895,9
+Scotland,Midlothian Edinburg,-3.067,55.883,Central Scots,1895,9
+Scotland,Moray Elgin,-3.3,57.65,Northern Scots,1895,9
+Scotland,Nairn,-3.85,57.583,Northern Scots,1885,9
+Scotland,Orkney,-3.0,59.0,Orcadian,1895,9
+Scotland,Peebles,-3.167,55.65,Central Scots,1885,9
+Scotland,Perth,-3.433,56.383,Central Scots,1895,9
+Scotland,Renfrew,-4.5,55.667,Central Scots,1905,9
+Scotland,Ross & Cromarty,-5.0,57.667,Scottish Gaelic,1905,9
+Scotland,Roxburgh,-2.45,55.583,Southern Scots,1885,9
+Scotland,Selkirk,-2.833,55.55,Southern Scots,1855,9
+Scotland,Stirling,-3.933,56.117,Scots,1895,9
+Scotland,Sutherland,-4.5,58.25,Scottish Gaelic,1895,9
+Scotland,West Lothian Linlith,-3.6,55.983,Central Scots,1895,9
+Scotland,Wigtown,-4.433,54.867,Central Scots,1905,9
+Scotland,Zetland Shetland,-1.267,60.3,Shetlandic,1895,9
+Spain,Alava,-2.75,42.833,Euskara,1925,10
+Spain,Albacete,-1.85,38.983,Castillano Meridional,1915,4
+Spain,Alicante,-0.467,38.333,Southern Valencian,1895,4
+Spain,Almerfa,-0.983,37.617,Castillano Meridional,1915,4
+Spain,Avila,-4.683,40.65,Castillano Septentrional,1942,4
+Spain,Badajoz,-6.967,38.867,Extremaduran,1925,4
+Spain,Baleares,3.0,39.5,Catalan,1885,4
+Spain,Barcelona,2.183,41.383,Central Catalan,1865,4
+Spain,Burgos,-3.7,42.35,Castillano Septentrional,1936,4
+Spain,Caceres,-6.367,39.483,Extremaduran,1915,4
+Spain,Cadiz,-6.283,36.533,Andaluz ceceo,1915,4
+Spain,Castellon,-0.167,40.167,Northern Valencian,1905,4
+Spain,Ciudad Real,-3.917,38.983,Castillano Meridional,1925,4
+Spain,Cordoba,-4.767,37.883,Andalusian seso,1933,4
+Spain,Coruna(La),-8.4,43.35,Galician,1925,4
+Spain,Cuenca,-2.15,40.067,Castillano Septentrional,1932,4
+Spain,Gerona,2.817,41.983,Central Catalan,1885,4
+Spain,Granada,-3.6,37.167,Andaluz ceceo,1925,4
+Spain,Guadalajara,-2.5,40.833,Castillano Septentrional,1931,4
+Spain,Guipuzcoa,-2.167,43.167,Euskara,1925,10
+Spain,Huelva,-6.95,37.25,Andaluz ceceo,1915,4
+Spain,Huescaca,-0.417,42.133,Aragones,1895,5
+Spain,Jeoa,0.55,42.55,Andalusian seso,1915,4
+Spain,Leon,-5.567,42.6,Asturian,1932,4
+Spain,Lerida,0.633,41.617,North-Western Catalan,1875,4
+Spain,Logrono,-2.433,42.45,Castillano Septentrional,1925,4
+Spain,Lugo,-7.55,43.017,Galician,1905,4
+Spain,Madrid,-3.683,40.4,Castillano Septentrional,1885,4
+Spain,Malaga,-4.417,36.717,Andaluz ceceo,1905,4
+Spain,Murcia,-1.117,37.983,Castillano Meridional,1905,4
+Spain,Navarra,-1.65,42.817,Euskara,1934,10
+Spain,Orense,-7.867,42.333,Galician,1915,4
+Spain,Oviedo,-5.833,43.35,Asturian,1925,4
+Spain,Palencia,-4.533,42.017,Castillano Septentrional,1933,4
+Spain,Palmas(Las),-15.417,28.15,Canarian Spanish,1945,4
+Spain,Pontevedra,-8.633,42.467,Galician,1915,4
+Spain,Salamanca,-5.667,40.95,Castillano Septentrional,1941,4
+Spain,Santander,-3.8,43.45,Asturian,1925,4
+Spain,Segovia,-4.167,40.95,Castillano Septentrional,1934,4
+Spain,Sevilla,-5.983,37.367,Andaluz ceceo,1915,4
+Spain,Soria,-2.467,41.767,Castillano Septentrional,1933,4
+Spain,Sta.Cruz De Tenerife,-16.25,28.467,Canarian Spanish,1930,4
+Spain,Tarragona,1.233,41.1,Central Catalan,1885,4
+Spain,Teruel,-1.1,40.333,Castillano Septentrional,1905,4
+Spain,Toledo,-4.017,39.85,Castillano Meridional,1915,4
+Spain,Valencia,-0.383,39.467,Central Valencian,1905,4
+Spain,Valladolid,-4.717,41.633,Castillano Septentrional,1931,4
+Spain,Vizcaya,-2.983,43.25,Euskara,1925,10
+Spain,Zamora,-5.75,41.483,Castillano Septentrional,1941,4
+Spain,Zaragoza,-0.883,41.65,Castillano Septentrional,1925,4
+Sweden,Alvsborgs Lan,12.317,58.383,Gotaland Swedish,1905,9
+Sweden,Blekinge Lan,15.017,56.267,South Swedish,1905,9
+Sweden,Gavleborgs Lan,16.65,60.767,Svealand Swedish,1915,9
+Sweden,Goteborgs Lan,11.733,58.217,Gotaland Swedish,1905,9
+Sweden,Gotlands Lan,18.5,57.483,Gotland Swedish,1855,9
+Sweden,Hallands Lan,12.817,56.717,South Swedish,1905,9
+Sweden,Jamtlands Lan,14.233,63.267,Trondersk,1915,9
+Sweden,Jonkopings Lan,14.2,57.75,Gotaland Swedish,1905,9
+Sweden,Kalmar Lan,15.9,56.733,Gotaland Swedish,1905,9
+Sweden,Kopparbergs Lan,14.65,61.083,Dalmal,1905,9
+Sweden,Kristianstads Lan,14.15,56.017,South Swedish,1915,9
+Sweden,Kronobergs Lan,14.783,56.883,South Swedish,1905,9
+Sweden,Malmohus Lan,13.033,55.583,South Swedish,1895,9
+Sweden,Norrbottens Lan,18.5,67.133,Norrland Swedish,1905,9
+Sweden,Orebro Lan,15.217,59.267,Svealand Swedish,1905,9
+Sweden,Ostergotlands Lan,15.233,58.517,Gotaland Swedish,1895,9
+Sweden,Skaraborgs Lan,13.85,58.383,Gotaland Swedish,1905,9
+Sweden,Sodermanlands Lan,16.867,58.767,Svealand Swedish,1885,9
+Sweden,Stockholm Stad.(City),18.067,59.35,Svealand Swedish,1885,9
+Sweden,Stockholms Lan,18.167,59.333,Svealand Swedish,1885,9
+Sweden,Uppsala Lan,17.65,59.85,Svealand Swedish,1885,9
+Sweden,Varmlands Lan,13.267,59.417,Svealand Swedish,1905,9
+Sweden,Vasterbottens Lan,18.3,64.333,Norrland Swedish,1915,9
+Sweden,Vasternorr Lan,16.917,62.733,Norrland Swedish,1915,9
+Sweden,Vastmanlan Lann,16.417,59.633,Svealand Swedish,1885,9
+Switzerland,Aargau,8.0,47.083,High Alemannic,1875,9
+Switzerland,Appenzell A.,9.017,47.05,High Alemannic,1885,9
+Switzerland,Appenzell I.,9.4,47.3,High Alemannic,1885,9
+Switzerland,Basel-Land,7.733,47.117,High Alemannic,1885,9
+Switzerland,Basel-Stat,7.583,47.55,Low Alemannic,1885,9
+Switzerland,Bern,7.45,46.95,High Alemannic,1905,9
+Switzerland,Fribourg,7.15,46.8,Romandie,1915,0
+Switzerland,Geneva,6.15,46.2,Romandie,1885,0
+Switzerland,Glarus,9.067,47.033,Highest Alemannic,1865,9
+Switzerland,Grisons,9.5,46.75,Romansch,1905,2
+Switzerland,Lucerne,8.3,47.05,High Alemannic,1875,9
+Switzerland,Neuchatel,6.933,47.0,Romandie,1885,0
+Switzerland,Nidwalden,8.067,46.933,Highest Alemannic,1875,9
+Switzerland,Obwalden,8.033,46.867,Highest Alemannic,1875,9
+Switzerland,Schaffhausen,8.633,47.7,High Alemannic,1865,9
+Switzerland,Schwyz,8.65,47.017,Highest Alemannic,1875,9
+Switzerland,Solothurn,7.533,47.217,High Alemannic,1895,9
+Switzerland,St.Gall,9.367,47.417,High Alemannic,1885,9
+Switzerland,Thurgau,9.067,47.583,High Alemannic,1875,9
+Switzerland,Ticino,8.817,46.317,Ticinese,1905,3
+Switzerland,Uri,8.617,46.783,Highest Alemannic,1905,9
+Switzerland,Valais,7.6,46.067,Walser German,1905,9
+Switzerland,Vaud,6.55,46.617,Romandie,1885,0
+Switzerland,Zug,8.517,47.167,High Alemannic,1865,9
+Switzerland,Zurich,8.55,47.367,High Alemannic,1865,9
+Yugoslavia,Aut.Pokrajina Vojvodin,20.05,45.5,Sumadija-Vojvodina,1895,9
+Yugoslavia,Belgrade,20.467,44.817,Sumadija-Vojvodina,1905,9
+Yugoslavia,Beograd,20.467,44.817,Sumadija-Vojvodina,1905,9
+Yugoslavia,Dravska,14.367,46.233,Slovene,1915,9
+Yugoslavia,Dunavska,20.05,45.5,Sumadija-Vojvodina,1895,9
+Yugoslavia,Hrvatska,16.833,45.883,Eastern Herzegovinian,1855,9
+Yugoslavia,Kragujevac,20.883,43.983,Sumadija-Vojvodina,1915,9
+Yugoslavia,Krajina,14.717,49.133,Sumadija-Vojvodina,1885,9
+Yugoslavia,Krusevac,21.317,43.583,Kosovo-Resava,1905,9
+Yugoslavia,La Ville De Belgrade,20.467,44.817,Sumadija-Vojvodina,1905,9
+Yugoslavia,Makedonia,21.7,41.6,Torlakian,1930,9
+Yugoslavia,Morava,16.6,49.183,Kosovo-Resava,1915,9
+Yugoslavia,Moravska,21.317,43.583,Kosovo-Resava,1905,9
+Yugoslavia,Nis,21.9,43.3,Torlakian,1905,9
+Yugoslavia,Pirot,22.6,43.167,Torlakian,1905,9
+Yugoslavia,Pozarevac,21.183,44.617,Sumadija-Vojvodina,1895,9
+Yugoslavia,Primorska,16.817,43.517,Shtokavian,1925,9
+Yugoslavia,Savska,16.833,45.883,Eastern Herzegovinian,1855,9
+Yugoslavia,Serbia Total,20.467,44.817,Sumadija-Vojvodina,1905,9
+Yugoslavia,Slovania,14.367,46.233,Slovene,1915,9
+Yugoslavia,Smederevo,20.933,44.667,Kosovo-Resava,1905,9
+Yugoslavia,Timok,22.3,43.917,Torlakian,1885,9
+Yugoslavia,Toplica,21.6,43.233,Kosovo-Resava,1905,9
+Yugoslavia,Uze-Podrucje In Serbi,19.85,43.85,Uzice,1915,9
+Yugoslavia,Uzice,19.85,43.85,Uzice,1915,9
+Yugoslavia,Valjevo,19.883,44.267,Sumadija-Vojvodina,1915,9
+Yugoslavia,Vranja,21.9,42.55,Torlakian,1933,9

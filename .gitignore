@@ -10,3 +10,6 @@ password.R
 _book/
 *_cache/
 *_files/
+.venv/
+__pycache__/
+.DS_Store

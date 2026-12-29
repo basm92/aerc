@@ -1,0 +1,670 @@
+---
+title: "Spatial Data"
+engine: knitr
+---
+
+::: {.callout-tip collapse="true" appearance="simple"}
+## Run this notebook yourself
+
+Download the [course repository](https://github.com/basm92/aerc) (green *Code* button, then *Download ZIP*), open the folder as a project in Positron, RStudio or VS Code, and run this set-up code first. It only sets the colours and style of the figures. The packages you need are listed in [requirements.md](https://github.com/basm92/aerc/blob/main/requirements.md).
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+source("notebooks/_common.R")
+```
+
+## Python
+
+```{python}
+exec(open("notebooks/_common.py").read())
+```
+
+:::
+:::
+
+Fertility differs a lot between places: between countries, but also between a city and the villages around it. This notebook shows how to work with data that have a location. After it, you can make maps, combine data from different sources *because they are in the same place*, and turn a satellite image into a variable for your regression.
+
+::: {.callout-note appearance="simple"}
+## What you will learn
+
+1. The two types of spatial data: vector and raster
+2. Coordinate reference systems, and when they matter
+3. Making a map of a variable
+4. Combining data by location: points in polygons, and distances
+5. Combining polygons with raster data
+6. Using linguistic and ethnographic data
+:::
+
+### Which packages?
+
+There are many spatial packages. You need only a few. These are the ones we recommend, because they are fast, actively maintained, and need little code.
+
+| Task | R | Python |
+|---|---|---|
+| Vector data (points, lines, polygons) | `sf` | `geopandas` |
+| Raster data (grids, satellite images) | `terra` | `rasterio` |
+| Average or sum of a raster within polygons | `exactextractr` | `exactextract` |
+| Boundaries of European regions | `giscoR` | read the file from its URL with `geopandas` |
+| Maps | `ggplot2` | `geopandas` + `matplotlib` |
+| Very large files (millions of rows) | `duckspatial` | `duckdb` |
+
+The two extraction packages use the same underlying code, so R and Python give the same answer. Older tutorials use `sp`, `rgdal`, `rgeos` or `raster` in R, and `rasterstats` in Python. You do not need those any more; the first three have been retired.
+
+## Vector data: a table with a shape
+
+A vector dataset is an ordinary table with one extra column, `geometry`, that contains the shape of each row (in R it is sometimes called `geom`). The shape can be a **point** (a village), a **line** (a road) or a **polygon** (a region).
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+library(tidyverse)
+library(sf)
+
+regions <- read_sf("data/nuts2_2024.gpkg")
+regions
+```
+
+## Python
+
+```{python}
+import geopandas as gpd
+import pandas as pd
+
+regions = gpd.read_file("data/nuts2_2024.gpkg")
+regions.head()
+```
+
+:::
+
+Because it is a table, everything you know still works: filtering rows, creating variables, and joining other tables. The file extension `.gpkg` stands for GeoPackage, a modern format that stores everything in one file. You will also meet *shapefiles* (`.shp`, always several files that belong together) and `.geojson`. The same function reads all of them.
+
+::: {.callout-tip}
+## Where do I find boundaries?
+
+- **European regions (NUTS):** Eurostat's GISCO service. In R: `giscoR::gisco_get_nuts(year = 2024, nuts_level = 2)`. In Python: `gpd.read_file("https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_20M_2024_4326_LEVL_2.geojson")`.
+- **Countries, and provinces or districts worldwide:** see the overview in [Getting data](01_getting_data.qmd).
+
+Boundaries change over time. Always use the version that matches your data.
+:::
+
+## Coordinate reference systems
+
+The earth is round and your screen is flat. A **coordinate reference system** (CRS) is the recipe for going from one to the other. Each has a number, called an EPSG code. Two are enough for most European projects:
+
+- **EPSG:4326**: longitude and latitude in *degrees*. This is what GPS and most downloaded files use.
+- **EPSG:3035**: a flat map of Europe in *metres*, which shows areas in their correct proportion. Use it for maps of Europe, and for calculating distances and areas.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+st_crs(regions)$epsg                       # which CRS do we have?
+regions_degrees <- st_transform(regions, 4326)  # change to longitude/latitude
+```
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 3.8
+#| fig-cap: "The same regions in two coordinate reference systems. In degrees, the north of Europe is stretched."
+library(patchwork)
+plot_crs <- function(data, title, xlim, ylim) {
+  ggplot(data) + geom_sf(fill = col$seq_low, colour = "white", linewidth = 0.1) +
+    coord_sf(xlim = xlim, ylim = ylim, datum = NA, crs = st_crs(data), default_crs = NULL,
+             expand = FALSE) + ggtitle(title)
+}
+plot_crs(regions_degrees, "EPSG:4326 (degrees), drawn as a flat grid", c(-11, 35), c(34, 71)) +
+  theme(aspect.ratio = 37 / 46) +
+  plot_crs(regions, "EPSG:3035 (metres)", c(2.5e6, 6.6e6), c(1.4e6, 5.4e6))
+```
+
+## Python
+
+```{python}
+print(regions.crs.to_epsg())               # which CRS do we have?
+regions_degrees = regions.to_crs(4326)     # change to longitude/latitude
+```
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "The same regions in two coordinate reference systems. In degrees, the north of Europe is stretched."
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 4.2))
+for ax, data, title, xlim, ylim in [
+    (axes[0], regions_degrees, "EPSG:4326 (degrees), drawn as a flat grid", (-11, 35), (34, 71)),
+    (axes[1], regions, "EPSG:3035 (metres)", (2.5e6, 6.6e6), (1.4e6, 5.4e6)),
+]:
+    data.plot(ax=ax, color=col["seq_low"], edgecolor="white", linewidth=0.2)
+    ax.set(title=title, xlim=xlim, ylim=ylim)
+    ax.set_aspect("equal", adjustable="box", anchor="N")
+    ax.set_axis_off()
+plt.show()
+```
+
+:::
+
+**Three rules** prevent most problems:
+
+1. Before you combine two datasets, make sure that they have the same CRS.
+2. Before you calculate a distance or an area, change to a CRS in metres.
+3. `st_transform()` / `to_crs()` *converts* coordinates. `st_set_crs()` / `set_crs()` only changes the *label*, so use it only when the label is missing.
+
+## Your first map
+
+A map that colours regions by a variable is called a **choropleth**. There are two steps: join the numbers to the shapes, and plot.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+panel <- read_csv("data/nuts2_panel.csv")
+
+tfr_2024 <- panel |> filter(year == 2024) |> select(geo, tfr)
+map_data <- regions |> left_join(tfr_2024, by = "geo")
+```
+
+```{r}
+#| fig-height: 5
+#| fig-cap: "Total fertility rate in EU regions, 2024."
+ggplot(map_data) +
+  geom_sf(aes(fill = tfr), colour = "white", linewidth = 0.1) +
+  scale_fill_gradient(low = col$seq_high, high = col$seq_low, na.value = "grey85", name = "TFR") +
+  coord_sf(xlim = c(2.5e6, 6.6e6), ylim = c(1.4e6, 5.4e6), datum = NA) +
+  theme(legend.position = "right")
+```
+
+## Python
+
+```{python}
+panel = pd.read_csv("data/nuts2_panel.csv")
+
+tfr_2024 = panel.loc[panel["year"] == 2024, ["geo", "tfr"]]
+map_data = regions.merge(tfr_2024, on="geo", how="left")
+```
+
+```{python}
+#| fig-cap: "Total fertility rate in EU regions, 2024."
+from matplotlib.colors import LinearSegmentedColormap
+blues = LinearSegmentedColormap.from_list("blues", [col["seq_high"], col["seq_low"]])
+
+fig, ax = plt.subplots(figsize=(7.2, 5))
+map_data.plot("tfr", ax=ax, cmap=blues, edgecolor="white", linewidth=0.2, legend=True,
+              legend_kwds={"label": "TFR", "shrink": 0.5}, missing_kwds={"color": "lightgrey"})
+_ = ax.set(xlim=(2.5e6, 6.6e6), ylim=(1.4e6, 5.4e6))
+ax.set_axis_off()
+plt.show()
+```
+
+:::
+
+Darker regions have lower fertility. You see low values in Spain, Italy and Poland, and higher values in France and parts of Bulgaria and Romania. You can also see something that will matter for your regression: **neighbouring regions look alike**, and there are jumps at country borders. Both are good reasons to use country fixed effects and clustered standard errors ([Regression and fixed effects](03_regression_fixed_effects.qmd)).
+
+::: {.callout-warning}
+## Two ways in which maps mislead
+
+- **Big regions attract attention, but few people may live there.** Northern Sweden covers a large part of the map and has few inhabitants, while Paris is hardly visible.
+- **Colours are a choice.** Use one colour from light to dark for a quantity. Use two colours with a neutral middle only if there is a meaningful middle, such as zero change.
+:::
+
+## Combining data by location
+
+This is where spatial data become powerful. Two datasets do not need to share a code or a name. If you know where things are, you can combine them.
+
+### Points in polygons
+
+Suppose you have a list of places with coordinates: hospitals, villages in a survey, or historical cities. In which region is each of them? A **spatial join** answers that.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+cities <- tribble(
+  ~city,      ~lon,  ~lat,
+  "Utrecht",   5.12, 52.09,
+  "Lyon",      4.84, 45.76,
+  "Naples",   14.27, 40.85,
+  "Krakow",   19.94, 50.06
+) |>
+  st_as_sf(coords = c("lon", "lat"), crs = 4326) |>  # x (longitude) comes first!
+  st_transform(3035)                                 # same CRS as the regions
+
+cities |>
+  st_join(map_data) |>
+  st_drop_geometry()
+```
+
+## Python
+
+```{python}
+cities = pd.DataFrame({
+    "city": ["Utrecht", "Lyon", "Naples", "Krakow"],
+    "lon": [5.12, 4.84, 14.27, 19.94],
+    "lat": [52.09, 45.76, 40.85, 50.06],
+})
+cities = gpd.GeoDataFrame(
+    cities, geometry=gpd.points_from_xy(cities["lon"], cities["lat"]), crs=4326
+).to_crs(3035)                                       # same CRS as the regions
+
+cities.sjoin(map_data, how="left")[["city", "geo", "region", "country", "tfr"]]
+```
+
+:::
+
+The most common mistake is to switch longitude and latitude. If your points end up in the ocean near Somalia, this is why.
+
+### Distances
+
+Distance to a place can be an interesting variable in itself. A famous example from the persistence literature is distance to Wittenberg, the town where Martin Luther started the Reformation. Places closer to Wittenberg were more likely to become Protestant, and @becker2009weber use this to study the economic effects of Protestantism. @becker2010tradeoff use the same distance to study how education affected fertility. Let us calculate it for all regions.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+wittenberg <- st_sfc(st_point(c(12.65, 51.87)), crs = 4326) |> st_transform(3035)
+
+centres <- st_centroid(regions)
+regions$km_wittenberg <- as.numeric(st_distance(centres, wittenberg)) / 1000
+
+regions |>
+  st_drop_geometry() |>
+  filter(geo %in% c("DEE0", "NL35", "ITG1")) |>
+  select(geo, region, km_wittenberg)
+```
+
+## Python
+
+```{python}
+from shapely.geometry import Point
+wittenberg = gpd.GeoSeries([Point(12.65, 51.87)], crs=4326).to_crs(3035).iloc[0]
+
+regions["km_wittenberg"] = regions.centroid.distance(wittenberg) / 1000
+
+regions.loc[regions["geo"].isin(["DEE0", "NL35", "ITG1"]), ["geo", "region", "km_wittenberg"]]
+```
+
+:::
+
+We divide by 1,000 because the CRS is in metres. The **centroid** is the middle point of a region. Remember that such a variable never changes over time, so it disappears when you include region fixed effects.
+
+## Raster data: a grid of numbers
+
+A raster is a picture in which every pixel has a value: population, temperature, air pollution, or light at night. The example is a map of the Dutch population in 2020 from WorldPop, where each pixel is about one square kilometre [@worldpop2018].
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+library(terra)
+
+population <- rast("data/nl_population_2020.tif")
+population
+```
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 5
+#| fig-cap: "People per pixel (about 1 km²) in the Netherlands, 2020, with NUTS-3 regions on top."
+nl <- read_sf("data/nl_nuts3.gpkg")
+as.data.frame(population, xy = TRUE) |>
+  setNames(c("x", "y", "people")) |>
+  ggplot() +
+  geom_raster(aes(x, y, fill = pmax(people, 1))) +
+  geom_sf(data = st_transform(nl, 4326), fill = NA, colour = "white", linewidth = 0.25) +
+  scale_fill_gradient(low = col$seq_low, high = col$seq_high, transform = "log10", name = "People") +
+  coord_sf(datum = NA) + labs(x = NULL, y = NULL) +
+  theme(legend.position = "right")
+```
+
+## Python
+
+```{python}
+import rasterio
+
+with rasterio.open("data/nl_population_2020.tif") as src:
+    population = src.read(1, masked=True)
+    bounds = src.bounds
+    print(src.crs, src.shape, "pixel size in degrees:", round(src.res[0], 5))
+```
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "People per pixel (about 1 km²) in the Netherlands, 2020, with NUTS-3 regions on top."
+from matplotlib.colors import LogNorm
+nl = gpd.read_file("data/nl_nuts3.gpkg")
+
+fig, ax = plt.subplots(figsize=(7.2, 5))
+image = ax.imshow(np.ma.maximum(population, 1), extent=(bounds.left, bounds.right, bounds.bottom, bounds.top),
+                  cmap=blues.reversed(), norm=LogNorm())
+nl.to_crs(4326).boundary.plot(ax=ax, color="white", linewidth=0.5)
+_ = fig.colorbar(image, ax=ax, shrink=0.5, label="People")
+ax.set_aspect(1 / np.cos(np.radians(52)))
+ax.set_axis_off()
+plt.show()
+```
+
+:::
+
+### From pixels to regions
+
+Your regression needs one number per region, not thousands of pixels. **Zonal statistics** summarise all pixels that fall inside each polygon. For population you want the *sum*; for temperature or pollution you want the *mean*. Pixels on the border are counted for the part that lies inside the region.
+
+Do more densely populated Dutch regions have lower fertility?
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+library(exactextractr)
+
+nl <- read_sf("data/nl_nuts3.gpkg") |>
+  st_transform(4326)                      # same CRS as the raster
+
+nl <- nl |>
+  mutate(people  = exact_extract(population, nl, "sum", progress = FALSE),
+         km2     = as.numeric(st_area(st_transform(nl, 3035))) / 1e6,
+         density = people / km2)
+
+nl |> st_drop_geometry() |> arrange(desc(density)) |> head(4)
+```
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 3.8
+#| fig-cap: "Population density (2020) and fertility (2024) in Dutch NUTS-3 regions. The horizontal axis is on a log scale."
+ggplot(nl, aes(density, tfr)) +
+  geom_smooth(method = "lm", formula = y ~ x, se = FALSE, colour = col$orange, linewidth = 1) +
+  geom_point(colour = col$blue, size = 2) +
+  geom_text(data = filter(nl, geo %in% c("NL32B", "NL115", "NL365")), aes(label = region),
+            nudge_y = 0.03, size = 3.2, colour = col$ink) +
+  scale_x_log10() +
+  labs(x = "People per km² (log scale)", y = "Total fertility rate")
+```
+
+## Python
+
+```{python}
+from exactextract import exact_extract
+
+nl = gpd.read_file("data/nl_nuts3.gpkg").to_crs(4326)     # same CRS as the raster
+
+people = exact_extract("data/nl_population_2020.tif", nl, "sum",
+                       include_cols="geo", output="pandas").rename(columns={"sum": "people"})
+nl = nl.merge(people, on="geo")
+nl["km2"] = nl.to_crs(3035).area / 1e6
+nl["density"] = nl["people"] / nl["km2"]
+
+nl.drop(columns="geometry").sort_values("density", ascending=False).head(4)
+```
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "Population density (2020) and fertility (2024) in Dutch NUTS-3 regions. The horizontal axis is on a log scale."
+fig, ax = plt.subplots(figsize=(7.2, 3.8))
+_ = ax.scatter(nl["density"], nl["tfr"], color=col["blue"], s=22)
+slope, const = np.polyfit(np.log(nl["density"]), nl["tfr"], 1)
+xs = np.array([nl["density"].min(), nl["density"].max()])
+_ = ax.plot(xs, const + slope * np.log(xs), color=col["orange"], lw=2)
+for _, r in nl[nl["geo"].isin(["NL32B", "NL115", "NL365"])].iterrows():
+    _ = ax.annotate(r["region"], (r["density"], r["tfr"]), xytext=(0, 6), textcoords="offset points",
+                ha="center", fontsize=8.5, color=col["ink"])
+ax.set_xscale("log")
+_ = ax.set_xticks([100, 300, 1000, 3000], ["100", "300", "1000", "3000"])
+ax.minorticks_off()
+_ = ax.set(xlabel="People per km² (log scale)", ylabel="Total fertility rate")
+plt.show()
+```
+
+:::
+
+Yes: fertility is lower in denser regions, with Amsterdam at the bottom. But look at the exceptions. *Overig Groningen* is not dense, yet it has very low fertility, because it contains a university city with many students. *Oost-Zuid-Holland* is fairly dense, yet it has high fertility; it lies in the Dutch "Bible Belt", where many people belong to orthodox Protestant churches. Exceptions like these often lead to good research questions.
+
+## Linguistic and ethnographic data
+
+Why do neighbouring regions with similar incomes have different fertility? One answer is culture: ideas about family size spread more easily between people who speak a similar language, and old customs can influence behaviour for a long time. Culture is hard to measure, but languages and historical customs can be put on a map. That makes them a natural partner for the tools above. An overview of sources is in [Getting data](01_getting_data.qmd#language-culture-and-history).
+
+### Example 1: did low fertility travel through language?
+
+France was the first country where fertility fell, around 1830, long before it was rich. @spolaore2022fertility argue that the new behaviour then spread to regions that were *linguistically* close to French. Our file has two variables from their data for 857 European regions [@spolaore2021replication]:
+
+- `transition`: the year in which fertility started to fall for good;
+- `distance_french`: how different the traditional language of the region is from the language of Paris, from 0 (the same) to 10 (unrelated, such as Basque or Hungarian).
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+history <- read_csv("data/fertility_transition_regions.csv") |>
+  st_as_sf(coords = c("lon", "lat"), crs = 4326, remove = FALSE)
+countries <- read_sf("data/world_countries.gpkg")
+
+history |> st_drop_geometry() |>
+  filter(region %in% c("Seine", "Finistere", "Barcelona", "Vizcaya")) |>
+  select(region, country, language, distance_french, transition)
+```
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 4.4
+#| fig-cap: "Each dot is a historical region. Left: linguistic distance to French. Right: the start of the fertility decline."
+map_history <- function(variable, title, breaks) {
+  ggplot() +
+    geom_sf(data = countries, fill = col$mid, colour = "white", linewidth = 0.2) +
+    geom_sf(data = history, aes(fill = {{ variable }}), shape = 21, size = 1.7,
+            colour = col$grey, stroke = 0.15) +
+    scale_fill_gradient(low = col$seq_high, high = col$seq_low, name = NULL, breaks = breaks) +
+    coord_sf(crs = 3035, xlim = c(2.5e6, 6.6e6), ylim = c(1.4e6, 5.0e6), datum = NA) +
+    ggtitle(title) + theme(legend.key.width = unit(9, "mm"), legend.key.height = unit(3, "mm"))
+}
+map_history(distance_french, "Linguistic distance to French", c(0, 5, 10)) +
+  map_history(transition, "Start of the fertility decline", c(1830, 1880, 1930))
+```
+
+## Python
+
+```{python}
+history = pd.read_csv("data/fertility_transition_regions.csv")
+history = gpd.GeoDataFrame(
+    history, geometry=gpd.points_from_xy(history["lon"], history["lat"]), crs=4326)
+countries = gpd.read_file("data/world_countries.gpkg")
+
+show = history["region"].isin(["Seine", "Finistere", "Barcelona", "Vizcaya"])
+history.loc[show, ["region", "country", "language", "distance_french", "transition"]]
+```
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "Each dot is a historical region. Left: linguistic distance to French. Right: the start of the fertility decline."
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 4.4))
+for ax, variable, title in [(axes[0], "distance_french", "Linguistic distance to French"),
+                            (axes[1], "transition", "Start of the fertility decline")]:
+    countries.cx[-30:70, 25:75].to_crs(3035).plot(ax=ax, color=col["mid"], edgecolor="white", linewidth=0.3)
+    history.to_crs(3035).plot(variable, ax=ax, cmap=blues, markersize=11, edgecolor=col["grey"],
+                              linewidth=0.2, legend=True,
+                              legend_kwds={"orientation": "horizontal", "shrink": 0.6, "pad": 0.02})
+    _ = ax.set(title=title, xlim=(2.5e6, 6.6e6), ylim=(1.4e6, 5.0e6))
+    ax.set_axis_off()
+plt.show()
+```
+
+:::
+
+The two maps look alike: dark dots (close to French, early decline) are concentrated in France and southern Belgium. But France is one country, with one government and one set of laws. Is it language, or simply France? A regression that compares regions *within the same country* is more convincing. This is what fixed effects do, as [the next notebook](03_regression_fixed_effects.qmd) explains.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+library(fixest)
+all_regions    <- feols(transition ~ distance_french, history, cluster = ~country)
+within_country <- feols(transition ~ distance_french | country, history, cluster = ~country)
+without_france <- feols(transition ~ distance_french | country,
+                        filter(history, country != "France"), cluster = ~country)
+etable(all_regions, within_country, without_france, fitstat = ~n)
+```
+
+## Python
+
+```{python}
+import pyfixest as pf
+data = pd.DataFrame(history.drop(columns="geometry"))
+cluster = {"CRV1": "country"}
+all_regions    = pf.feols("transition ~ distance_french", data, vcov=cluster)
+within_country = pf.feols("transition ~ distance_french | country", data, vcov=cluster)
+without_france = pf.feols("transition ~ distance_french | country",
+                          data[data["country"] != "France"], vcov=cluster)
+pf.etable([all_regions, within_country, without_france], model_stats=["N"])
+```
+
+:::
+
+One extra step of linguistic distance goes together with a decline that started about four years later. Within countries, it is about two years. The last column is a warning: without France the estimate is about one year, and we can no longer distinguish it from zero. In this simple version, most of the evidence comes from differences *inside France*, where regions that spoke Breton, Basque or Alsatian were late. The paper itself uses more data and control variables.
+
+### Example 2: old customs and fertility today
+
+The *Ethnographic Atlas* describes the traditional customs of 1,291 societies: how they farmed, whom they could marry, and who inherited [@murdock1999atlas; @kirby2016dplace]. Economists use it often. @alesina2011plough show, for example, that places where people traditionally farmed with a *plough* have lower fertility today. Ploughing requires strength, so women and children were less useful on the field, and large families were less attractive.
+
+Each society is a **point** and fertility is measured per **country**. That is a job for the spatial join from above.
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+atlas <- read_csv("data/ethnographic_atlas.csv") |>
+  st_as_sf(coords = c("lon", "lat"), crs = 4326) |>
+  filter(!is.na(plough)) |>
+  mutate(has_plough = plough == "Present")
+
+sf_use_s2(FALSE)                             # see the tip below
+by_country <- atlas |>
+  st_join(countries, left = FALSE) |>        # in which country is each society?
+  st_drop_geometry() |>
+  summarise(societies = n(), share_plough = mean(has_plough), tfr = first(tfr), .by = country) |>
+  drop_na(tfr)
+
+by_country |> arrange(desc(societies)) |> head(5)
+```
+
+```{r}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-height: 4.2
+#| fig-cap: "Societies in the Ethnographic Atlas, by traditional use of the plough."
+ggplot() +
+  geom_sf(data = countries, fill = col$mid, colour = "white", linewidth = 0.15) +
+  geom_sf(data = arrange(atlas, has_plough), aes(colour = has_plough), size = 1) +
+  scale_colour_manual(values = c("FALSE" = col$blue, "TRUE" = col$orange),
+                      labels = c("No plough", "Plough"), name = NULL) +
+  coord_sf(crs = "ESRI:54030", datum = NA)
+```
+
+## Python
+
+```{python}
+atlas = pd.read_csv("data/ethnographic_atlas.csv").dropna(subset=["plough"])
+atlas["has_plough"] = atlas["plough"] == "Present"
+atlas = gpd.GeoDataFrame(atlas, geometry=gpd.points_from_xy(atlas["lon"], atlas["lat"]), crs=4326)
+
+by_country = (
+    atlas.sjoin(countries, how="inner")       # in which country is each society?
+    .groupby("country")
+    .agg(societies=("id", "size"), share_plough=("has_plough", "mean"), tfr=("tfr", "first"))
+    .dropna(subset=["tfr"])
+    .reset_index()
+)
+by_country.sort_values("societies", ascending=False).head(5)
+```
+
+```{python}
+#| code-fold: true
+#| code-summary: "Code for the figure"
+#| fig-cap: "Societies in the Ethnographic Atlas, by traditional use of the plough."
+fig, ax = plt.subplots(figsize=(7.2, 4.2))
+countries.to_crs("ESRI:54030").plot(ax=ax, color=col["mid"], edgecolor="white", linewidth=0.2)
+for value, label, colour in [(False, "No plough", col["blue"]), (True, "Plough", col["orange"])]:
+    atlas[atlas["has_plough"] == value].to_crs("ESRI:54030").plot(ax=ax, color=colour, markersize=5, label=label)
+_ = ax.legend(loc="upper left", ncols=2, bbox_to_anchor=(0, 1.1), markerscale=2)
+ax.set_axis_off()
+plt.show()
+```
+
+:::
+
+::: {.panel-tabset group="language"}
+
+## R
+
+```{r}
+by_country |>
+  mutate(group = if_else(share_plough >= 0.5, "Half or more used the plough", "Fewer than half")) |>
+  summarise(countries = n(), average_tfr = mean(tfr), .by = group)
+```
+
+## Python
+
+```{python}
+by_country["group"] = np.where(by_country["share_plough"] >= 0.5,
+                               "Half or more used the plough", "Fewer than half")
+by_country.groupby("group").agg(countries=("tfr", "size"), average_tfr=("tfr", "mean")).reset_index()
+```
+
+:::
+
+::: {.callout-tip collapse="true"}
+## R says "Loop 0 edge 57 crosses loop 115 edge 5". What now?
+
+With longitude and latitude, `sf` calculates on a globe, and it is strict: some simplified borders on world maps cross themselves on a globe. `sf_use_s2(FALSE)` tells `sf` to treat the map as flat, which is what `geopandas` always does. For the question "is this point inside this country?" that is fine. For distances and areas, change to a CRS in metres instead.
+:::
+
+Countries where the plough was common have fewer children per woman today, in line with the paper. Of course this comparison is far too simple: plough countries are mostly in Europe and Asia, and differ in many other ways.
+
+::: {.callout-warning}
+## Be careful with ethnographic data
+
+- **The people who live somewhere today are not always descendants of the society on the map.** The United States has the most societies in the Atlas, almost all of them Native American. @giuliano2018ancestral solve this by linking the Atlas to the languages that people speak *today*, and offer their data for download.
+- **A society is a point, but people live in areas.** For language areas as polygons, use the digital version of the *Atlas of the World's Languages* [@ranacher2025global].
+- **The descriptions were written by outsiders**, mostly between 1850 and 1950. Categories are simplified, and some of the terms are outdated.
+- **We lose a few societies.** Points on small islands or on the coast can fall just outside the country borders on our simplified map. Always count your rows before and after a join.
+:::
+
+## When your data are very large
+
+The packages above easily handle tens of thousands of shapes. If you work with millions of points (for example, all buildings in a country), use DuckDB, a small database that runs on your laptop and reads spatial files without loading them completely into memory. In R, the package `duckspatial` works with `sf` objects; in Python, use `duckdb` with its spatial extension. For small data, `sf` and `geopandas` are simpler and just as fast.
+
+## Checklist
+
+- [ ] Do all my layers have the same CRS?
+- [ ] Did I use a CRS in metres for distances and areas?
+- [ ] Did I plot the data to check that points and polygons are where they should be?
+- [ ] Is the number of rows the same before and after a spatial join? (A point on a border, or overlapping polygons, can create duplicates.)
+- [ ] Do the boundaries belong to the same year as the data?
+- [ ] For rasters: do I need the sum or the mean?
+
+## Exercises
+
+1. Make a map of the *change* in fertility between 2010 and 2024. Which colour scale is appropriate now?
+2. Calculate the distance from each region to the nearest national capital. Is fertility higher further away?
+3. Download the WorldPop raster for Belgium and repeat the density exercise for Belgian NUTS-3 regions.
+4. In the *Ethnographic Atlas*, use `descent` instead of `plough`. Do countries with many matrilineal societies have higher or lower fertility? What else could explain the difference? (@lowes2022kinship studies this question for Africa.)
+5. Add `km_wittenberg` to a regression of fertility in 2024, first without and then with country fixed effects. What changes, and why?
+
+Next: [Regression and fixed effects](03_regression_fixed_effects.qmd).

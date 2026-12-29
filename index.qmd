@@ -1,118 +1,112 @@
----
-title: Course Info
-format: html
----
+# Course Info {.unnumbered}
 
 ## Course Description {.unnumbered}
+
+Almost everywhere in the world, people are having fewer children. In the early 1960s, the average woman had more than five children; today it is about 2.2, and humanity as a whole may already be below the level at which generations replace themselves [@fernandezvillaverde2026terra]. In the European Union the fertility rate fell from 1.56 children per woman in 2010 to 1.34 in 2024. In the Netherlands it fell from 1.79 to 1.43, and in South Korea it is now 0.75.^[Sources: World Bank, *World Development Indicators* (SP.DYN.TFRT.IN), and Eurostat (demo_r_find2). See [Getting data](notebooks/01_getting_data.qmd).] Where fertility has become low, it has so far not recovered [@geruso2026likelihood].
+
+Why is this happening, and what does it mean for the economy? In this course you choose one question within this theme, find data to study it, and write an empirical paper. Good overviews to start with are @doepke2023economics, @bloom2024fertility, @bailey2025economics and @kearney2026fertility.
+
+### Causes {.unnumbered}
+
+For a long time, economists explained falling fertility with rising incomes and rising education of women: when time becomes more valuable, children become more expensive. That explanation no longer fits rich countries well. There, the negative relationship between income and fertility has weakened or even reversed, and fertility is now higher where more women work [@doepke2023economics]. For the United States, the measurable economic and policy factors explain little of the decline since 2007 [@kearney2022puzzle]. The current literature looks in several directions:
+
+- **Work, family and gender norms.** Having children reduces the earnings of mothers much more than those of fathers, and the size of this *child penalty* differs widely between countries and regions [@kleven2025atlas; @kleven2027geography]. Fertility is lowest in countries where the economy changed quickly and gender roles did not [@goldin2025babies]. Whether couples have a child also depends on who carries the burden of care [@doepke2019bargaining]. Fertility is higher among couples who can work from home [@davis2026work].
+- **Housing.** Higher house prices may lead owners to have more children and renters to have fewer [@dettling2014house]. In Spain, house prices explain about half of the recent decline in the typical municipality [@chiocchio2026priced]. In the Netherlands, fertility fell more after 2010 in regions where house prices rose more [@vanwijk2024house].
+- **Family policy.** Public child care [@bauernschuster2016children], parental leave benefits [@raute2019financial] and cash payments [@gonzalez2023cash] can all affect births, but the effects differ in size and by group.
+- **The economy.** Recessions, import competition, immigration and local labour markets affect whether people marry and have children [@matysiak2021great; @autor2019work; @carlana2025happily; @schaller2020local; @ang2026recession]. In developing countries, fertility also responds to economic growth [@chatterjee2018escaping].
+- **Education.** More education makes women more likely to have at least one child, but less likely to have several [@decicca2023education]. In South Korea, competition between parents over the education of their children lowers fertility [@kim2024status].
+- **Contraception and abortion.** The pill speeded up the decline in the United States [@bailey2010pill], and recent abortion bans raised births there [@dench2024dobbs]. In the Netherlands, religious doctors limited the effect of access to the pill [@marie2025religious]. But free contraception does not always matter: in Burkina Faso it had no effect on births [@dupas2025negligible].
+- **Culture, media and priorities.** Television showing small families lowered fertility in Brazil [@laferrara2012soap], and a television programme about teenage mothers reduced teenage births in the United States [@kearney2015media]. Smartphones may have contributed to the decline there [@myers2026iphone], while fast internet raised the fertility of highly educated women in Germany [@billari2019broadband]. Even the outcome of an election can matter [@dahl2022partisan]. Fewer people believe that children are necessary for a fulfilled life [@fernandez2026falling].
+- **The environment.** Very hot days [@barreca2018maybe] and air pollution [@gao2024pollution] reduce births.
+- **History, language and institutions.** The decline began earlier in European regions that were culturally closer to France [@spolaore2022fertility]. The new behaviour also spread through personal and cultural ties: with migrants inside France [@daudin2019migration], from France to the home regions of its immigrants [@melki2024remittances], and from Britain to British families abroad [@beach2023culture]. Inheritance rules [@gay2026revolutionary], marriage customs [@gobbi2026family], and even traditional farming methods [@alesina2011plough] help explain differences that exist until today.
+
+### Consequences {.unnumbered}
+
+Fewer births today mean fewer workers, taxpayers and inventors tomorrow, and an older population. How serious is this? Not long ago, economists worried about birth rates that were too *high* [@kim2026growth].
+
+- **Economic growth.** If new ideas come from people, a shrinking population could bring growth to a halt [@jones2022end]. In American states, faster ageing has led to slower growth of GDP per person, mostly because of lower productivity growth [@maestas2023effect]. Others expect that the effect on living standards will be small and slow [@weil2026much], partly because ageing encourages firms to automate [@acemoglu2022demographics].
+- **Work, savings and pensions.** Having fewer children affects how much mothers work [@aaronson2021effect] and how much households save and invest in each child [@choukhmane2023onechild]. Pensions matter as well: in Brazil, better pensions reduced the number of births [@danzer2023pensions], and pension coverage helps to predict fertility across countries [@ewald2026pension].
+- **Places that shrink.** Population decline is very uneven. In Japan, rural areas lose people and services much faster than cities [@giannone2027ghost]. In Germany, house prices grow more slowly in cities that age faster [@hiller2016aging]. In France, closing the last school in a village affects how people vote [@fernandes2026quitte].
+- **Climate.** A shrinking population does surprisingly little to limit climate change [@budolfson2025less].
+
+### Methods {.unnumbered}
+
+Much of this research compares regions, countries or groups over time; @campisi2020spatial, for example, map fertility in small regions across Europe. You will learn to do the same: collect data from public sources, combine them with other data on the basis of location, and estimate linear regressions with fixed effects. Linguistic, ethnographic and historical data can be used to study why places differ in the first place. All code is available in both **R** and **Python**, and you are free to choose.
+
+The full list of papers and data sources is on the [References](references.qmd) page.
+
+## Notebooks {.unnumbered}
+
+| Notebook | What you learn |
+|---|---|
+| [1. Getting data](notebooks/01_getting_data.qmd) | Which data on fertility and its causes exist, and how to download them |
+| [2. Spatial data](notebooks/02_spatial_data.qmd) | Making maps and combining data by location |
+| [3. Regression and fixed effects](notebooks/03_regression_fixed_effects.qmd) | What a regression with fixed effects does, in pictures |
+| [4. Regression tables](notebooks/04_regression_tables.qmd) | Making tables for your paper and exporting them to Word |
+
+An [example presentation](slides/example_presentation/example_presentation.pdf) shows how to structure your final presentation.
+
+## Format {.unnumbered}
+
+This course features one weekly session (2 contact hours), during which students can ask questions. You can also ask questions by e-mail.
+
+## Course Materials {.unnumbered}
+
+The notebooks contain everything you need to start. To learn more:
+
+**Working with data**
+
+  - [R for Data Science](https://r4ds.hadley.nz/): how to get your data into R, get it into the most useful structure, transform it, visualize it and model it.
+  - [Python for Data Analysis](https://wesmckinney.com/book/): a similar book for Python users.
+  - [Data Science for Economists](https://github.com/uo-ec607/lectures) [and the book (in progress)](https://grantmcdermott.com/ds4e/): more advanced lectures and a book aimed at Economics PhD students.
+  - [Advanced Data Analytics in Economics](https://github.com/msu-econ-data-analytics/course-materials) by Nick Hagerty: lecture slides for a PhD level course.
+
+**Spatial data**
+
+  - [Geocomputation with R](https://r.geocompx.org/) and [Geocomputation with Python](https://py.geocompx.org/)
+  - [Spatial Data Science](https://r-spatial.org/book/), by the authors of the **sf** package
+  - [Spatial Analysis with R](https://rspatial.org/index.html)
+
+**Regression**
+
+  - [The Effect](https://theeffectbook.net/): an accessible introduction to research design and causality, with code in R and Python.
+  - Documentation of [fixest](https://lrberge.github.io/fixest/) (R) and [pyfixest](https://pyfixest.org) (Python)
+  - Documentation of [modelsummary](https://modelsummary.com) (R) and [maketables](https://py-econometrics.github.io/maketables/docs/getting-started.html) (Python)
+
+## Schedule {.unnumbered}
+
+- The first sessions introduce the notebooks. The later sessions are for individual feedback on your project.
+- In discussion with you, I will either keep to this schedule or use more of the time for individual feedback.
+- Time slots are flexible and we tend to be finished earlier. You are encouraged to work on your project, and to participate in discussions of others' work, but you are not required to stay.
 
 ```{r}
 #| echo: false
 #| message: false
-# administration stuff
-# assignment hand in dates
-library(lubridate); library(tidyverse); library(tinytable)
+library(tibble); library(tinytable)
 
-# Which_day
-which_day <- function(date){
-  dater <- dmy(paste0(date, "-2025"))
-  out <- wday(dater, label=TRUE, abbr = FALSE)
-  return(out)
-}
+# ---- FILL IN HERE --------------------------------------------------------
+# Dates as "dd-mm-yyyy" (the day of the week is added automatically), or "TBA"
+dates    <- c("TBA", "TBA", "TBA", "TBA", "TBA", "TBA", "TBA", "TBA")
+time     <- "TBA"
+location <- "TBA"
+# --------------------------------------------------------------------------
 
-# lecture dates
-date1 <- "22-04"
-date2 <- "29-04"
-date3 <- "06-05"
-date4 <- "13-05"
-date5 <- "20-05"
-date6 <- "27-05"
-date7 <- "03-06"
-date8 <- "10-06"
+parsed <- as.Date(dates, format = "%d-%m-%Y")
+days <- c("Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday")
+day <- ifelse(is.na(parsed), "", days[as.POSIXlt(parsed)$wday + 1])
 
-time1 <- "11:00-12:45"
-```
-
-### Geospatial Economics {.unnumbered}
-
-In economics, many research questions can be answered using geospatial data. For example, questions related to economic development (Beyer et al., 2021; Besley et al., 2022) make frequent use of variation between different geographic units and compare them in aspects such as nightlight density and electricity consumption. Similarly, questions related to environmental economics can also be answered using similar data on the basis of geospatial variation (Castells-Quintana et al., 2021; Felbermayer et al., 2022). This theme will focus on similar research questions with the aim of introducing students to geospatial data wrangling and econometric methods.
-
-The theme will focus on the application of geospatial methods using the [spatial features ecosystem in R](https://r-spatial.org/book/). However, should the students want to, it is also possible to use the geopandas interface in Python. When econometrically analyzing the data, standard methods such as regression discontinuity or difference-in-differences can be used, but we also attempt to use methods that take into account the spatial nature of the data.
-
-**References**:
-
-Besley, T., Burgess, R., Khan, A., & Xu, G. (2022). Bureaucracy and development. Annual Review of Economics, 14(1), 397-424.
-
-Beyer, R. C., Franco-Bedoya, S., & Galdo, V. (2021). Examining the economic impact of COVID-19 in India through daily electricity consumption and nighttime light intensity. World Development, 140, 105287.
-
-Donaldson, D., & Storeygard, A. (2016). The view from above: Applications of satellite data in economics. Journal of Economic Perspectives, 30(4), 171-198.
-
-Castells-Quintana, D., Dienesch, E., & Krause, M. (2021). Air pollution in an urban world: A global view on density, cities and emissions. Ecological Economics, 189, 107153.
-
-Felbermayr, G., Gröschl, J., Sanders, M., Schippers, V., & Steinwachs, T. (2022). The economic impact of weather anomalies. World Development, 151, 105745.
-
-
-### Historical Persistence {.unnumbered}
-
-Economic or other outcomes are not only influenced directly by relative prices, costs and benefits. They are also influenced by more latent, long-term factors, often called institutions. These tend to change very slowly, and are often endogenously related to economic outcomes. To identify the influence of these latent factors, economists often use large-scale, influential events that shock these institutions. They compare outcomes in places that were initially similar, but some of them have been coincidentally exposed to certain events, whereas others have not.
-
-I have a couple of datasets that measure the distance to the borders and roads of the Roman Empire. You can build your own data set by linking present day outcomes to this historical exposure, which requires mastery of very modern data science tools.
-
-Usually, this research is based on spatial regression discontinuity designs, comparing places at one side of the border with places at the other side of the border (e.g. Dell, 2010, Lowes and Montero, 2021). There can also be different treatment and control groups, for example, contrasting similar treated and non-treated populations over time (Beach and Hanlon, 2022) in a difference-in-differences set-up. Examples of this last methodology exploit the slave trade in Africa (Nunn and Wantchekon, 2011) and medieval pogroms (Voigtlander and Voth, 2012).
-
-
-**References**:
-
-Beach, B., & Hanlon, W. W. (2022). Culture and the historical fertility transition. The Review of Economic Studies.
-
-Dell, M. (2010). The persistent effects of Peru's mining mita. Econometrica, 78(6), 1863-1903.
-
-Lowes, S., & Montero, E. (2021). Concessions, violence, and indirect rule: evidence from the Congo Free State. The Quarterly Journal of Economics, 136(4), 2047-2091.
-
-Lowes, S. (2022). Kinship Structure and the Family: Evidence from the Matrilineal Belt (No. w30509). National Bureau of Economic Research.
-
-Voth, H. J. (2021). Persistence–myth and mystery. In The handbook of historical economics (pp. 243-267). Academic Press.
-
-
-## Format {.unnumbered}
-
-This course features one weekly lecture/session (2 contact hours), during which students can ask questions. You can also ask questions by e-mail. 
-
-
-## Course Materials {.unnumbered}
-
-The relevant material is largely based on the following:
-
-  - [R for Data Science](https://r4ds.had.co.nz/): This book will teach you how to do data science with R: You'll learn how to get your data into R, get it into the most useful structure, transform it, visualize it and model it.
-  - [Text Mining with R](https://www.tidytextmining.com/). This book introduces the tidytext, a package which introduces the methods of data wrangling and visualization to text.
-  - [Spatial Analysis with R](https://rspatial.org/index.html). This book introduces basic spatial data formats and corresponding analyses.
-  - [Data Science for Economists Course Repo](https://github.com/uo-ec607/lectures) [and Book (in Progress)](https://grantmcdermott.com/ds4e/spatial-analysis.html): More advanced lectures and a book aimed at Economics PhD students, which some of this course's material is based on.
-  - [Advanced Data Analytics in Economics](https://github.com/msu-econ-data-analytics/course-materials) by Nick Hagerty. A repository containing lecture slides for a PhD level course, which some of this course's material is based on.
-  - [Python for Data Analysis](https://wesmckinney.com/book/): this is a similar book to **R For Data Science**, but written for Python users.
-  - [Introduction to Statistical Learning](https://hastie.su.domains/ISLR2/ISLRv2_website.pdf): The standard textbook introduction to Machine Learning methods
-  - [Geocomputation with R](https://bookdown.org/robinlovelace/geocompr/)
-
-Additionally, you are free to checkout the documentation of the **sf** and **stars** R packages, or the Python **geopandas** library.
-
-## Lecture Schedule {.unnumbered}
-
-- We have planned three plenary lectures designed to have you find your way with geospatial data, historical data and other data sources, as well as with the econometrics used to analyze them.
-- In discussion with you guys, I will either adhere to these lectures or scrap them and devote the time to individual feedback. 
-- The location is always **Daltonlaan 5.13**. 
-- Time slots are flexible and we tend to be finished earlier. You are encouraged to work on your project, and participate in discussions when discussing others' work, but you are not required to stay.
-
-```{r}
-#| echo: false
-syllabus <- tribble(
-  ~ "Event", ~"Date", ~"Day", ~"Time", ~"Subject", ~"Comments",
-    "Lecture 1", date1, which_day(date1), time1, "Lecture", "Plenary Session",
-    "Lecture 2", date2, which_day(date2), time1, "Discussion of RQs", "Plenary Session",
-    "Lecture 3", date3, which_day(date3), time1, "Lecture", "Plenary Session + Feedback After?",
-    "Lecture 4", date4, which_day(date4), time1, "Individual FB/Lecture", "",
-    "Lecture 5", date5, which_day(date5), time1, "Individual FB", "",
-    "Lecture 6", date6, which_day(date6), time1, "Individual FB", "",
-    "Lecture 7", date7, which_day(date7), time1, "Invididual FB", "",
-    "Lecture 8", date8, which_day(date8), time1, "Presentations", ""
+schedule <- tibble(
+  Session  = 1:8,
+  Date     = trimws(paste(day, dates)),
+  Time     = time,
+  Subject  = c("Introduction; getting data (notebook 1)",
+               "Discussion of research questions",
+               "Spatial data (notebook 2)",
+               "Regression, fixed effects and tables (notebooks 3 and 4)",
+               "Individual feedback", "Individual feedback", "Individual feedback",
+               "Presentations"),
+  Format   = c(rep("Plenary", 4), rep("Individual", 3), "Plenary")
 )
 
-tt(syllabus, width=c(0.18, 0.1, 0.15, 0.15, 0.2, 0.22))
+tt(schedule, width = c(0.1, 0.2, 0.1, 0.45, 0.15), notes = paste("Location:", location))
 ```

@@ -1,0 +1,2035 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2&nbsp; Spatial Data – Causes and consequences of declining fertility rates</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notebooks/03_regression_fixed_effects.html" rel="next">
+<link href="../notebooks/01_getting_data.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-3df297cc5e7c5d74465303dfc1761fba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notebooks/01_getting_data.html">Notebooks</a></li><li class="breadcrumb-item"><a href="../notebooks/02_spatial_data.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Spatial Data</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Causes and consequences of declining fertility rates</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/basm92/aerc" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Course Info</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../slides/example_presentation/example_presentation.pdf" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Example Presentation (PDF)</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Notebooks</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/01_getting_data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Getting Data</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/02_spatial_data.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Spatial Data</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/03_regression_fixed_effects.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Regression and Fixed Effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/04_regression_tables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Regression Tables</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#which-packages" id="toc-which-packages" class="nav-link active" data-scroll-target="#which-packages"><span class="header-section-number">2.0.1</span> Which packages?</a></li>
+  <li><a href="#vector-data-a-table-with-a-shape" id="toc-vector-data-a-table-with-a-shape" class="nav-link" data-scroll-target="#vector-data-a-table-with-a-shape"><span class="header-section-number">2.1</span> Vector data: a table with a shape</a></li>
+  <li><a href="#coordinate-reference-systems" id="toc-coordinate-reference-systems" class="nav-link" data-scroll-target="#coordinate-reference-systems"><span class="header-section-number">2.2</span> Coordinate reference systems</a></li>
+  <li><a href="#your-first-map" id="toc-your-first-map" class="nav-link" data-scroll-target="#your-first-map"><span class="header-section-number">2.3</span> Your first map</a></li>
+  <li><a href="#combining-data-by-location" id="toc-combining-data-by-location" class="nav-link" data-scroll-target="#combining-data-by-location"><span class="header-section-number">2.4</span> Combining data by location</a>
+  <ul class="collapse">
+  <li><a href="#points-in-polygons" id="toc-points-in-polygons" class="nav-link" data-scroll-target="#points-in-polygons"><span class="header-section-number">2.4.1</span> Points in polygons</a></li>
+  <li><a href="#distances" id="toc-distances" class="nav-link" data-scroll-target="#distances"><span class="header-section-number">2.4.2</span> Distances</a></li>
+  </ul></li>
+  <li><a href="#raster-data-a-grid-of-numbers" id="toc-raster-data-a-grid-of-numbers" class="nav-link" data-scroll-target="#raster-data-a-grid-of-numbers"><span class="header-section-number">2.5</span> Raster data: a grid of numbers</a>
+  <ul class="collapse">
+  <li><a href="#from-pixels-to-regions" id="toc-from-pixels-to-regions" class="nav-link" data-scroll-target="#from-pixels-to-regions"><span class="header-section-number">2.5.1</span> From pixels to regions</a></li>
+  </ul></li>
+  <li><a href="#linguistic-and-ethnographic-data" id="toc-linguistic-and-ethnographic-data" class="nav-link" data-scroll-target="#linguistic-and-ethnographic-data"><span class="header-section-number">2.6</span> Linguistic and ethnographic data</a>
+  <ul class="collapse">
+  <li><a href="#example-1-did-low-fertility-travel-through-language" id="toc-example-1-did-low-fertility-travel-through-language" class="nav-link" data-scroll-target="#example-1-did-low-fertility-travel-through-language"><span class="header-section-number">2.6.1</span> Example 1: did low fertility travel through language?</a></li>
+  <li><a href="#example-2-old-customs-and-fertility-today" id="toc-example-2-old-customs-and-fertility-today" class="nav-link" data-scroll-target="#example-2-old-customs-and-fertility-today"><span class="header-section-number">2.6.2</span> Example 2: old customs and fertility today</a></li>
+  </ul></li>
+  <li><a href="#when-your-data-are-very-large" id="toc-when-your-data-are-very-large" class="nav-link" data-scroll-target="#when-your-data-are-very-large"><span class="header-section-number">2.7</span> When your data are very large</a></li>
+  <li><a href="#checklist" id="toc-checklist" class="nav-link" data-scroll-target="#checklist"><span class="header-section-number">2.8</span> Checklist</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">2.9</span> Exercises</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notebooks/01_getting_data.html">Notebooks</a></li><li class="breadcrumb-item"><a href="../notebooks/02_spatial_data.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Spatial Data</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Spatial Data</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Run this notebook yourself
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Download the <a href="https://github.com/basm92/aerc">course repository</a> (green <em>Code</em> button, then <em>Download ZIP</em>), open the folder as a project in Positron, RStudio or VS Code, and run this set-up code first. It only sets the colours and style of the figures. The packages you need are listed in <a href="https://github.com/basm92/aerc/blob/main/requirements.md">requirements.md</a>.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(<span class="st">"notebooks/_common.R"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="bu">exec</span>(<span class="bu">open</span>(<span class="st">"notebooks/_common.py"</span>).read())</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>Fertility differs a lot between places: between countries, but also between a city and the villages around it. This notebook shows how to work with data that have a location. After it, you can make maps, combine data from different sources <em>because they are in the same place</em>, and turn a satellite image into a variable for your regression.</p>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>What you will learn
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>The two types of spatial data: vector and raster</li>
+<li>Coordinate reference systems, and when they matter</li>
+<li>Making a map of a variable</li>
+<li>Combining data by location: points in polygons, and distances</li>
+<li>Combining polygons with raster data</li>
+<li>Using linguistic and ethnographic data</li>
+</ol>
+</div>
+</div>
+<section id="which-packages" class="level3" data-number="2.0.1">
+<h3 data-number="2.0.1" class="anchored" data-anchor-id="which-packages"><span class="header-section-number">2.0.1</span> Which packages?</h3>
+<p>There are many spatial packages. You need only a few. These are the ones we recommend, because they are fast, actively maintained, and need little code.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>R</th>
+<th>Python</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vector data (points, lines, polygons)</td>
+<td><code>sf</code></td>
+<td><code>geopandas</code></td>
+</tr>
+<tr class="even">
+<td>Raster data (grids, satellite images)</td>
+<td><code>terra</code></td>
+<td><code>rasterio</code></td>
+</tr>
+<tr class="odd">
+<td>Average or sum of a raster within polygons</td>
+<td><code>exactextractr</code></td>
+<td><code>exactextract</code></td>
+</tr>
+<tr class="even">
+<td>Boundaries of European regions</td>
+<td><code>giscoR</code></td>
+<td>read the file from its URL with <code>geopandas</code></td>
+</tr>
+<tr class="odd">
+<td>Maps</td>
+<td><code>ggplot2</code></td>
+<td><code>geopandas</code> + <code>matplotlib</code></td>
+</tr>
+<tr class="even">
+<td>Very large files (millions of rows)</td>
+<td><code>duckspatial</code></td>
+<td><code>duckdb</code></td>
+</tr>
+</tbody>
+</table>
+<p>The two extraction packages use the same underlying code, so R and Python give the same answer. Older tutorials use <code>sp</code>, <code>rgdal</code>, <code>rgeos</code> or <code>raster</code> in R, and <code>rasterstats</code> in Python. You do not need those any more; the first three have been retired.</p>
+</section>
+<section id="vector-data-a-table-with-a-shape" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="vector-data-a-table-with-a-shape"><span class="header-section-number">2.1</span> Vector data: a table with a shape</h2>
+<p>A vector dataset is an ordinary table with one extra column, <code>geometry</code>, that contains the shape of each row (in R it is sometimes called <code>geom</code>). The shape can be a <strong>point</strong> (a village), a <strong>line</strong> (a road) or a <strong>polygon</strong> (a region).</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(sf)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>regions <span class="ot">&lt;-</span> <span class="fu">read_sf</span>(<span class="st">"data/nuts2_2024.gpkg"</span>)</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>regions</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Simple feature collection with 239 features and 3 fields
+Geometry type: MULTIPOLYGON
+Dimension:     XY
+Bounding box:  xmin: 945000 ymin: 944200 xmax: 6526000 ymax: 5305000
+Projected CRS: ETRS89-extended / LAEA Europe
+# A tibble: 239 × 4
+   geo   country region                                                                                             geom
+   &lt;chr&gt; &lt;chr&gt;   &lt;chr&gt;                                                                                &lt;MULTIPOLYGON [m]&gt;
+ 1 ITC4  IT      Lombardia                           (((4364263 2571514, 4358036 2544429, 4361150 2527177, 4386364 2524…
+ 2 ITF1  IT      Abruzzo                             (((4671923 2158742, 4717669 2119919, 4712948 2112358, 4695183 2084…
+ 3 ITF2  IT      Molise                              (((4748384 2106071, 4748569 2080708, 4734400 2068299, 4740542 2056…
+ 4 ITF3  IT      Campania                            (((4645028 1964183, 4648350 1972100, 4659109 1967333, 4655549 1962…
+ 5 ITF4  IT      Puglia                              (((4871067 2038145, 4919406 2023609, 4945372 2007501, 4997778 1986…
+ 6 ITF5  IT      Basilicata                          (((4849351 1992851, 4866440 1979581, 4872293 1984372, 4891047 1982…
+ 7 ITF6  IT      Calabria                            (((4887254 1905277, 4880233 1880050, 4883908 1867303, 4927897 1849…
+ 8 ITG1  IT      Sicilia                             (((4494407 1524818, 4504244 1529747, 4510013 1523925, 4503274 1519…
+ 9 ITG2  IT      Sardegna                            (((4174852 1781139, 4169228 1780093, 4163741 1786350, 4174527 1791…
+10 ITH1  IT      Provincia Autonoma di Bolzano/Bozen (((4461455 2601242, 4449907 2599304, 4440589 2584982, 4417454 2571…
+# ℹ 229 more rows</code></pre>
+</div>
+</div>
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> geopandas <span class="im">as</span> gpd</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>regions <span class="op">=</span> gpd.read_file(<span class="st">"data/nuts2_2024.gpkg"</span>)</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>regions.head()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>    geo country     region                                           geometry
+0  ITC4      IT  Lombardia  POLYGON ((4364262.555 2571513.533, 4358036.114...
+1  ITF1      IT    Abruzzo  POLYGON ((4671923.425 2158742.115, 4717669.405...
+2  ITF2      IT     Molise  POLYGON ((4748383.601 2106070.687, 4748568.893...
+3  ITF3      IT   Campania  MULTIPOLYGON (((4645028.469 1964182.929, 46483...
+4  ITF4      IT     Puglia  POLYGON ((4871066.929 2038145.444, 4919406.207...</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>Because it is a table, everything you know still works: filtering rows, creating variables, and joining other tables. The file extension <code>.gpkg</code> stands for GeoPackage, a modern format that stores everything in one file. You will also meet <em>shapefiles</em> (<code>.shp</code>, always several files that belong together) and <code>.geojson</code>. The same function reads all of them.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Where do I find boundaries?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>European regions (NUTS):</strong> Eurostat’s GISCO service. In R: <code>giscoR::gisco_get_nuts(year = 2024, nuts_level = 2)</code>. In Python: <code>gpd.read_file("https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_20M_2024_4326_LEVL_2.geojson")</code>.</li>
+<li><strong>Countries, and provinces or districts worldwide:</strong> see the overview in <a href="../notebooks/01_getting_data.html">Getting data</a>.</li>
+</ul>
+<p>Boundaries change over time. Always use the version that matches your data.</p>
+</div>
+</div>
+</section>
+<section id="coordinate-reference-systems" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="coordinate-reference-systems"><span class="header-section-number">2.2</span> Coordinate reference systems</h2>
+<p>The earth is round and your screen is flat. A <strong>coordinate reference system</strong> (CRS) is the recipe for going from one to the other. Each has a number, called an EPSG code. Two are enough for most European projects:</p>
+<ul>
+<li><strong>EPSG:4326</strong>: longitude and latitude in <em>degrees</em>. This is what GPS and most downloaded files use.</li>
+<li><strong>EPSG:3035</strong>: a flat map of Europe in <em>metres</em>, which shows areas in their correct proportion. Use it for maps of Europe, and for calculating distances and areas.</li>
+</ul>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">st_crs</span>(regions)<span class="sc">$</span>epsg                       <span class="co"># which CRS do we have?</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 3035</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>regions_degrees <span class="ot">&lt;-</span> <span class="fu">st_transform</span>(regions, <span class="dv">4326</span>)  <span class="co"># change to longitude/latitude</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(patchwork)</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>plot_crs <span class="ot">&lt;-</span> <span class="cf">function</span>(data, title, xlim, ylim) {</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(data) <span class="sc">+</span> <span class="fu">geom_sf</span>(<span class="at">fill =</span> col<span class="sc">$</span>seq_low, <span class="at">colour =</span> <span class="st">"white"</span>, <span class="at">linewidth =</span> <span class="fl">0.1</span>) <span class="sc">+</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">coord_sf</span>(<span class="at">xlim =</span> xlim, <span class="at">ylim =</span> ylim, <span class="at">datum =</span> <span class="cn">NA</span>, <span class="at">crs =</span> <span class="fu">st_crs</span>(data), <span class="at">default_crs =</span> <span class="cn">NULL</span>,</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>             <span class="at">expand =</span> <span class="cn">FALSE</span>) <span class="sc">+</span> <span class="fu">ggtitle</span>(title)</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="fu">plot_crs</span>(regions_degrees, <span class="st">"EPSG:4326 (degrees), drawn as a flat grid"</span>, <span class="fu">c</span>(<span class="sc">-</span><span class="dv">11</span>, <span class="dv">35</span>), <span class="fu">c</span>(<span class="dv">34</span>, <span class="dv">71</span>)) <span class="sc">+</span></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">aspect.ratio =</span> <span class="dv">37</span> <span class="sc">/</span> <span class="dv">46</span>) <span class="sc">+</span></span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">plot_crs</span>(regions, <span class="st">"EPSG:3035 (metres)"</span>, <span class="fu">c</span>(<span class="fl">2.5e6</span>, <span class="fl">6.6e6</span>), <span class="fu">c</span>(<span class="fl">1.4e6</span>, <span class="fl">5.4e6</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-6-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>The same regions in two coordinate reference systems. In degrees, the north of Europe is stretched.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(regions.crs.to_epsg())               <span class="co"># which CRS do we have?</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>3035</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>regions_degrees <span class="op">=</span> regions.to_crs(<span class="dv">4326</span>)     <span class="co"># change to longitude/latitude</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="fl">7.2</span>, <span class="fl">4.2</span>))</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> ax, data, title, xlim, ylim <span class="kw">in</span> [</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>    (axes[<span class="dv">0</span>], regions_degrees, <span class="st">"EPSG:4326 (degrees), drawn as a flat grid"</span>, (<span class="op">-</span><span class="dv">11</span>, <span class="dv">35</span>), (<span class="dv">34</span>, <span class="dv">71</span>)),</span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>    (axes[<span class="dv">1</span>], regions, <span class="st">"EPSG:3035 (metres)"</span>, (<span class="fl">2.5e6</span>, <span class="fl">6.6e6</span>), (<span class="fl">1.4e6</span>, <span class="fl">5.4e6</span>)),</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>]:</span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>    data.plot(ax<span class="op">=</span>ax, color<span class="op">=</span>col[<span class="st">"seq_low"</span>], edgecolor<span class="op">=</span><span class="st">"white"</span>, linewidth<span class="op">=</span><span class="fl">0.2</span>)</span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>    ax.<span class="bu">set</span>(title<span class="op">=</span>title, xlim<span class="op">=</span>xlim, ylim<span class="op">=</span>ylim)</span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>    ax.set_aspect(<span class="st">"equal"</span>, adjustable<span class="op">=</span><span class="st">"box"</span>, anchor<span class="op">=</span><span class="st">"N"</span>)</span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>    ax.set_axis_off()</span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-8-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>The same regions in two coordinate reference systems. In degrees, the north of Europe is stretched.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p><strong>Three rules</strong> prevent most problems:</p>
+<ol type="1">
+<li>Before you combine two datasets, make sure that they have the same CRS.</li>
+<li>Before you calculate a distance or an area, change to a CRS in metres.</li>
+<li><code>st_transform()</code> / <code>to_crs()</code> <em>converts</em> coordinates. <code>st_set_crs()</code> / <code>set_crs()</code> only changes the <em>label</em>, so use it only when the label is missing.</li>
+</ol>
+</section>
+<section id="your-first-map" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="your-first-map"><span class="header-section-number">2.3</span> Your first map</h2>
+<p>A map that colours regions by a variable is called a <strong>choropleth</strong>. There are two steps: join the numbers to the shapes, and plot.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>panel <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"data/nuts2_panel.csv"</span>)</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>tfr_2024 <span class="ot">&lt;-</span> panel <span class="sc">|&gt;</span> <span class="fu">filter</span>(year <span class="sc">==</span> <span class="dv">2024</span>) <span class="sc">|&gt;</span> <span class="fu">select</span>(geo, tfr)</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>map_data <span class="ot">&lt;-</span> regions <span class="sc">|&gt;</span> <span class="fu">left_join</span>(tfr_2024, <span class="at">by =</span> <span class="st">"geo"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(map_data) <span class="sc">+</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_sf</span>(<span class="fu">aes</span>(<span class="at">fill =</span> tfr), <span class="at">colour =</span> <span class="st">"white"</span>, <span class="at">linewidth =</span> <span class="fl">0.1</span>) <span class="sc">+</span></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_fill_gradient</span>(<span class="at">low =</span> col<span class="sc">$</span>seq_high, <span class="at">high =</span> col<span class="sc">$</span>seq_low, <span class="at">na.value =</span> <span class="st">"grey85"</span>, <span class="at">name =</span> <span class="st">"TFR"</span>) <span class="sc">+</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">coord_sf</span>(<span class="at">xlim =</span> <span class="fu">c</span>(<span class="fl">2.5e6</span>, <span class="fl">6.6e6</span>), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="fl">1.4e6</span>, <span class="fl">5.4e6</span>), <span class="at">datum =</span> <span class="cn">NA</span>) <span class="sc">+</span></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"right"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-10-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Total fertility rate in EU regions, 2024.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>panel <span class="op">=</span> pd.read_csv(<span class="st">"data/nuts2_panel.csv"</span>)</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>tfr_2024 <span class="op">=</span> panel.loc[panel[<span class="st">"year"</span>] <span class="op">==</span> <span class="dv">2024</span>, [<span class="st">"geo"</span>, <span class="st">"tfr"</span>]]</span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>map_data <span class="op">=</span> regions.merge(tfr_2024, on<span class="op">=</span><span class="st">"geo"</span>, how<span class="op">=</span><span class="st">"left"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> matplotlib.colors <span class="im">import</span> LinearSegmentedColormap</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>blues <span class="op">=</span> LinearSegmentedColormap.from_list(<span class="st">"blues"</span>, [col[<span class="st">"seq_high"</span>], col[<span class="st">"seq_low"</span>]])</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">7.2</span>, <span class="dv">5</span>))</span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>map_data.plot(<span class="st">"tfr"</span>, ax<span class="op">=</span>ax, cmap<span class="op">=</span>blues, edgecolor<span class="op">=</span><span class="st">"white"</span>, linewidth<span class="op">=</span><span class="fl">0.2</span>, legend<span class="op">=</span><span class="va">True</span>,</span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>              legend_kwds<span class="op">=</span>{<span class="st">"label"</span>: <span class="st">"TFR"</span>, <span class="st">"shrink"</span>: <span class="fl">0.5</span>}, missing_kwds<span class="op">=</span>{<span class="st">"color"</span>: <span class="st">"lightgrey"</span>})</span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="fl">2.5e6</span>, <span class="fl">6.6e6</span>), ylim<span class="op">=</span>(<span class="fl">1.4e6</span>, <span class="fl">5.4e6</span>))</span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-12-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Total fertility rate in EU regions, 2024.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>Darker regions have lower fertility. You see low values in Spain, Italy and Poland, and higher values in France and parts of Bulgaria and Romania. You can also see something that will matter for your regression: <strong>neighbouring regions look alike</strong>, and there are jumps at country borders. Both are good reasons to use country fixed effects and clustered standard errors (<a href="../notebooks/03_regression_fixed_effects.html">Regression and fixed effects</a>).</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Two ways in which maps mislead
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Big regions attract attention, but few people may live there.</strong> Northern Sweden covers a large part of the map and has few inhabitants, while Paris is hardly visible.</li>
+<li><strong>Colours are a choice.</strong> Use one colour from light to dark for a quantity. Use two colours with a neutral middle only if there is a meaningful middle, such as zero change.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="combining-data-by-location" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="combining-data-by-location"><span class="header-section-number">2.4</span> Combining data by location</h2>
+<p>This is where spatial data become powerful. Two datasets do not need to share a code or a name. If you know where things are, you can combine them.</p>
+<section id="points-in-polygons" class="level3" data-number="2.4.1">
+<h3 data-number="2.4.1" class="anchored" data-anchor-id="points-in-polygons"><span class="header-section-number">2.4.1</span> Points in polygons</h3>
+<p>Suppose you have a list of places with coordinates: hospitals, villages in a survey, or historical cities. In which region is each of them? A <strong>spatial join</strong> answers that.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-5-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-1" role="tab" aria-controls="tabset-5-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-5-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-2" role="tab" aria-controls="tabset-5-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-5-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-5-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>cities <span class="ot">&lt;-</span> <span class="fu">tribble</span>(</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>  <span class="sc">~</span>city,      <span class="sc">~</span>lon,  <span class="sc">~</span>lat,</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Utrecht"</span>,   <span class="fl">5.12</span>, <span class="fl">52.09</span>,</span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Lyon"</span>,      <span class="fl">4.84</span>, <span class="fl">45.76</span>,</span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Naples"</span>,   <span class="fl">14.27</span>, <span class="fl">40.85</span>,</span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Krakow"</span>,   <span class="fl">19.94</span>, <span class="fl">50.06</span></span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
+<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_as_sf</span>(<span class="at">coords =</span> <span class="fu">c</span>(<span class="st">"lon"</span>, <span class="st">"lat"</span>), <span class="at">crs =</span> <span class="dv">4326</span>) <span class="sc">|&gt;</span>  <span class="co"># x (longitude) comes first!</span></span>
+<span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_transform</span>(<span class="dv">3035</span>)                                 <span class="co"># same CRS as the regions</span></span>
+<span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-11"><a href="#cb19-11" aria-hidden="true" tabindex="-1"></a>cities <span class="sc">|&gt;</span></span>
+<span id="cb19-12"><a href="#cb19-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_join</span>(map_data) <span class="sc">|&gt;</span></span>
+<span id="cb19-13"><a href="#cb19-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_drop_geometry</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 4 × 5
+  city    geo   country region        tfr
+* &lt;chr&gt;   &lt;chr&gt; &lt;chr&gt;   &lt;chr&gt;       &lt;dbl&gt;
+1 Utrecht NL35  NL      Utrecht      1.46
+2 Lyon    FRK2  FR      Rhône-Alpes  1.59
+3 Naples  ITF3  IT      Campania     1.26
+4 Krakow  PL21  PL      Małopolskie  1.2 </code></pre>
+</div>
+</div>
+</div>
+<div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>cities <span class="op">=</span> pd.DataFrame({</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"city"</span>: [<span class="st">"Utrecht"</span>, <span class="st">"Lyon"</span>, <span class="st">"Naples"</span>, <span class="st">"Krakow"</span>],</span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">"lon"</span>: [<span class="fl">5.12</span>, <span class="fl">4.84</span>, <span class="fl">14.27</span>, <span class="fl">19.94</span>],</span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">"lat"</span>: [<span class="fl">52.09</span>, <span class="fl">45.76</span>, <span class="fl">40.85</span>, <span class="fl">50.06</span>],</span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a>})</span>
+<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a>cities <span class="op">=</span> gpd.GeoDataFrame(</span>
+<span id="cb21-7"><a href="#cb21-7" aria-hidden="true" tabindex="-1"></a>    cities, geometry<span class="op">=</span>gpd.points_from_xy(cities[<span class="st">"lon"</span>], cities[<span class="st">"lat"</span>]), crs<span class="op">=</span><span class="dv">4326</span></span>
+<span id="cb21-8"><a href="#cb21-8" aria-hidden="true" tabindex="-1"></a>).to_crs(<span class="dv">3035</span>)                                       <span class="co"># same CRS as the regions</span></span>
+<span id="cb21-9"><a href="#cb21-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-10"><a href="#cb21-10" aria-hidden="true" tabindex="-1"></a>cities.sjoin(map_data, how<span class="op">=</span><span class="st">"left"</span>)[[<span class="st">"city"</span>, <span class="st">"geo"</span>, <span class="st">"region"</span>, <span class="st">"country"</span>, <span class="st">"tfr"</span>]]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      city   geo       region country   tfr
+0  Utrecht  NL35      Utrecht      NL  1.46
+1     Lyon  FRK2  Rhône-Alpes      FR  1.59
+2   Naples  ITF3     Campania      IT  1.26
+3   Krakow  PL21  Małopolskie      PL  1.20</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>The most common mistake is to switch longitude and latitude. If your points end up in the ocean near Somalia, this is why.</p>
+</section>
+<section id="distances" class="level3" data-number="2.4.2">
+<h3 data-number="2.4.2" class="anchored" data-anchor-id="distances"><span class="header-section-number">2.4.2</span> Distances</h3>
+<p>Distance to a place can be an interesting variable in itself. A famous example from the persistence literature is distance to Wittenberg, the town where Martin Luther started the Reformation. Places closer to Wittenberg were more likely to become Protestant, and <span class="citation" data-cites="becker2009weber">Becker and Woessmann (<a href="../references.html#ref-becker2009weber" role="doc-biblioref">2009</a>)</span> use this to study the economic effects of Protestantism. <span class="citation" data-cites="becker2010tradeoff">Becker et al. (<a href="../references.html#ref-becker2010tradeoff" role="doc-biblioref">2010</a>)</span> use the same distance to study how education affected fertility. Let us calculate it for all regions.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-6-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-1" role="tab" aria-controls="tabset-6-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-6-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-2" role="tab" aria-controls="tabset-6-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-6-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-6-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>wittenberg <span class="ot">&lt;-</span> <span class="fu">st_sfc</span>(<span class="fu">st_point</span>(<span class="fu">c</span>(<span class="fl">12.65</span>, <span class="fl">51.87</span>)), <span class="at">crs =</span> <span class="dv">4326</span>) <span class="sc">|&gt;</span> <span class="fu">st_transform</span>(<span class="dv">3035</span>)</span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>centres <span class="ot">&lt;-</span> <span class="fu">st_centroid</span>(regions)</span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>regions<span class="sc">$</span>km_wittenberg <span class="ot">&lt;-</span> <span class="fu">as.numeric</span>(<span class="fu">st_distance</span>(centres, wittenberg)) <span class="sc">/</span> <span class="dv">1000</span></span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>regions <span class="sc">|&gt;</span></span>
+<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_drop_geometry</span>() <span class="sc">|&gt;</span></span>
+<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(geo <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"DEE0"</span>, <span class="st">"NL35"</span>, <span class="st">"ITG1"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(geo, region, km_wittenberg)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 3 × 3
+  geo   region         km_wittenberg
+  &lt;chr&gt; &lt;chr&gt;                  &lt;dbl&gt;
+1 ITG1  Sicilia               1587. 
+2 NL35  Utrecht                515. 
+3 DEE0  Sachsen-Anhalt          66.3</code></pre>
+</div>
+</div>
+</div>
+<div id="tabset-6-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> shapely.geometry <span class="im">import</span> Point</span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>wittenberg <span class="op">=</span> gpd.GeoSeries([Point(<span class="fl">12.65</span>, <span class="fl">51.87</span>)], crs<span class="op">=</span><span class="dv">4326</span>).to_crs(<span class="dv">3035</span>).iloc[<span class="dv">0</span>]</span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>regions[<span class="st">"km_wittenberg"</span>] <span class="op">=</span> regions.centroid.distance(wittenberg) <span class="op">/</span> <span class="dv">1000</span></span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a>regions.loc[regions[<span class="st">"geo"</span>].isin([<span class="st">"DEE0"</span>, <span class="st">"NL35"</span>, <span class="st">"ITG1"</span>]), [<span class="st">"geo"</span>, <span class="st">"region"</span>, <span class="st">"km_wittenberg"</span>]]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      geo          region  km_wittenberg
+7    ITG1         Sicilia    1586.869745
+31   NL35         Utrecht     514.812765
+234  DEE0  Sachsen-Anhalt      66.349422</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>We divide by 1,000 because the CRS is in metres. The <strong>centroid</strong> is the middle point of a region. Remember that such a variable never changes over time, so it disappears when you include region fixed effects.</p>
+</section>
+</section>
+<section id="raster-data-a-grid-of-numbers" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="raster-data-a-grid-of-numbers"><span class="header-section-number">2.5</span> Raster data: a grid of numbers</h2>
+<p>A raster is a picture in which every pixel has a value: population, temperature, air pollution, or light at night. The example is a map of the Dutch population in 2020 from WorldPop, where each pixel is about one square kilometre <span class="citation" data-cites="worldpop2018">(<a href="../references.html#ref-worldpop2018" role="doc-biblioref">WorldPop and Center for International Earth Science Information Network (CIESIN), Columbia University 2018</a>)</span>.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-7-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-1" role="tab" aria-controls="tabset-7-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-2" role="tab" aria-controls="tabset-7-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-7-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-7-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(terra)</span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>population <span class="ot">&lt;-</span> <span class="fu">rast</span>(<span class="st">"data/nl_population_2020.tif"</span>)</span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>population</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>class       : SpatRaster
+size        : 336, 470, 1  (nrow, ncol, nlyr)
+resolution  : 0.008333333, 0.008333333  (x, y)
+extent      : 3.37375, 7.290417, 50.75792, 53.55792  (xmin, xmax, ymin, ymax)
+coord. ref. : lon/lat WGS 84 (EPSG:4326)
+source      : nl_population_2020.tif
+name        : nl_population_2020
+min value   :                  0
+max value   :        5544.369629</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>nl <span class="ot">&lt;-</span> <span class="fu">read_sf</span>(<span class="st">"data/nl_nuts3.gpkg"</span>)</span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a><span class="fu">as.data.frame</span>(population, <span class="at">xy =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">setNames</span>(<span class="fu">c</span>(<span class="st">"x"</span>, <span class="st">"y"</span>, <span class="st">"people"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_raster</span>(<span class="fu">aes</span>(x, y, <span class="at">fill =</span> <span class="fu">pmax</span>(people, <span class="dv">1</span>))) <span class="sc">+</span></span>
+<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_sf</span>(<span class="at">data =</span> <span class="fu">st_transform</span>(nl, <span class="dv">4326</span>), <span class="at">fill =</span> <span class="cn">NA</span>, <span class="at">colour =</span> <span class="st">"white"</span>, <span class="at">linewidth =</span> <span class="fl">0.25</span>) <span class="sc">+</span></span>
+<span id="cb29-7"><a href="#cb29-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_fill_gradient</span>(<span class="at">low =</span> col<span class="sc">$</span>seq_low, <span class="at">high =</span> col<span class="sc">$</span>seq_high, <span class="at">transform =</span> <span class="st">"log10"</span>, <span class="at">name =</span> <span class="st">"People"</span>) <span class="sc">+</span></span>
+<span id="cb29-8"><a href="#cb29-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">coord_sf</span>(<span class="at">datum =</span> <span class="cn">NA</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb29-9"><a href="#cb29-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"right"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-18-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>People per pixel (about 1 km²) in the Netherlands, 2020, with NUTS-3 regions on top.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-7-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> rasterio</span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a><span class="cf">with</span> rasterio.<span class="bu">open</span>(<span class="st">"data/nl_population_2020.tif"</span>) <span class="im">as</span> src:</span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a>    population <span class="op">=</span> src.read(<span class="dv">1</span>, masked<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>    bounds <span class="op">=</span> src.bounds</span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(src.crs, src.shape, <span class="st">"pixel size in degrees:"</span>, <span class="bu">round</span>(src.res[<span class="dv">0</span>], <span class="dv">5</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>EPSG:4326 (336, 470) pixel size in degrees: 0.00833</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> matplotlib.colors <span class="im">import</span> LogNorm</span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a>nl <span class="op">=</span> gpd.read_file(<span class="st">"data/nl_nuts3.gpkg"</span>)</span>
+<span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">7.2</span>, <span class="dv">5</span>))</span>
+<span id="cb32-5"><a href="#cb32-5" aria-hidden="true" tabindex="-1"></a>image <span class="op">=</span> ax.imshow(np.ma.maximum(population, <span class="dv">1</span>), extent<span class="op">=</span>(bounds.left, bounds.right, bounds.bottom, bounds.top),</span>
+<span id="cb32-6"><a href="#cb32-6" aria-hidden="true" tabindex="-1"></a>                  cmap<span class="op">=</span>blues.<span class="bu">reversed</span>(), norm<span class="op">=</span>LogNorm())</span>
+<span id="cb32-7"><a href="#cb32-7" aria-hidden="true" tabindex="-1"></a>nl.to_crs(<span class="dv">4326</span>).boundary.plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">"white"</span>, linewidth<span class="op">=</span><span class="fl">0.5</span>)</span>
+<span id="cb32-8"><a href="#cb32-8" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> fig.colorbar(image, ax<span class="op">=</span>ax, shrink<span class="op">=</span><span class="fl">0.5</span>, label<span class="op">=</span><span class="st">"People"</span>)</span>
+<span id="cb32-9"><a href="#cb32-9" aria-hidden="true" tabindex="-1"></a>ax.set_aspect(<span class="dv">1</span> <span class="op">/</span> np.cos(np.radians(<span class="dv">52</span>)))</span>
+<span id="cb32-10"><a href="#cb32-10" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span>
+<span id="cb32-11"><a href="#cb32-11" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-20-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>People per pixel (about 1 km²) in the Netherlands, 2020, with NUTS-3 regions on top.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section id="from-pixels-to-regions" class="level3" data-number="2.5.1">
+<h3 data-number="2.5.1" class="anchored" data-anchor-id="from-pixels-to-regions"><span class="header-section-number">2.5.1</span> From pixels to regions</h3>
+<p>Your regression needs one number per region, not thousands of pixels. <strong>Zonal statistics</strong> summarise all pixels that fall inside each polygon. For population you want the <em>sum</em>; for temperature or pollution you want the <em>mean</em>. Pixels on the border are counted for the part that lies inside the region.</p>
+<p>Do more densely populated Dutch regions have lower fertility?</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-8-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-1" role="tab" aria-controls="tabset-8-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-8-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-2" role="tab" aria-controls="tabset-8-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-8-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-8-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(exactextractr)</span>
+<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a>nl <span class="ot">&lt;-</span> <span class="fu">read_sf</span>(<span class="st">"data/nl_nuts3.gpkg"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb33-4"><a href="#cb33-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_transform</span>(<span class="dv">4326</span>)                      <span class="co"># same CRS as the raster</span></span>
+<span id="cb33-5"><a href="#cb33-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb33-6"><a href="#cb33-6" aria-hidden="true" tabindex="-1"></a>nl <span class="ot">&lt;-</span> nl <span class="sc">|&gt;</span></span>
+<span id="cb33-7"><a href="#cb33-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">people  =</span> <span class="fu">exact_extract</span>(population, nl, <span class="st">"sum"</span>, <span class="at">progress =</span> <span class="cn">FALSE</span>),</span>
+<span id="cb33-8"><a href="#cb33-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">km2     =</span> <span class="fu">as.numeric</span>(<span class="fu">st_area</span>(<span class="fu">st_transform</span>(nl, <span class="dv">3035</span>))) <span class="sc">/</span> <span class="fl">1e6</span>,</span>
+<span id="cb33-9"><a href="#cb33-9" aria-hidden="true" tabindex="-1"></a>         <span class="at">density =</span> people <span class="sc">/</span> km2)</span>
+<span id="cb33-10"><a href="#cb33-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb33-11"><a href="#cb33-11" aria-hidden="true" tabindex="-1"></a>nl <span class="sc">|&gt;</span> <span class="fu">st_drop_geometry</span>() <span class="sc">|&gt;</span> <span class="fu">arrange</span>(<span class="fu">desc</span>(density)) <span class="sc">|&gt;</span> <span class="fu">head</span>(<span class="dv">4</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 4 × 6
+  geo   region                       tfr   people   km2 density
+  &lt;chr&gt; &lt;chr&gt;                      &lt;dbl&gt;    &lt;dbl&gt; &lt;dbl&gt;   &lt;dbl&gt;
+1 NL361 Agglomeratie ’s-Gravenhage  1.37  872627.  266.   3274.
+2 NL32A Agglomeratie Haarlem        1.38  215949.  117.   1847.
+3 NL32B Groot-Amsterdam             1.18 1374565   898.   1531.
+4 NL362 Delft en Westland           1.31  226144.  153.   1474.</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(nl, <span class="fu">aes</span>(density, tfr)) <span class="sc">+</span></span>
+<span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">formula =</span> y <span class="sc">~</span> x, <span class="at">se =</span> <span class="cn">FALSE</span>, <span class="at">colour =</span> col<span class="sc">$</span>orange, <span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb35-3"><a href="#cb35-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">colour =</span> col<span class="sc">$</span>blue, <span class="at">size =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb35-4"><a href="#cb35-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> <span class="fu">filter</span>(nl, geo <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"NL32B"</span>, <span class="st">"NL115"</span>, <span class="st">"NL365"</span>)), <span class="fu">aes</span>(<span class="at">label =</span> region),</span>
+<span id="cb35-5"><a href="#cb35-5" aria-hidden="true" tabindex="-1"></a>            <span class="at">nudge_y =</span> <span class="fl">0.03</span>, <span class="at">size =</span> <span class="fl">3.2</span>, <span class="at">colour =</span> col<span class="sc">$</span>ink) <span class="sc">+</span></span>
+<span id="cb35-6"><a href="#cb35-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_log10</span>() <span class="sc">+</span></span>
+<span id="cb35-7"><a href="#cb35-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"People per km² (log scale)"</span>, <span class="at">y =</span> <span class="st">"Total fertility rate"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-22-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Population density (2020) and fertility (2024) in Dutch NUTS-3 regions. The horizontal axis is on a log scale.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-8-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-8-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> exactextract <span class="im">import</span> exact_extract</span>
+<span id="cb36-2"><a href="#cb36-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-3"><a href="#cb36-3" aria-hidden="true" tabindex="-1"></a>nl <span class="op">=</span> gpd.read_file(<span class="st">"data/nl_nuts3.gpkg"</span>).to_crs(<span class="dv">4326</span>)     <span class="co"># same CRS as the raster</span></span>
+<span id="cb36-4"><a href="#cb36-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-5"><a href="#cb36-5" aria-hidden="true" tabindex="-1"></a>people <span class="op">=</span> exact_extract(<span class="st">"data/nl_population_2020.tif"</span>, nl, <span class="st">"sum"</span>,</span>
+<span id="cb36-6"><a href="#cb36-6" aria-hidden="true" tabindex="-1"></a>                       include_cols<span class="op">=</span><span class="st">"geo"</span>, output<span class="op">=</span><span class="st">"pandas"</span>).rename(columns<span class="op">=</span>{<span class="st">"sum"</span>: <span class="st">"people"</span>})</span>
+<span id="cb36-7"><a href="#cb36-7" aria-hidden="true" tabindex="-1"></a>nl <span class="op">=</span> nl.merge(people, on<span class="op">=</span><span class="st">"geo"</span>)</span>
+<span id="cb36-8"><a href="#cb36-8" aria-hidden="true" tabindex="-1"></a>nl[<span class="st">"km2"</span>] <span class="op">=</span> nl.to_crs(<span class="dv">3035</span>).area <span class="op">/</span> <span class="fl">1e6</span></span>
+<span id="cb36-9"><a href="#cb36-9" aria-hidden="true" tabindex="-1"></a>nl[<span class="st">"density"</span>] <span class="op">=</span> nl[<span class="st">"people"</span>] <span class="op">/</span> nl[<span class="st">"km2"</span>]</span>
+<span id="cb36-10"><a href="#cb36-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-11"><a href="#cb36-11" aria-hidden="true" tabindex="-1"></a>nl.drop(columns<span class="op">=</span><span class="st">"geometry"</span>).sort_values(<span class="st">"density"</span>, ascending<span class="op">=</span><span class="va">False</span>).head(<span class="dv">4</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      geo                      region   tfr        people         km2      density
+27  NL361  Agglomeratie ’s-Gravenhage  1.37  8.726271e+05  266.499746  3274.401091
+22  NL32A        Agglomeratie Haarlem  1.38  2.159494e+05  116.950538  1846.502118
+23  NL32B             Groot-Amsterdam  1.18  1.374565e+06  898.057001  1530.598897
+28  NL362           Delft en Westland  1.31  2.261435e+05  153.421680  1473.999908</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">7.2</span>, <span class="fl">3.8</span>))</span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.scatter(nl[<span class="st">"density"</span>], nl[<span class="st">"tfr"</span>], color<span class="op">=</span>col[<span class="st">"blue"</span>], s<span class="op">=</span><span class="dv">22</span>)</span>
+<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a>slope, const <span class="op">=</span> np.polyfit(np.log(nl[<span class="st">"density"</span>]), nl[<span class="st">"tfr"</span>], <span class="dv">1</span>)</span>
+<span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a>xs <span class="op">=</span> np.array([nl[<span class="st">"density"</span>].<span class="bu">min</span>(), nl[<span class="st">"density"</span>].<span class="bu">max</span>()])</span>
+<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.plot(xs, const <span class="op">+</span> slope <span class="op">*</span> np.log(xs), color<span class="op">=</span>col[<span class="st">"orange"</span>], lw<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb38-6"><a href="#cb38-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> _, r <span class="kw">in</span> nl[nl[<span class="st">"geo"</span>].isin([<span class="st">"NL32B"</span>, <span class="st">"NL115"</span>, <span class="st">"NL365"</span>])].iterrows():</span>
+<span id="cb38-7"><a href="#cb38-7" aria-hidden="true" tabindex="-1"></a>    _ <span class="op">=</span> ax.annotate(r[<span class="st">"region"</span>], (r[<span class="st">"density"</span>], r[<span class="st">"tfr"</span>]), xytext<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">6</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>,</span>
+<span id="cb38-8"><a href="#cb38-8" aria-hidden="true" tabindex="-1"></a>                ha<span class="op">=</span><span class="st">"center"</span>, fontsize<span class="op">=</span><span class="fl">8.5</span>, color<span class="op">=</span>col[<span class="st">"ink"</span>])</span>
+<span id="cb38-9"><a href="#cb38-9" aria-hidden="true" tabindex="-1"></a>ax.set_xscale(<span class="st">"log"</span>)</span>
+<span id="cb38-10"><a href="#cb38-10" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.set_xticks([<span class="dv">100</span>, <span class="dv">300</span>, <span class="dv">1000</span>, <span class="dv">3000</span>], [<span class="st">"100"</span>, <span class="st">"300"</span>, <span class="st">"1000"</span>, <span class="st">"3000"</span>])</span>
+<span id="cb38-11"><a href="#cb38-11" aria-hidden="true" tabindex="-1"></a>ax.minorticks_off()</span>
+<span id="cb38-12"><a href="#cb38-12" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.<span class="bu">set</span>(xlabel<span class="op">=</span><span class="st">"People per km² (log scale)"</span>, ylabel<span class="op">=</span><span class="st">"Total fertility rate"</span>)</span>
+<span id="cb38-13"><a href="#cb38-13" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-24-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Population density (2020) and fertility (2024) in Dutch NUTS-3 regions. The horizontal axis is on a log scale.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>Yes: fertility is lower in denser regions, with Amsterdam at the bottom. But look at the exceptions. <em>Overig Groningen</em> is not dense, yet it has very low fertility, because it contains a university city with many students. <em>Oost-Zuid-Holland</em> is fairly dense, yet it has high fertility; it lies in the Dutch “Bible Belt”, where many people belong to orthodox Protestant churches. Exceptions like these often lead to good research questions.</p>
+</section>
+</section>
+<section id="linguistic-and-ethnographic-data" class="level2" data-number="2.6">
+<h2 data-number="2.6" class="anchored" data-anchor-id="linguistic-and-ethnographic-data"><span class="header-section-number">2.6</span> Linguistic and ethnographic data</h2>
+<p>Why do neighbouring regions with similar incomes have different fertility? One answer is culture: ideas about family size spread more easily between people who speak a similar language, and old customs can influence behaviour for a long time. Culture is hard to measure, but languages and historical customs can be put on a map. That makes them a natural partner for the tools above. An overview of sources is in <a href="../notebooks/01_getting_data.html#language-culture-and-history">Getting data</a>.</p>
+<section id="example-1-did-low-fertility-travel-through-language" class="level3" data-number="2.6.1">
+<h3 data-number="2.6.1" class="anchored" data-anchor-id="example-1-did-low-fertility-travel-through-language"><span class="header-section-number">2.6.1</span> Example 1: did low fertility travel through language?</h3>
+<p>France was the first country where fertility fell, around 1830, long before it was rich. <span class="citation" data-cites="spolaore2022fertility">Spolaore and Wacziarg (<a href="../references.html#ref-spolaore2022fertility" role="doc-biblioref">2022</a>)</span> argue that the new behaviour then spread to regions that were <em>linguistically</em> close to French. Our file has two variables from their data for 857 European regions <span class="citation" data-cites="spolaore2021replication">(<a href="../references.html#ref-spolaore2021replication" role="doc-biblioref">Spolaore and Wacziarg 2021</a>)</span>:</p>
+<ul>
+<li><code>transition</code>: the year in which fertility started to fall for good;</li>
+<li><code>distance_french</code>: how different the traditional language of the region is from the language of Paris, from 0 (the same) to 10 (unrelated, such as Basque or Hungarian).</li>
+</ul>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-9-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-1" role="tab" aria-controls="tabset-9-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-2" role="tab" aria-controls="tabset-9-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-9-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-9-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb39"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a>history <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"data/fertility_transition_regions.csv"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb39-2"><a href="#cb39-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_as_sf</span>(<span class="at">coords =</span> <span class="fu">c</span>(<span class="st">"lon"</span>, <span class="st">"lat"</span>), <span class="at">crs =</span> <span class="dv">4326</span>, <span class="at">remove =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb39-3"><a href="#cb39-3" aria-hidden="true" tabindex="-1"></a>countries <span class="ot">&lt;-</span> <span class="fu">read_sf</span>(<span class="st">"data/world_countries.gpkg"</span>)</span>
+<span id="cb39-4"><a href="#cb39-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb39-5"><a href="#cb39-5" aria-hidden="true" tabindex="-1"></a>history <span class="sc">|&gt;</span> <span class="fu">st_drop_geometry</span>() <span class="sc">|&gt;</span></span>
+<span id="cb39-6"><a href="#cb39-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(region <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"Seine"</span>, <span class="st">"Finistere"</span>, <span class="st">"Barcelona"</span>, <span class="st">"Vizcaya"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb39-7"><a href="#cb39-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(region, country, language, distance_french, transition)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 4 × 5
+  region    country language        distance_french transition
+  &lt;chr&gt;     &lt;chr&gt;   &lt;chr&gt;                     &lt;dbl&gt;      &lt;dbl&gt;
+1 Finistere France  Leoneg                        9       1905
+2 Seine     France  Francien                      0       1830
+3 Barcelona Spain   Central Catalan               4       1865
+4 Vizcaya   Spain   Euskara                      10       1925</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>map_history <span class="ot">&lt;-</span> <span class="cf">function</span>(variable, title, breaks) {</span>
+<span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb41-3"><a href="#cb41-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_sf</span>(<span class="at">data =</span> countries, <span class="at">fill =</span> col<span class="sc">$</span>mid, <span class="at">colour =</span> <span class="st">"white"</span>, <span class="at">linewidth =</span> <span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb41-4"><a href="#cb41-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_sf</span>(<span class="at">data =</span> history, <span class="fu">aes</span>(<span class="at">fill =</span> {{ variable }}), <span class="at">shape =</span> <span class="dv">21</span>, <span class="at">size =</span> <span class="fl">1.7</span>,</span>
+<span id="cb41-5"><a href="#cb41-5" aria-hidden="true" tabindex="-1"></a>            <span class="at">colour =</span> col<span class="sc">$</span>grey, <span class="at">stroke =</span> <span class="fl">0.15</span>) <span class="sc">+</span></span>
+<span id="cb41-6"><a href="#cb41-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">scale_fill_gradient</span>(<span class="at">low =</span> col<span class="sc">$</span>seq_high, <span class="at">high =</span> col<span class="sc">$</span>seq_low, <span class="at">name =</span> <span class="cn">NULL</span>, <span class="at">breaks =</span> breaks) <span class="sc">+</span></span>
+<span id="cb41-7"><a href="#cb41-7" aria-hidden="true" tabindex="-1"></a>    <span class="fu">coord_sf</span>(<span class="at">crs =</span> <span class="dv">3035</span>, <span class="at">xlim =</span> <span class="fu">c</span>(<span class="fl">2.5e6</span>, <span class="fl">6.6e6</span>), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="fl">1.4e6</span>, <span class="fl">5.0e6</span>), <span class="at">datum =</span> <span class="cn">NA</span>) <span class="sc">+</span></span>
+<span id="cb41-8"><a href="#cb41-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">ggtitle</span>(title) <span class="sc">+</span> <span class="fu">theme</span>(<span class="at">legend.key.width =</span> <span class="fu">unit</span>(<span class="dv">9</span>, <span class="st">"mm"</span>), <span class="at">legend.key.height =</span> <span class="fu">unit</span>(<span class="dv">3</span>, <span class="st">"mm"</span>))</span>
+<span id="cb41-9"><a href="#cb41-9" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb41-10"><a href="#cb41-10" aria-hidden="true" tabindex="-1"></a><span class="fu">map_history</span>(distance_french, <span class="st">"Linguistic distance to French"</span>, <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">5</span>, <span class="dv">10</span>)) <span class="sc">+</span></span>
+<span id="cb41-11"><a href="#cb41-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">map_history</span>(transition, <span class="st">"Start of the fertility decline"</span>, <span class="fu">c</span>(<span class="dv">1830</span>, <span class="dv">1880</span>, <span class="dv">1930</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-26-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Each dot is a historical region. Left: linguistic distance to French. Right: the start of the fertility decline.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-9-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb42"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>history <span class="op">=</span> pd.read_csv(<span class="st">"data/fertility_transition_regions.csv"</span>)</span>
+<span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a>history <span class="op">=</span> gpd.GeoDataFrame(</span>
+<span id="cb42-3"><a href="#cb42-3" aria-hidden="true" tabindex="-1"></a>    history, geometry<span class="op">=</span>gpd.points_from_xy(history[<span class="st">"lon"</span>], history[<span class="st">"lat"</span>]), crs<span class="op">=</span><span class="dv">4326</span>)</span>
+<span id="cb42-4"><a href="#cb42-4" aria-hidden="true" tabindex="-1"></a>countries <span class="op">=</span> gpd.read_file(<span class="st">"data/world_countries.gpkg"</span>)</span>
+<span id="cb42-5"><a href="#cb42-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb42-6"><a href="#cb42-6" aria-hidden="true" tabindex="-1"></a>show <span class="op">=</span> history[<span class="st">"region"</span>].isin([<span class="st">"Seine"</span>, <span class="st">"Finistere"</span>, <span class="st">"Barcelona"</span>, <span class="st">"Vizcaya"</span>])</span>
+<span id="cb42-7"><a href="#cb42-7" aria-hidden="true" tabindex="-1"></a>history.loc[show, [<span class="st">"region"</span>, <span class="st">"country"</span>, <span class="st">"language"</span>, <span class="st">"distance_french"</span>, <span class="st">"transition"</span>]]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>        region country         language  distance_french  transition
+199  Finistere  France           Leoneg                9        1905
+246      Seine  France         Francien                0        1830
+737  Barcelona   Spain  Central Catalan                4        1865
+777    Vizcaya   Spain          Euskara               10        1925</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb44"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="fl">7.2</span>, <span class="fl">4.4</span>))</span>
+<span id="cb44-2"><a href="#cb44-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> ax, variable, title <span class="kw">in</span> [(axes[<span class="dv">0</span>], <span class="st">"distance_french"</span>, <span class="st">"Linguistic distance to French"</span>),</span>
+<span id="cb44-3"><a href="#cb44-3" aria-hidden="true" tabindex="-1"></a>                            (axes[<span class="dv">1</span>], <span class="st">"transition"</span>, <span class="st">"Start of the fertility decline"</span>)]:</span>
+<span id="cb44-4"><a href="#cb44-4" aria-hidden="true" tabindex="-1"></a>    countries.cx[<span class="op">-</span><span class="dv">30</span>:<span class="dv">70</span>, <span class="dv">25</span>:<span class="dv">75</span>].to_crs(<span class="dv">3035</span>).plot(ax<span class="op">=</span>ax, color<span class="op">=</span>col[<span class="st">"mid"</span>], edgecolor<span class="op">=</span><span class="st">"white"</span>, linewidth<span class="op">=</span><span class="fl">0.3</span>)</span>
+<span id="cb44-5"><a href="#cb44-5" aria-hidden="true" tabindex="-1"></a>    history.to_crs(<span class="dv">3035</span>).plot(variable, ax<span class="op">=</span>ax, cmap<span class="op">=</span>blues, markersize<span class="op">=</span><span class="dv">11</span>, edgecolor<span class="op">=</span>col[<span class="st">"grey"</span>],</span>
+<span id="cb44-6"><a href="#cb44-6" aria-hidden="true" tabindex="-1"></a>                              linewidth<span class="op">=</span><span class="fl">0.2</span>, legend<span class="op">=</span><span class="va">True</span>,</span>
+<span id="cb44-7"><a href="#cb44-7" aria-hidden="true" tabindex="-1"></a>                              legend_kwds<span class="op">=</span>{<span class="st">"orientation"</span>: <span class="st">"horizontal"</span>, <span class="st">"shrink"</span>: <span class="fl">0.6</span>, <span class="st">"pad"</span>: <span class="fl">0.02</span>})</span>
+<span id="cb44-8"><a href="#cb44-8" aria-hidden="true" tabindex="-1"></a>    _ <span class="op">=</span> ax.<span class="bu">set</span>(title<span class="op">=</span>title, xlim<span class="op">=</span>(<span class="fl">2.5e6</span>, <span class="fl">6.6e6</span>), ylim<span class="op">=</span>(<span class="fl">1.4e6</span>, <span class="fl">5.0e6</span>))</span>
+<span id="cb44-9"><a href="#cb44-9" aria-hidden="true" tabindex="-1"></a>    ax.set_axis_off()</span>
+<span id="cb44-10"><a href="#cb44-10" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-28-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Each dot is a historical region. Left: linguistic distance to French. Right: the start of the fertility decline.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>The two maps look alike: dark dots (close to French, early decline) are concentrated in France and southern Belgium. But France is one country, with one government and one set of laws. Is it language, or simply France? A regression that compares regions <em>within the same country</em> is more convincing. This is what fixed effects do, as <a href="../notebooks/03_regression_fixed_effects.html">the next notebook</a> explains.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-10-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-10-1" role="tab" aria-controls="tabset-10-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-10-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-10-2" role="tab" aria-controls="tabset-10-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-10-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-10-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb45"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(fixest)</span>
+<span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a>all_regions    <span class="ot">&lt;-</span> <span class="fu">feols</span>(transition <span class="sc">~</span> distance_french, history, <span class="at">cluster =</span> <span class="sc">~</span>country)</span>
+<span id="cb45-3"><a href="#cb45-3" aria-hidden="true" tabindex="-1"></a>within_country <span class="ot">&lt;-</span> <span class="fu">feols</span>(transition <span class="sc">~</span> distance_french <span class="sc">|</span> country, history, <span class="at">cluster =</span> <span class="sc">~</span>country)</span>
+<span id="cb45-4"><a href="#cb45-4" aria-hidden="true" tabindex="-1"></a>without_france <span class="ot">&lt;-</span> <span class="fu">feols</span>(transition <span class="sc">~</span> distance_french <span class="sc">|</span> country,</span>
+<span id="cb45-5"><a href="#cb45-5" aria-hidden="true" tabindex="-1"></a>                        <span class="fu">filter</span>(history, country <span class="sc">!=</span> <span class="st">"France"</span>), <span class="at">cluster =</span> <span class="sc">~</span>country)</span>
+<span id="cb45-6"><a href="#cb45-6" aria-hidden="true" tabindex="-1"></a><span class="fu">etable</span>(all_regions, within_country, without_france, <span class="at">fitstat =</span> <span class="sc">~</span>n)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>                       all_regions  within_country without_france
+Dependent Var.:         transition      transition     transition
+                                                                 
+Constant        1,867.4*** (18.87)                               
+distance_french     4.311* (2.069) 2.265* (0.9884) 1.166 (0.9005)
+Fixed-Effects:  ------------------ --------------- --------------
+country                         No             Yes            Yes
+_______________ __________________ _______________ ______________
+S.E.: Clustered        by: country     by: country    by: country
+Observations                   857             856            766
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
+</div>
+</div>
+</div>
+<div id="tabset-10-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-10-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb47"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pyfixest <span class="im">as</span> pf</span>
+<span id="cb47-2"><a href="#cb47-2" aria-hidden="true" tabindex="-1"></a>data <span class="op">=</span> pd.DataFrame(history.drop(columns<span class="op">=</span><span class="st">"geometry"</span>))</span>
+<span id="cb47-3"><a href="#cb47-3" aria-hidden="true" tabindex="-1"></a>cluster <span class="op">=</span> {<span class="st">"CRV1"</span>: <span class="st">"country"</span>}</span>
+<span id="cb47-4"><a href="#cb47-4" aria-hidden="true" tabindex="-1"></a>all_regions    <span class="op">=</span> pf.feols(<span class="st">"transition ~ distance_french"</span>, data, vcov<span class="op">=</span>cluster)</span>
+<span id="cb47-5"><a href="#cb47-5" aria-hidden="true" tabindex="-1"></a>within_country <span class="op">=</span> pf.feols(<span class="st">"transition ~ distance_french | country"</span>, data, vcov<span class="op">=</span>cluster)</span>
+<span id="cb47-6"><a href="#cb47-6" aria-hidden="true" tabindex="-1"></a>without_france <span class="op">=</span> pf.feols(<span class="st">"transition ~ distance_french | country"</span>,</span>
+<span id="cb47-7"><a href="#cb47-7" aria-hidden="true" tabindex="-1"></a>                          data[data[<span class="st">"country"</span>] <span class="op">!=</span> <span class="st">"France"</span>], vcov<span class="op">=</span>cluster)</span>
+<span id="cb47-8"><a href="#cb47-8" aria-hidden="true" tabindex="-1"></a>pf.etable([all_regions, within_country, without_france], model_stats<span class="op">=</span>[<span class="st">"N"</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="bwcsxoqklz" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>
+#bwcsxoqklz table {
+          font-family: var(--gt-font-family, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', 'Fira Sans', 'Droid Sans', Arial, sans-serif);
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+        }
+
+#bwcsxoqklz {
+  --_gt-background: var(--gt-table-background-color, var(--gt-color-background, #FFFFFF));
+  --_gt-border: var(--gt-color-border, #D3D3D3);
+  --_gt-border-strong: var(--gt-color-border-strong, #A8A8A8);
+  --_gt-stripe: var(--gt-color-stripe, #F4F4F4);
+  --_gt-text-dark: var(--gt-table-font-color, var(--gt-color-foreground, #333333));
+  --_gt-text-light: var(--gt-table-font-color-light, #FFFFFF);
+  --_gt-font-color-table: var(--_gt-text-dark);
+  --_gt-font-color-heading: var(--_gt-text-dark);
+  --_gt-font-color-column-labels: var(--_gt-text-dark);
+  --_gt-font-color-row-group: var(--_gt-text-dark);
+  --_gt-font-color-stub: var(--_gt-text-dark);
+  --_gt-font-color-stub-row-group: var(--_gt-text-dark);
+  --_gt-font-color-summary-row: var(--_gt-text-dark);
+  --_gt-font-color-grand-summary-row: var(--_gt-text-dark);
+  --_gt-font-color-footnotes: var(--_gt-text-dark);
+  --_gt-font-color-source-notes: var(--_gt-text-dark);
+  --_gt-font-color-row-striping: var(--_gt-text-dark);
+  --gt-table-font-size: 16px;
+  --gt-table-border-bottom-style: hidden;
+  --gt-heading-title-font-size: 16px;
+  --gt-heading-padding: 6px;
+  --gt-column-labels-font-size: 16px;
+  --gt-column-labels-padding: 2px;
+  --gt-column-labels-vlines-width: 0px;
+  --gt-column-labels-vlines-color: white;
+  --gt-column-labels-border-top-style: solid;
+  --gt-column-labels-border-top-width: 2px;
+  --gt-column-labels-border-top-color: black;
+  --gt-column-labels-border-bottom-style: solid;
+  --gt-column-labels-border-bottom-width: 0.25px;
+  --gt-column-labels-border-bottom-color: black;
+  --gt-row-group-font-size: 0px;
+  --gt-row-group-padding: 0px;
+  --gt-row-group-border-top-style: solid;
+  --gt-row-group-border-top-width: 0.25px;
+  --gt-row-group-border-top-color: black;
+  --gt-row-group-border-right-color: white;
+  --gt-row-group-border-bottom-style: solid;
+  --gt-row-group-border-bottom-width: 0.25px;
+  --gt-row-group-border-bottom-color: black;
+  --gt-row-group-border-left-color: white;
+  --gt-table-body-hlines-style: none;
+  --gt-table-body-vlines-width: 0px;
+  --gt-table-body-vlines-color: white;
+  --gt-table-body-border-top-style: solid;
+  --gt-table-body-border-top-width: 0px;
+  --gt-table-body-border-top-color: black;
+  --gt-table-body-border-bottom-style: solid;
+  --gt-table-body-border-bottom-width: 2px;
+  --gt-table-body-border-bottom-color: black;
+  --gt-data-row-padding: 2px;
+  --gt-stub-font-size: 16px;
+  --gt-stub-border-style: hidden;
+  --gt-source-notes-font-size: 10px;
+}
+
+@supports (color: light-dark(#000, #fff)) {
+  #bwcsxoqklz {
+    --_gt-background: light-dark(var(--gt-table-background-color, var(--gt-color-background, #FFFFFF)), var(--gt-table-background-color, var(--gt-color-background, #1E1E1E)));
+    --_gt-border: light-dark(var(--gt-color-border, #D3D3D3), var(--gt-color-border, #4A4A4A));
+    --_gt-border-strong: light-dark(var(--gt-color-border-strong, #A8A8A8), var(--gt-color-border-strong, #6E6E6E));
+    --_gt-stripe: light-dark(var(--gt-color-stripe, #F4F4F4), var(--gt-color-stripe, #2A2A2A));
+    --_gt-text-dark: light-dark(var(--gt-table-font-color, var(--gt-color-foreground, #333333)), var(--gt-table-font-color, #333333));
+    --_gt-text-light: light-dark(var(--gt-table-font-color-light, #FFFFFF), var(--gt-table-font-color-light, var(--gt-color-foreground, #E0E0E0)));
+    --_gt-font-color-table: light-dark(var(--_gt-text-dark), var(--_gt-text-light));
+    --_gt-font-color-heading: light-dark(var(--_gt-text-dark), var(--_gt-text-light));
+    --_gt-font-color-column-labels: light-dark(var(--_gt-text-dark), var(--_gt-text-light));
+    --_gt-font-color-row-group: light-dark(var(--_gt-text-dark), var(--_gt-text-light));
+    --_gt-font-color-stub: light-dark(var(--_gt-text-dark), var(--_gt-text-light));
+    --_gt-font-color-stub-row-group: light-dark(var(--_gt-text-dark), var(--_gt-text-light));
+    --_gt-font-color-summary-row: light-dark(var(--_gt-text-dark), var(--_gt-text-light));
+    --_gt-font-color-grand-summary-row: light-dark(var(--_gt-text-dark), var(--_gt-text-light));
+    --_gt-font-color-footnotes: light-dark(var(--_gt-text-dark), var(--_gt-text-light));
+    --_gt-font-color-source-notes: light-dark(var(--_gt-text-dark), var(--_gt-text-light));
+    --_gt-font-color-row-striping: light-dark(var(--_gt-text-dark), var(--_gt-text-light));
+    --gt-column-labels-vlines-color: light-dark(white, color-mix(in srgb, white 35%, currentcolor));
+    --gt-column-labels-border-top-color: light-dark(black, color-mix(in srgb, black 35%, currentcolor));
+    --gt-column-labels-border-bottom-color: light-dark(black, color-mix(in srgb, black 35%, currentcolor));
+    --gt-row-group-border-top-color: light-dark(black, color-mix(in srgb, black 35%, currentcolor));
+    --gt-row-group-border-right-color: light-dark(white, color-mix(in srgb, white 35%, currentcolor));
+    --gt-row-group-border-bottom-color: light-dark(black, color-mix(in srgb, black 35%, currentcolor));
+    --gt-row-group-border-left-color: light-dark(white, color-mix(in srgb, white 35%, currentcolor));
+    --gt-table-body-vlines-color: light-dark(white, color-mix(in srgb, white 35%, currentcolor));
+    --gt-table-body-border-top-color: light-dark(black, color-mix(in srgb, black 35%, currentcolor));
+    --gt-table-body-border-bottom-color: light-dark(black, color-mix(in srgb, black 35%, currentcolor));
+  }
+}
+
+@layer {
+  body[data-jp-theme-light="false"] #bwcsxoqklz,
+  body.vscode-dark #bwcsxoqklz,
+  body.vscode-high-contrast:not(.vscode-high-contrast-light) #bwcsxoqklz,
+  body.quarto-dark #bwcsxoqklz,
+  [data-bs-theme="dark"] #bwcsxoqklz,
+  body.dark-theme[data-theme="dark"] #bwcsxoqklz {
+    color-scheme: dark;
+  }
+  body[data-jp-theme-light="true"] #bwcsxoqklz,
+  body.vscode-light #bwcsxoqklz,
+  body.vscode-high-contrast-light #bwcsxoqklz,
+  body.quarto-light #bwcsxoqklz,
+  [data-bs-theme="light"] #bwcsxoqklz,
+  body.light-theme[data-theme="light"] #bwcsxoqklz {
+    color-scheme: light;
+  }
+}
+
+@scope (body[data-jp-theme-light="false"], body.vscode-dark, body.vscode-high-contrast:not(.vscode-high-contrast-light), body.quarto-dark, [data-bs-theme="dark"], body.dark-theme[data-theme="dark"]) {
+  #bwcsxoqklz {
+    color-scheme: dark;
+  }
+}
+
+@scope (body[data-jp-theme-light="true"], body.vscode-light, body.vscode-high-contrast-light, body.quarto-light, [data-bs-theme="light"], body.light-theme[data-theme="light"]) {
+  #bwcsxoqklz {
+    color-scheme: light;
+  }
+}
+
+#bwcsxoqklz thead, #bwcsxoqklz tbody, #bwcsxoqklz tfoot, #bwcsxoqklz tr, #bwcsxoqklz td, #bwcsxoqklz th { border-style: none; }
+#bwcsxoqklz tr { background-color: transparent; }
+#bwcsxoqklz p { margin: 0; padding: 0; }
+ #bwcsxoqklz .gt_table { display: table; border-collapse: collapse; line-height: normal; margin-left: var(--gt-table-margin-left, auto); margin-right: var(--gt-table-margin-right, auto); color: var(--_gt-font-color-table); font-size: var(--gt-table-font-size, var(--gt-font-size, 16px)); font-weight: var(--gt-table-font-weight, normal); font-style: var(--gt-table-font-style, normal); background-color: var(--_gt-background); width: var(--gt-table-width, auto); border-top-style: var(--gt-table-border-top-style, solid); border-top-width: var(--gt-table-border-top-width, 2px); border-top-color: var(--gt-table-border-top-color, var(--_gt-border-strong)); border-right-style: var(--gt-table-border-right-style, none); border-right-width: var(--gt-table-border-right-width, 2px); border-right-color: var(--gt-table-border-right-color, var(--_gt-border)); border-bottom-style: var(--gt-table-border-bottom-style, solid); border-bottom-width: var(--gt-table-border-bottom-width, 2px); border-bottom-color: var(--gt-table-border-bottom-color, var(--_gt-border-strong)); border-left-style: var(--gt-table-border-left-style, none); border-left-width: var(--gt-table-border-left-width, 2px); border-left-color: var(--gt-table-border-left-color, var(--_gt-border)); }
+ #bwcsxoqklz .gt_caption { padding-top: 4px; padding-bottom: 4px; }
+ #bwcsxoqklz .gt_title { color: var(--_gt-font-color-heading); font-size: var(--gt-heading-title-font-size, 125%); font-weight: var(--gt-heading-title-font-weight, initial); padding-top: var(--gt-heading-padding, 4px); padding-bottom: var(--gt-heading-padding, 4px); padding-left: var(--gt-heading-padding-horizontal, 5px); padding-right: var(--gt-heading-padding-horizontal, 5px); border-bottom-color: var(--_gt-background); border-bottom-width: 0; }
+ #bwcsxoqklz .gt_subtitle { color: var(--_gt-font-color-heading); font-size: var(--gt-heading-subtitle-font-size, 85%); font-weight: var(--gt-heading-subtitle-font-weight, initial); padding-top: calc(var(--gt-heading-padding, 4px) - 1px); padding-bottom: calc(var(--gt-heading-padding, 4px) + 1px); padding-left: var(--gt-heading-padding-horizontal, 5px); padding-right: var(--gt-heading-padding-horizontal, 5px); border-top-color: var(--_gt-background); border-top-width: 0; }
+ #bwcsxoqklz .gt_heading { background-color: var(--gt-heading-background-color, var(--_gt-background)); text-align: var(--gt-heading-align, center); border-bottom-color: var(--_gt-background); border-left-style: var(--gt-heading-border-lr-style, none); border-left-width: var(--gt-heading-border-lr-width, 1px); border-left-color: var(--gt-heading-border-lr-color, var(--_gt-border)); border-right-style: var(--gt-heading-border-lr-style, none); border-right-width: var(--gt-heading-border-lr-width, 1px); border-right-color: var(--gt-heading-border-lr-color, var(--_gt-border)); }
+ #bwcsxoqklz .gt_bottom_border { border-bottom-style: var(--gt-heading-border-bottom-style, solid); border-bottom-width: var(--gt-heading-border-bottom-width, 2px); border-bottom-color: var(--gt-heading-border-bottom-color, var(--_gt-border)); }
+ #bwcsxoqklz .gt_col_headings { border-top-style: var(--gt-column-labels-border-top-style, solid); border-top-width: var(--gt-column-labels-border-top-width, 2px); border-top-color: var(--gt-column-labels-border-top-color, var(--_gt-border)); border-bottom-style: var(--gt-column-labels-border-bottom-style, solid); border-bottom-width: var(--gt-column-labels-border-bottom-width, 2px); border-bottom-color: var(--gt-column-labels-border-bottom-color, var(--_gt-border)); border-left-style: var(--gt-column-labels-border-lr-style, none); border-left-width: var(--gt-column-labels-border-lr-width, 1px); border-left-color: var(--gt-column-labels-border-lr-color, var(--_gt-border)); border-right-style: var(--gt-column-labels-border-lr-style, none); border-right-width: var(--gt-column-labels-border-lr-width, 1px); border-right-color: var(--gt-column-labels-border-lr-color, var(--_gt-border)); }
+ #bwcsxoqklz .gt_col_heading { color: var(--_gt-font-color-column-labels); background-color: var(--gt-column-labels-background-color, var(--_gt-background)); font-size: var(--gt-column-labels-font-size, 100%); font-weight: var(--gt-column-labels-font-weight, normal); text-transform: var(--gt-column-labels-text-transform, inherit); border-left-style: var(--gt-column-labels-vlines-style, none); border-left-width: var(--gt-column-labels-vlines-width, 1px); border-left-color: var(--gt-column-labels-vlines-color, var(--_gt-border)); border-right-style: var(--gt-column-labels-vlines-style, none); border-right-width: var(--gt-column-labels-vlines-width, 1px); border-right-color: var(--gt-column-labels-vlines-color, var(--_gt-border)); vertical-align: bottom; padding-top: var(--gt-column-labels-padding, 5px); padding-bottom: calc(var(--gt-column-labels-padding, 5px) + 1px); padding-left: var(--gt-column-labels-padding-horizontal, 5px); padding-right: var(--gt-column-labels-padding-horizontal, 5px); overflow-x: hidden; }
+ #bwcsxoqklz .gt_column_spanner_outer { color: var(--_gt-font-color-column-labels); background-color: var(--gt-column-labels-background-color, var(--_gt-background)); font-size: var(--gt-column-labels-font-size, 100%); font-weight: var(--gt-column-labels-font-weight, normal); text-transform: var(--gt-column-labels-text-transform, inherit); padding-top: 0; padding-bottom: 0; padding-left: 4px; padding-right: 4px; }
+ #bwcsxoqklz .gt_column_spanner_outer:first-child { padding-left: 0; }
+ #bwcsxoqklz .gt_column_spanner_outer:last-child { padding-right: 0; }
+ #bwcsxoqklz .gt_column_spanner { border-bottom-style: var(--gt-column-labels-border-bottom-style, solid); border-bottom-width: var(--gt-column-labels-border-bottom-width, 2px); border-bottom-color: var(--gt-column-labels-border-bottom-color, var(--_gt-border)); vertical-align: bottom; padding-top: var(--gt-column-labels-padding, 5px); padding-bottom: var(--gt-column-labels-padding, 5px); overflow-x: hidden; display: inline-block; width: 100%; }
+ #bwcsxoqklz .gt_spanner_row { border-bottom-style: hidden; }
+ #bwcsxoqklz .gt_group_heading { padding-top: var(--gt-row-group-padding, 8px); padding-bottom: var(--gt-row-group-padding, 8px); padding-left: var(--gt-row-group-padding-horizontal, 5px); padding-right: var(--gt-row-group-padding-horizontal, 5px); color: var(--_gt-font-color-row-group); background-color: var(--gt-row-group-background-color, var(--_gt-background)); font-size: var(--gt-row-group-font-size, 100%); font-weight: var(--gt-row-group-font-weight, initial); text-transform: var(--gt-row-group-text-transform, inherit); border-top-style: var(--gt-row-group-border-top-style, solid); border-top-width: var(--gt-row-group-border-top-width, 2px); border-top-color: var(--gt-row-group-border-top-color, var(--_gt-border)); border-bottom-style: var(--gt-row-group-border-bottom-style, solid); border-bottom-width: var(--gt-row-group-border-bottom-width, 2px); border-bottom-color: var(--gt-row-group-border-bottom-color, var(--_gt-border)); border-left-style: var(--gt-row-group-border-left-style, none); border-left-width: var(--gt-row-group-border-left-width, 1px); border-left-color: var(--gt-row-group-border-left-color, var(--_gt-border)); border-right-style: var(--gt-row-group-border-right-style, none); border-right-width: var(--gt-row-group-border-right-width, 1px); border-right-color: var(--gt-row-group-border-right-color, var(--_gt-border)); vertical-align: middle; text-align: left; }
+ #bwcsxoqklz .gt_empty_group_heading { padding: 0.5px; color: var(--_gt-font-color-row-group); background-color: var(--gt-row-group-background-color, var(--_gt-background)); font-size: var(--gt-row-group-font-size, 100%); font-weight: var(--gt-row-group-font-weight, initial); border-top-style: var(--gt-row-group-border-top-style, solid); border-top-width: var(--gt-row-group-border-top-width, 2px); border-top-color: var(--gt-row-group-border-top-color, var(--_gt-border)); border-bottom-style: var(--gt-row-group-border-bottom-style, solid); border-bottom-width: var(--gt-row-group-border-bottom-width, 2px); border-bottom-color: var(--gt-row-group-border-bottom-color, var(--_gt-border)); vertical-align: middle; }
+ #bwcsxoqklz .gt_from_md> :first-child { margin-top: 0; }
+ #bwcsxoqklz .gt_from_md> :last-child { margin-bottom: 0; }
+ #bwcsxoqklz .gt_row { padding-top: var(--gt-data-row-padding, 8px); padding-bottom: var(--gt-data-row-padding, 8px); padding-left: var(--gt-data-row-padding-horizontal, 5px); padding-right: var(--gt-data-row-padding-horizontal, 5px); margin: 10px; border-top-style: var(--gt-table-body-hlines-style, solid); border-top-width: var(--gt-table-body-hlines-width, 1px); border-top-color: var(--gt-table-body-hlines-color, var(--_gt-border)); border-left-style: var(--gt-table-body-vlines-style, none); border-left-width: var(--gt-table-body-vlines-width, 1px); border-left-color: var(--gt-table-body-vlines-color, var(--_gt-border)); border-right-style: var(--gt-table-body-vlines-style, none); border-right-width: var(--gt-table-body-vlines-width, 1px); border-right-color: var(--gt-table-body-vlines-color, var(--_gt-border)); vertical-align: middle; overflow-x: hidden; }
+ #bwcsxoqklz .gt_stub { color: var(--_gt-font-color-stub); background-color: var(--gt-stub-background-color, var(--_gt-background)); font-size: var(--gt-stub-font-size, 100%); font-weight: var(--gt-stub-font-weight, initial); text-transform: var(--gt-stub-text-transform, inherit); border-right-style: var(--gt-stub-border-style, solid); border-right-width: var(--gt-stub-border-width, 2px); border-right-color: var(--gt-stub-border-color, var(--_gt-border)); padding-left: var(--gt-data-row-padding-horizontal, 5px); padding-right: var(--gt-data-row-padding-horizontal, 5px); }
+ #bwcsxoqklz .gt_indent_1 { text-indent: var(--gt-stub-indent-length, 5px); }
+ #bwcsxoqklz .gt_indent_2 { text-indent: calc(var(--gt-stub-indent-length, 5px) * 2); }
+ #bwcsxoqklz .gt_indent_3 { text-indent: calc(var(--gt-stub-indent-length, 5px) * 3); }
+ #bwcsxoqklz .gt_indent_4 { text-indent: calc(var(--gt-stub-indent-length, 5px) * 4); }
+ #bwcsxoqklz .gt_indent_5 { text-indent: calc(var(--gt-stub-indent-length, 5px) * 5); }
+ #bwcsxoqklz .gt_stub_row_group { color: var(--_gt-font-color-stub-row-group); background-color: var(--gt-stub-row-group-background-color, var(--_gt-background)); font-size: var(--gt-stub-row-group-font-size, 100%); font-weight: var(--gt-stub-row-group-font-weight, initial); text-transform: var(--gt-stub-row-group-text-transform, inherit); border-right-style: var(--gt-stub-row-group-border-style, solid); border-right-width: var(--gt-stub-row-group-border-width, 2px); border-right-color: var(--gt-stub-row-group-border-color, var(--_gt-border)); padding-left: var(--gt-row-group-padding-horizontal, 5px); padding-right: var(--gt-row-group-padding-horizontal, 5px); vertical-align: top; }
+ #bwcsxoqklz .gt_row_group_first td { border-top-width: var(--gt-row-group-border-top-width, 2px); }
+ #bwcsxoqklz .gt_row_group_first th { border-top-width: var(--gt-row-group-border-top-width, 2px); }
+ #bwcsxoqklz .gt_striped { color: var(--_gt-font-color-row-striping); background-color: var(--gt-row-striping-background-color, var(--_gt-stripe)); }
+ #bwcsxoqklz .gt_table_body { border-top-style: var(--gt-table-body-border-top-style, solid); border-top-width: var(--gt-table-body-border-top-width, 2px); border-top-color: var(--gt-table-body-border-top-color, var(--_gt-border)); border-bottom-style: var(--gt-table-body-border-bottom-style, solid); border-bottom-width: var(--gt-table-body-border-bottom-width, 2px); border-bottom-color: var(--gt-table-body-border-bottom-color, var(--_gt-border)); }
+ #bwcsxoqklz .gt_summary_row { color: var(--_gt-font-color-summary-row); background-color: var(--gt-summary-row-background-color, var(--_gt-background)); text-transform: var(--gt-summary-row-text-transform, inherit); padding-top: var(--gt-summary-row-padding, 8px); padding-bottom: var(--gt-summary-row-padding, 8px); padding-left: var(--gt-summary-row-padding-horizontal, 5px); padding-right: var(--gt-summary-row-padding-horizontal, 5px); }
+ #bwcsxoqklz .gt_first_summary_row { border-top-style: var(--gt-summary-row-border-style, solid); border-top-width: var(--gt-summary-row-border-width, 2px); border-top-color: var(--gt-summary-row-border-color, var(--_gt-border)); }
+ #bwcsxoqklz .gt_last_summary_row_top { border-bottom-style: var(--gt-summary-row-border-style, solid); border-bottom-width: var(--gt-summary-row-border-width, 2px); border-bottom-color: var(--gt-summary-row-border-color, var(--_gt-border)); }
+ #bwcsxoqklz .gt_grand_summary_row { color: var(--_gt-font-color-grand-summary-row); background-color: var(--gt-grand-summary-row-background-color, var(--_gt-background)); text-transform: var(--gt-grand-summary-row-text-transform, inherit); padding-top: var(--gt-grand-summary-row-padding, 8px); padding-bottom: var(--gt-grand-summary-row-padding, 8px); padding-left: var(--gt-grand-summary-row-padding-horizontal, 5px); padding-right: var(--gt-grand-summary-row-padding-horizontal, 5px); }
+ #bwcsxoqklz .gt_first_grand_summary_row_bottom { border-top-style: var(--gt-grand-summary-row-border-style, double); border-top-width: var(--gt-grand-summary-row-border-width, 6px); border-top-color: var(--gt-grand-summary-row-border-color, var(--_gt-border)); }
+ #bwcsxoqklz .gt_last_grand_summary_row_top { border-bottom-style: var(--gt-grand-summary-row-border-style, double); border-bottom-width: var(--gt-grand-summary-row-border-width, 6px); border-bottom-color: var(--gt-grand-summary-row-border-color, var(--_gt-border)); }
+ #bwcsxoqklz .gt_sourcenotes { color: var(--_gt-font-color-source-notes); background-color: var(--gt-source-notes-background-color, var(--_gt-background)); border-bottom-style: var(--gt-source-notes-border-bottom-style, none); border-bottom-width: var(--gt-source-notes-border-bottom-width, 2px); border-bottom-color: var(--gt-source-notes-border-bottom-color, var(--_gt-border)); border-left-style: var(--gt-source-notes-border-lr-style, none); border-left-width: var(--gt-source-notes-border-lr-width, 2px); border-left-color: var(--gt-source-notes-border-lr-color, var(--_gt-border)); border-right-style: var(--gt-source-notes-border-lr-style, none); border-right-width: var(--gt-source-notes-border-lr-width, 2px); border-right-color: var(--gt-source-notes-border-lr-color, var(--_gt-border)); }
+ #bwcsxoqklz .gt_sourcenote { font-size: var(--gt-source-notes-font-size, 90%); padding-top: var(--gt-source-notes-padding, 4px); padding-bottom: var(--gt-source-notes-padding, 4px); padding-left: var(--gt-source-notes-padding-horizontal, 5px); padding-right: var(--gt-source-notes-padding-horizontal, 5px); text-align: left; }
+ #bwcsxoqklz .gt_left { text-align: left; }
+ #bwcsxoqklz .gt_center { text-align: center; }
+ #bwcsxoqklz .gt_right { text-align: right; font-variant-numeric: tabular-nums; }
+ #bwcsxoqklz .gt_font_normal { font-weight: normal; }
+ #bwcsxoqklz .gt_font_bold { font-weight: bold; }
+ #bwcsxoqklz .gt_font_italic { font-style: italic; }
+ #bwcsxoqklz .gt_super { font-size: 65%; }
+ #bwcsxoqklz .gt_footnotes { color: var(--_gt-font-color-footnotes); background-color: var(--gt-footnotes-background-color, var(--_gt-background)); border-bottom-style: none; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; }
+ #bwcsxoqklz .gt_footnote { margin: 0px; font-size: 90%; padding-top: 4px; padding-bottom: 4px; padding-left: 5px; padding-right: 5px; }
+ #bwcsxoqklz .gt_sourcenotes { color: var(--_gt-font-color-source-notes); background-color: var(--gt-source-notes-background-color, var(--_gt-background)); border-bottom-style: var(--gt-source-notes-border-bottom-style, none); border-bottom-width: var(--gt-source-notes-border-bottom-width, 2px); border-bottom-color: var(--gt-source-notes-border-bottom-color, var(--_gt-border)); border-left-style: var(--gt-source-notes-border-lr-style, none); border-left-width: var(--gt-source-notes-border-lr-width, 2px); border-left-color: var(--gt-source-notes-border-lr-color, var(--_gt-border)); border-right-style: var(--gt-source-notes-border-lr-style, none); border-right-width: var(--gt-source-notes-border-lr-width, 2px); border-right-color: var(--gt-source-notes-border-lr-color, var(--_gt-border)); }
+ #bwcsxoqklz .gt_sourcenote { font-size: var(--gt-source-notes-font-size, 90%); padding-top: var(--gt-source-notes-padding, 4px); padding-bottom: var(--gt-source-notes-padding, 4px); padding-left: var(--gt-source-notes-padding-horizontal, 5px); padding-right: var(--gt-source-notes-padding-horizontal, 5px); text-align: left; }
+ #bwcsxoqklz .gt_footnote_marks { font-size: 75%; vertical-align: 0.4em; position: initial; }
+ #bwcsxoqklz .gt_asterisk { font-size: 100%; vertical-align: 0; }
+ #bwcsxoqklz .gt_table a { color: inherit; font-weight: inherit; text-decoration: underline; text-underline-position: under; text-underline-offset: auto; }
+
+</style>
+
+<table class="gt_table caption-top table table-sm table-striped small" data-quarto-bootstrap="false">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="gt_col_headings gt_spanner_row header">
+<th rowspan="2" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col"></th>
+<th colspan="3" id="transition" class="gt_center gt_columns_top_border gt_column_spanner_outer" data-quarto-table-cell-role="th" scope="colgroup"><span class="gt_column_spanner">transition</span></th>
+</tr>
+<tr class="gt_col_headings even">
+<th id="0" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">(1)</th>
+<th id="1" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">(2)</th>
+<th id="2" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">(3)</th>
+</tr>
+</thead>
+<tbody class="gt_table_body">
+<tr class="gt_group_heading_row odd">
+<th colspan="4" id="coef" class="gt_group_heading" data-quarto-table-cell-role="th" scope="colgroup">coef</th>
+</tr>
+<tr class="even">
+<th id="stub-1" class="gt_row gt_left gt_stub" data-quarto-table-cell-role="th" scope="row">distance_french</th>
+<td class="gt_row gt_center" headers="coef stub-1 transition 0">4.311*<br>
+(2.069)</td>
+<td class="gt_row gt_center" headers="coef stub-1 transition 1">2.265*<br>
+(0.988)</td>
+<td class="gt_row gt_center" headers="coef stub-1 transition 2">1.166<br>
+(0.901)</td>
+</tr>
+<tr class="odd">
+<th id="stub-2" class="gt_row gt_left gt_stub" data-quarto-table-cell-role="th" scope="row">Intercept</th>
+<td class="gt_row gt_center" headers="coef stub-2 transition 0">1867.406***<br>
+(18.874)</td>
+<td class="gt_row gt_center" headers="coef stub-2 transition 1"></td>
+<td class="gt_row gt_center" headers="coef stub-2 transition 2"></td>
+</tr>
+<tr class="gt_group_heading_row even">
+<th colspan="4" id="fe" class="gt_group_heading" data-quarto-table-cell-role="th" scope="colgroup">fe</th>
+</tr>
+<tr class="odd">
+<th id="stub-3" class="gt_row gt_left gt_stub" data-quarto-table-cell-role="th" scope="row">country</th>
+<td class="gt_row gt_center" headers="fe stub-3 transition 0">-</td>
+<td class="gt_row gt_center" headers="fe stub-3 transition 1">x</td>
+<td class="gt_row gt_center" headers="fe stub-3 transition 2">x</td>
+</tr>
+<tr class="gt_group_heading_row even">
+<th colspan="4" id="stats" class="gt_group_heading" data-quarto-table-cell-role="th" scope="colgroup">stats</th>
+</tr>
+<tr class="odd">
+<th id="stub-4" class="gt_row gt_left gt_stub" data-quarto-table-cell-role="th" scope="row">Observations</th>
+<td class="gt_row gt_center" headers="stats stub-4 transition 0">857</td>
+<td class="gt_row gt_center" headers="stats stub-4 transition 1">856</td>
+<td class="gt_row gt_center" headers="stats stub-4 transition 2">766</td>
+</tr>
+</tbody><tfoot>
+<tr class="gt_sourcenotes odd">
+<td colspan="4" class="gt_sourcenote"><span class="gt_from_md">Significance levels: * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001. Format of coefficient cell: Coefficient (Std. Error)</span></td>
+</tr>
+</tfoot>
+
+</table>
+
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>One extra step of linguistic distance goes together with a decline that started about four years later. Within countries, it is about two years. The last column is a warning: without France the estimate is about one year, and we can no longer distinguish it from zero. In this simple version, most of the evidence comes from differences <em>inside France</em>, where regions that spoke Breton, Basque or Alsatian were late. The paper itself uses more data and control variables.</p>
+</section>
+<section id="example-2-old-customs-and-fertility-today" class="level3" data-number="2.6.2">
+<h3 data-number="2.6.2" class="anchored" data-anchor-id="example-2-old-customs-and-fertility-today"><span class="header-section-number">2.6.2</span> Example 2: old customs and fertility today</h3>
+<p>The <em>Ethnographic Atlas</em> describes the traditional customs of 1,291 societies: how they farmed, whom they could marry, and who inherited <span class="citation" data-cites="murdock1999atlas kirby2016dplace">(<a href="../references.html#ref-murdock1999atlas" role="doc-biblioref">Murdock et al. 2025</a>; <a href="../references.html#ref-kirby2016dplace" role="doc-biblioref">Kirby et al. 2016</a>)</span>. Economists use it often. <span class="citation" data-cites="alesina2011plough">Alesina et al. (<a href="../references.html#ref-alesina2011plough" role="doc-biblioref">2011</a>)</span> show, for example, that places where people traditionally farmed with a <em>plough</em> have lower fertility today. Ploughing requires strength, so women and children were less useful on the field, and large families were less attractive.</p>
+<p>Each society is a <strong>point</strong> and fertility is measured per <strong>country</strong>. That is a job for the spatial join from above.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-11-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-11-1" role="tab" aria-controls="tabset-11-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-11-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-11-2" role="tab" aria-controls="tabset-11-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-11-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-11-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb48"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a>atlas <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"data/ethnographic_atlas.csv"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb48-2"><a href="#cb48-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_as_sf</span>(<span class="at">coords =</span> <span class="fu">c</span>(<span class="st">"lon"</span>, <span class="st">"lat"</span>), <span class="at">crs =</span> <span class="dv">4326</span>) <span class="sc">|&gt;</span></span>
+<span id="cb48-3"><a href="#cb48-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(plough)) <span class="sc">|&gt;</span></span>
+<span id="cb48-4"><a href="#cb48-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">has_plough =</span> plough <span class="sc">==</span> <span class="st">"Present"</span>)</span>
+<span id="cb48-5"><a href="#cb48-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb48-6"><a href="#cb48-6" aria-hidden="true" tabindex="-1"></a><span class="fu">sf_use_s2</span>(<span class="cn">FALSE</span>)                             <span class="co"># see the tip below</span></span>
+<span id="cb48-7"><a href="#cb48-7" aria-hidden="true" tabindex="-1"></a>by_country <span class="ot">&lt;-</span> atlas <span class="sc">|&gt;</span></span>
+<span id="cb48-8"><a href="#cb48-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_join</span>(countries, <span class="at">left =</span> <span class="cn">FALSE</span>) <span class="sc">|&gt;</span>        <span class="co"># in which country is each society?</span></span>
+<span id="cb48-9"><a href="#cb48-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_drop_geometry</span>() <span class="sc">|&gt;</span></span>
+<span id="cb48-10"><a href="#cb48-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">societies =</span> <span class="fu">n</span>(), <span class="at">share_plough =</span> <span class="fu">mean</span>(has_plough), <span class="at">tfr =</span> <span class="fu">first</span>(tfr), <span class="at">.by =</span> country) <span class="sc">|&gt;</span></span>
+<span id="cb48-11"><a href="#cb48-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>(tfr)</span>
+<span id="cb48-12"><a href="#cb48-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb48-13"><a href="#cb48-13" aria-hidden="true" tabindex="-1"></a>by_country <span class="sc">|&gt;</span> <span class="fu">arrange</span>(<span class="fu">desc</span>(societies)) <span class="sc">|&gt;</span> <span class="fu">head</span>(<span class="dv">5</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 5 × 4
+  country                          societies share_plough   tfr
+  &lt;chr&gt;                                &lt;int&gt;        &lt;dbl&gt; &lt;dbl&gt;
+1 United States                          189      0.00529  1.62
+2 Nigeria                                 62      0        4.48
+3 Canada                                  55      0.0182   1.27
+4 Democratic Republic of The Congo        51      0        6.05
+5 Russian Federation                      36      0.444    1.41</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb50"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb50-2"><a href="#cb50-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_sf</span>(<span class="at">data =</span> countries, <span class="at">fill =</span> col<span class="sc">$</span>mid, <span class="at">colour =</span> <span class="st">"white"</span>, <span class="at">linewidth =</span> <span class="fl">0.15</span>) <span class="sc">+</span></span>
+<span id="cb50-3"><a href="#cb50-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_sf</span>(<span class="at">data =</span> <span class="fu">arrange</span>(atlas, has_plough), <span class="fu">aes</span>(<span class="at">colour =</span> has_plough), <span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb50-4"><a href="#cb50-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"FALSE"</span> <span class="ot">=</span> col<span class="sc">$</span>blue, <span class="st">"TRUE"</span> <span class="ot">=</span> col<span class="sc">$</span>orange),</span>
+<span id="cb50-5"><a href="#cb50-5" aria-hidden="true" tabindex="-1"></a>                      <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"No plough"</span>, <span class="st">"Plough"</span>), <span class="at">name =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb50-6"><a href="#cb50-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">coord_sf</span>(<span class="at">crs =</span> <span class="st">"ESRI:54030"</span>, <span class="at">datum =</span> <span class="cn">NA</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-32-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Societies in the Ethnographic Atlas, by traditional use of the plough.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-11-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-11-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb51"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>atlas <span class="op">=</span> pd.read_csv(<span class="st">"data/ethnographic_atlas.csv"</span>).dropna(subset<span class="op">=</span>[<span class="st">"plough"</span>])</span>
+<span id="cb51-2"><a href="#cb51-2" aria-hidden="true" tabindex="-1"></a>atlas[<span class="st">"has_plough"</span>] <span class="op">=</span> atlas[<span class="st">"plough"</span>] <span class="op">==</span> <span class="st">"Present"</span></span>
+<span id="cb51-3"><a href="#cb51-3" aria-hidden="true" tabindex="-1"></a>atlas <span class="op">=</span> gpd.GeoDataFrame(atlas, geometry<span class="op">=</span>gpd.points_from_xy(atlas[<span class="st">"lon"</span>], atlas[<span class="st">"lat"</span>]), crs<span class="op">=</span><span class="dv">4326</span>)</span>
+<span id="cb51-4"><a href="#cb51-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb51-5"><a href="#cb51-5" aria-hidden="true" tabindex="-1"></a>by_country <span class="op">=</span> (</span>
+<span id="cb51-6"><a href="#cb51-6" aria-hidden="true" tabindex="-1"></a>    atlas.sjoin(countries, how<span class="op">=</span><span class="st">"inner"</span>)       <span class="co"># in which country is each society?</span></span>
+<span id="cb51-7"><a href="#cb51-7" aria-hidden="true" tabindex="-1"></a>    .groupby(<span class="st">"country"</span>)</span>
+<span id="cb51-8"><a href="#cb51-8" aria-hidden="true" tabindex="-1"></a>    .agg(societies<span class="op">=</span>(<span class="st">"id"</span>, <span class="st">"size"</span>), share_plough<span class="op">=</span>(<span class="st">"has_plough"</span>, <span class="st">"mean"</span>), tfr<span class="op">=</span>(<span class="st">"tfr"</span>, <span class="st">"first"</span>))</span>
+<span id="cb51-9"><a href="#cb51-9" aria-hidden="true" tabindex="-1"></a>    .dropna(subset<span class="op">=</span>[<span class="st">"tfr"</span>])</span>
+<span id="cb51-10"><a href="#cb51-10" aria-hidden="true" tabindex="-1"></a>    .reset_index()</span>
+<span id="cb51-11"><a href="#cb51-11" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb51-12"><a href="#cb51-12" aria-hidden="true" tabindex="-1"></a>by_country.sort_values(<span class="st">"societies"</span>, ascending<span class="op">=</span><span class="va">False</span>).head(<span class="dv">5</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>                              country  societies  share_plough     tfr
+130                     United States        189      0.005291  1.6165
+91                            Nigeria         62      0.000000  4.4820
+19                             Canada         55      0.018182  1.2700
+30   Democratic Republic of The Congo         51      0.000000  6.0510
+101                Russian Federation         36      0.444444  1.4100</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb53"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">7.2</span>, <span class="fl">4.2</span>))</span>
+<span id="cb53-2"><a href="#cb53-2" aria-hidden="true" tabindex="-1"></a>countries.to_crs(<span class="st">"ESRI:54030"</span>).plot(ax<span class="op">=</span>ax, color<span class="op">=</span>col[<span class="st">"mid"</span>], edgecolor<span class="op">=</span><span class="st">"white"</span>, linewidth<span class="op">=</span><span class="fl">0.2</span>)</span>
+<span id="cb53-3"><a href="#cb53-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> value, label, colour <span class="kw">in</span> [(<span class="va">False</span>, <span class="st">"No plough"</span>, col[<span class="st">"blue"</span>]), (<span class="va">True</span>, <span class="st">"Plough"</span>, col[<span class="st">"orange"</span>])]:</span>
+<span id="cb53-4"><a href="#cb53-4" aria-hidden="true" tabindex="-1"></a>    atlas[atlas[<span class="st">"has_plough"</span>] <span class="op">==</span> value].to_crs(<span class="st">"ESRI:54030"</span>).plot(ax<span class="op">=</span>ax, color<span class="op">=</span>colour, markersize<span class="op">=</span><span class="dv">5</span>, label<span class="op">=</span>label)</span>
+<span id="cb53-5"><a href="#cb53-5" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.legend(loc<span class="op">=</span><span class="st">"upper left"</span>, ncols<span class="op">=</span><span class="dv">2</span>, bbox_to_anchor<span class="op">=</span>(<span class="dv">0</span>, <span class="fl">1.1</span>), markerscale<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb53-6"><a href="#cb53-6" aria-hidden="true" tabindex="-1"></a>ax.set_axis_off()</span>
+<span id="cb53-7"><a href="#cb53-7" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02_spatial_data_files/figure-html/unnamed-chunk-34-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Societies in the Ethnographic Atlas, by traditional use of the plough.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-12-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-12-1" role="tab" aria-controls="tabset-12-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-12-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-12-2" role="tab" aria-controls="tabset-12-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-12-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-12-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb54"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a>by_country <span class="sc">|&gt;</span></span>
+<span id="cb54-2"><a href="#cb54-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">group =</span> <span class="fu">if_else</span>(share_plough <span class="sc">&gt;=</span> <span class="fl">0.5</span>, <span class="st">"Half or more used the plough"</span>, <span class="st">"Fewer than half"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb54-3"><a href="#cb54-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">countries =</span> <span class="fu">n</span>(), <span class="at">average_tfr =</span> <span class="fu">mean</span>(tfr), <span class="at">.by =</span> group)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 2 × 3
+  group                        countries average_tfr
+  &lt;chr&gt;                            &lt;int&gt;       &lt;dbl&gt;
+1 Fewer than half                     93        3.05
+2 Half or more used the plough        44        2.06</code></pre>
+</div>
+</div>
+</div>
+<div id="tabset-12-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-12-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb56"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a>by_country[<span class="st">"group"</span>] <span class="op">=</span> np.where(by_country[<span class="st">"share_plough"</span>] <span class="op">&gt;=</span> <span class="fl">0.5</span>,</span>
+<span id="cb56-2"><a href="#cb56-2" aria-hidden="true" tabindex="-1"></a>                               <span class="st">"Half or more used the plough"</span>, <span class="st">"Fewer than half"</span>)</span>
+<span id="cb56-3"><a href="#cb56-3" aria-hidden="true" tabindex="-1"></a>by_country.groupby(<span class="st">"group"</span>).agg(countries<span class="op">=</span>(<span class="st">"tfr"</span>, <span class="st">"size"</span>), average_tfr<span class="op">=</span>(<span class="st">"tfr"</span>, <span class="st">"mean"</span>)).reset_index()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>                          group  countries  average_tfr
+0               Fewer than half         93     3.047085
+1  Half or more used the plough         44     2.056818</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>R says “Loop 0 edge 57 crosses loop 115 edge 5”. What now?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>With longitude and latitude, <code>sf</code> calculates on a globe, and it is strict: some simplified borders on world maps cross themselves on a globe. <code>sf_use_s2(FALSE)</code> tells <code>sf</code> to treat the map as flat, which is what <code>geopandas</code> always does. For the question “is this point inside this country?” that is fine. For distances and areas, change to a CRS in metres instead.</p>
+</div>
+</div>
+</div>
+<p>Countries where the plough was common have fewer children per woman today, in line with the paper. Of course this comparison is far too simple: plough countries are mostly in Europe and Asia, and differ in many other ways.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Be careful with ethnographic data
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>The people who live somewhere today are not always descendants of the society on the map.</strong> The United States has the most societies in the Atlas, almost all of them Native American. <span class="citation" data-cites="giuliano2018ancestral">Giuliano and Nunn (<a href="../references.html#ref-giuliano2018ancestral" role="doc-biblioref">2018</a>)</span> solve this by linking the Atlas to the languages that people speak <em>today</em>, and offer their data for download.</li>
+<li><strong>A society is a point, but people live in areas.</strong> For language areas as polygons, use the digital version of the <em>Atlas of the World’s Languages</em> <span class="citation" data-cites="ranacher2025global">(<a href="../references.html#ref-ranacher2025global" role="doc-biblioref"><span class="nocase">Ranacher et al.</span> 2025</a>)</span>.</li>
+<li><strong>The descriptions were written by outsiders</strong>, mostly between 1850 and 1950. Categories are simplified, and some of the terms are outdated.</li>
+<li><strong>We lose a few societies.</strong> Points on small islands or on the coast can fall just outside the country borders on our simplified map. Always count your rows before and after a join.</li>
+</ul>
+</div>
+</div>
+</section>
+</section>
+<section id="when-your-data-are-very-large" class="level2" data-number="2.7">
+<h2 data-number="2.7" class="anchored" data-anchor-id="when-your-data-are-very-large"><span class="header-section-number">2.7</span> When your data are very large</h2>
+<p>The packages above easily handle tens of thousands of shapes. If you work with millions of points (for example, all buildings in a country), use DuckDB, a small database that runs on your laptop and reads spatial files without loading them completely into memory. In R, the package <code>duckspatial</code> works with <code>sf</code> objects; in Python, use <code>duckdb</code> with its spatial extension. For small data, <code>sf</code> and <code>geopandas</code> are simpler and just as fast.</p>
+</section>
+<section id="checklist" class="level2" data-number="2.8">
+<h2 data-number="2.8" class="anchored" data-anchor-id="checklist"><span class="header-section-number">2.8</span> Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox">Do all my layers have the same CRS?</label></li>
+<li><label><input type="checkbox">Did I use a CRS in metres for distances and areas?</label></li>
+<li><label><input type="checkbox">Did I plot the data to check that points and polygons are where they should be?</label></li>
+<li><label><input type="checkbox">Is the number of rows the same before and after a spatial join? (A point on a border, or overlapping polygons, can create duplicates.)</label></li>
+<li><label><input type="checkbox">Do the boundaries belong to the same year as the data?</label></li>
+<li><label><input type="checkbox">For rasters: do I need the sum or the mean?</label></li>
+</ul>
+</section>
+<section id="exercises" class="level2" data-number="2.9">
+<h2 data-number="2.9" class="anchored" data-anchor-id="exercises"><span class="header-section-number">2.9</span> Exercises</h2>
+<ol type="1">
+<li>Make a map of the <em>change</em> in fertility between 2010 and 2024. Which colour scale is appropriate now?</li>
+<li>Calculate the distance from each region to the nearest national capital. Is fertility higher further away?</li>
+<li>Download the WorldPop raster for Belgium and repeat the density exercise for Belgian NUTS-3 regions.</li>
+<li>In the <em>Ethnographic Atlas</em>, use <code>descent</code> instead of <code>plough</code>. Do countries with many matrilineal societies have higher or lower fertility? What else could explain the difference? (<span class="citation" data-cites="lowes2022kinship">Lowes (<a href="../references.html#ref-lowes2022kinship" role="doc-biblioref">2022</a>)</span> studies this question for Africa.)</li>
+<li>Add <code>km_wittenberg</code> to a regression of fertility in 2024, first without and then with country fixed effects. What changes, and why?</li>
+</ol>
+<p>Next: <a href="../notebooks/03_regression_fixed_effects.html">Regression and fixed effects</a>.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-alesina2011plough" class="csl-entry" role="listitem">
+Alesina, Alberto, Paola Giuliano, and Nathan Nunn. 2011. <span>“<span class="nocase">Fertility and the Plough</span>.”</span> <em>American Economic Review</em> 101 (3): 499–503. <a href="https://doi.org/10.1257/aer.101.3.499">https://doi.org/10.1257/aer.101.3.499</a>.
+</div>
+<div id="ref-becker2010tradeoff" class="csl-entry" role="listitem">
+Becker, Sascha O., Francesco Cinnirella, and Ludger Woessmann. 2010. <span>“<span class="nocase">The Trade-off between Fertility and Education: Evidence from before the Demographic Transition</span>.”</span> <em>Journal of Economic Growth</em> 15 (3): 177–204. <a href="https://doi.org/10.1007/s10887-010-9054-x">https://doi.org/10.1007/s10887-010-9054-x</a>.
+</div>
+<div id="ref-becker2009weber" class="csl-entry" role="listitem">
+Becker, Sascha O., and Ludger Woessmann. 2009. <span>“<span class="nocase">Was Weber Wrong? A Human Capital Theory of Protestant Economic History</span>.”</span> <em>Quarterly Journal of Economics</em> 124 (2): 531–96. <a href="https://doi.org/10.1162/qjec.2009.124.2.531">https://doi.org/10.1162/qjec.2009.124.2.531</a>.
+</div>
+<div id="ref-giuliano2018ancestral" class="csl-entry" role="listitem">
+Giuliano, Paola, and Nathan Nunn. 2018. <span>“<span class="nocase">Ancestral Characteristics of Modern Populations</span>.”</span> <em>Economic History of Developing Regions</em> 33 (1): 1–17. <a href="https://doi.org/10.1080/20780389.2018.1435267">https://doi.org/10.1080/20780389.2018.1435267</a>.
+</div>
+<div id="ref-kirby2016dplace" class="csl-entry" role="listitem">
+Kirby, Kathryn R., Russell D. Gray, Simon J. Greenhill, et al. 2016. <span>“<span class="nocase">D-PLACE: A Global Database of Cultural, Linguistic and Environmental Diversity</span>.”</span> <em>PLOS ONE</em> 11 (7): e0158391. <a href="https://doi.org/10.1371/journal.pone.0158391">https://doi.org/10.1371/journal.pone.0158391</a>.
+</div>
+<div id="ref-lowes2022kinship" class="csl-entry" role="listitem">
+Lowes, Sara. 2022. <em><span class="nocase">Kinship Structure and the Family: Evidence from the Matrilineal Belt</span></em>. NBER Working Paper No. 30509. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w30509">https://doi.org/10.3386/w30509</a>.
+</div>
+<div id="ref-murdock1999atlas" class="csl-entry" role="listitem">
+Murdock, George P., R. Textor, H. Barry III, D. R. White, J. P. Gray, and W. T. Divale. 2025. <em><span class="nocase">D-PLACE dataset derived from Murdock et al. 1999 <span>“Ethnographic Atlas”</span></span></em>. Dataset, version 3.3; Zenodo. <a href="https://doi.org/10.5281/zenodo.17984267">https://doi.org/10.5281/zenodo.17984267</a>.
+</div>
+<div id="ref-ranacher2025global" class="csl-entry" role="listitem">
+<span class="nocase">Ranacher, Peter, Robert Forkel, Nour Efrat-Kowalsky, et al.</span> 2025. <span>“<span class="nocase">A global and interoperable dataset of linguistic distributions derived from the Atlas of the World’s Languages</span>.”</span> <em>Scientific Data</em> 12 (1): 1466. <a href="https://doi.org/10.1038/s41597-025-05828-6">https://doi.org/10.1038/s41597-025-05828-6</a>.
+</div>
+<div id="ref-spolaore2021replication" class="csl-entry" role="listitem">
+Spolaore, Enrico, and Romain Wacziarg. 2021. <em><span class="nocase">Replication Package for <span>“Fertility and Modernity”</span></span></em>. Dataset; Zenodo. <a href="https://doi.org/10.5281/zenodo.5123362">https://doi.org/10.5281/zenodo.5123362</a>.
+</div>
+<div id="ref-spolaore2022fertility" class="csl-entry" role="listitem">
+Spolaore, Enrico, and Romain Wacziarg. 2022. <span>“<span class="nocase">Fertility and Modernity</span>.”</span> <em>The Economic Journal</em> 132 (642): 796–833. <a href="https://doi.org/10.1093/ej/ueab066">https://doi.org/10.1093/ej/ueab066</a>.
+</div>
+<div id="ref-worldpop2018" class="csl-entry" role="listitem">
+WorldPop, and Center for International Earth Science Information Network (CIESIN), Columbia University. 2018. <em><span class="nocase">Global High Resolution Population Denominators Project: Global 1 km Population, Individual Countries</span></em>. Dataset; University of Southampton. <a href="https://doi.org/10.5258/SOTON/WP00670">https://doi.org/10.5258/SOTON/WP00670</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../notebooks/01_getting_data.html" class="pagination-link" aria-label="Getting Data">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Getting Data</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../notebooks/03_regression_fixed_effects.html" class="pagination-link" aria-label="Regression and Fixed Effects">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Regression and Fixed Effects</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

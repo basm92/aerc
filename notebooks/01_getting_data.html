@@ -1,0 +1,2018 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>1&nbsp; Getting Data – Causes and consequences of declining fertility rates</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../notebooks/02_spatial_data.html" rel="next">
+<link href="../slides/example_presentation/example_presentation.pdf" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-3df297cc5e7c5d74465303dfc1761fba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notebooks/01_getting_data.html">Notebooks</a></li><li class="breadcrumb-item"><a href="../notebooks/01_getting_data.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Getting Data</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Causes and consequences of declining fertility rates</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/basm92/aerc" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Course Info</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../slides/example_presentation/example_presentation.pdf" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Example Presentation (PDF)</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Notebooks</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/01_getting_data.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Getting Data</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/02_spatial_data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Spatial Data</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/03_regression_fixed_effects.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Regression and Fixed Effects</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/04_regression_tables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Regression Tables</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#what-is-the-fertility-rate" id="toc-what-is-the-fertility-rate" class="nav-link active" data-scroll-target="#what-is-the-fertility-rate"><span class="header-section-number">1.1</span> What is “the” fertility rate?</a>
+  <ul class="collapse">
+  <li><a href="#a-trap-when-births-are-only-postponed" id="toc-a-trap-when-births-are-only-postponed" class="nav-link" data-scroll-target="#a-trap-when-births-are-only-postponed"><span class="header-section-number">1.1.1</span> A trap: when births are only postponed</a></li>
+  </ul></li>
+  <li><a href="#where-do-i-find-data" id="toc-where-do-i-find-data" class="nav-link" data-scroll-target="#where-do-i-find-data"><span class="header-section-number">1.2</span> Where do I find data?</a>
+  <ul class="collapse">
+  <li><a href="#births-fertility-and-population" id="toc-births-fertility-and-population" class="nav-link" data-scroll-target="#births-fertility-and-population"><span class="header-section-number">1.2.1</span> Births, fertility and population</a></li>
+  <li><a href="#work-policy-and-attitudes" id="toc-work-policy-and-attitudes" class="nav-link" data-scroll-target="#work-policy-and-attitudes"><span class="header-section-number">1.2.2</span> Work, policy and attitudes</a></li>
+  <li><a href="#language-culture-and-history" id="toc-language-culture-and-history" class="nav-link" data-scroll-target="#language-culture-and-history"><span class="header-section-number">1.2.3</span> Language, culture and history</a></li>
+  <li><a href="#places" id="toc-places" class="nav-link" data-scroll-target="#places"><span class="header-section-number">1.2.4</span> Places</a></li>
+  <li><a href="#do-not-forget-replication-packages" id="toc-do-not-forget-replication-packages" class="nav-link" data-scroll-target="#do-not-forget-replication-packages"><span class="header-section-number">1.2.5</span> Do not forget replication packages</a></li>
+  </ul></li>
+  <li><a href="#downloading-data-with-code" id="toc-downloading-data-with-code" class="nav-link" data-scroll-target="#downloading-data-with-code"><span class="header-section-number">1.3</span> Downloading data with code</a>
+  <ul class="collapse">
+  <li><a href="#the-easiest-way-read-a-file-from-the-internet" id="toc-the-easiest-way-read-a-file-from-the-internet" class="nav-link" data-scroll-target="#the-easiest-way-read-a-file-from-the-internet"><span class="header-section-number">1.3.1</span> The easiest way: read a file from the internet</a></li>
+  <li><a href="#country-data-the-world-bank" id="toc-country-data-the-world-bank" class="nav-link" data-scroll-target="#country-data-the-world-bank"><span class="header-section-number">1.3.2</span> Country data: the World Bank</a></li>
+  <li><a href="#dutch-municipalities-statistics-netherlands" id="toc-dutch-municipalities-statistics-netherlands" class="nav-link" data-scroll-target="#dutch-municipalities-statistics-netherlands"><span class="header-section-number">1.3.3</span> Dutch municipalities: Statistics Netherlands</a></li>
+  </ul></li>
+  <li><a href="#building-a-panel-of-european-regions" id="toc-building-a-panel-of-european-regions" class="nav-link" data-scroll-target="#building-a-panel-of-european-regions"><span class="header-section-number">1.4</span> Building a panel of European regions</a>
+  <ul class="collapse">
+  <li><a href="#step-1-download-each-variable" id="toc-step-1-download-each-variable" class="nav-link" data-scroll-target="#step-1-download-each-variable"><span class="header-section-number">1.4.1</span> Step 1: download each variable</a></li>
+  <li><a href="#step-2-look-for-strange-values" id="toc-step-2-look-for-strange-values" class="nav-link" data-scroll-target="#step-2-look-for-strange-values"><span class="header-section-number">1.4.2</span> Step 2: look for strange values</a></li>
+  <li><a href="#step-3-combine" id="toc-step-3-combine" class="nav-link" data-scroll-target="#step-3-combine"><span class="header-section-number">1.4.3</span> Step 3: combine</a></li>
+  <li><a href="#step-4-do-the-codes-match-the-map" id="toc-step-4-do-the-codes-match-the-map" class="nav-link" data-scroll-target="#step-4-do-the-codes-match-the-map"><span class="header-section-number">1.4.4</span> Step 4: do the codes match the map?</a></li>
+  <li><a href="#step-5-how-complete-is-the-panel" id="toc-step-5-how-complete-is-the-panel" class="nav-link" data-scroll-target="#step-5-how-complete-is-the-panel"><span class="header-section-number">1.4.5</span> Step 5: how complete is the panel?</a></li>
+  <li><a href="#step-6-save" id="toc-step-6-save" class="nav-link" data-scroll-target="#step-6-save"><span class="header-section-number">1.4.6</span> Step 6: save</a></li>
+  </ul></li>
+  <li><a href="#citing-your-data" id="toc-citing-your-data" class="nav-link" data-scroll-target="#citing-your-data"><span class="header-section-number">1.5</span> Citing your data</a></li>
+  <li><a href="#checklist" id="toc-checklist" class="nav-link" data-scroll-target="#checklist"><span class="header-section-number">1.6</span> Checklist</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">1.7</span> Exercises</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notebooks/01_getting_data.html">Notebooks</a></li><li class="breadcrumb-item"><a href="../notebooks/01_getting_data.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Getting Data</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Getting Data</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Run this notebook yourself
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Download the <a href="https://github.com/basm92/aerc">course repository</a> (green <em>Code</em> button, then <em>Download ZIP</em>), open the folder as a project in Positron, RStudio or VS Code, and run this set-up code first. It only sets the colours and style of the figures. The packages you need are listed in <a href="https://github.com/basm92/aerc/blob/main/requirements.md">requirements.md</a>.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(<span class="st">"notebooks/_common.R"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="bu">exec</span>(<span class="bu">open</span>(<span class="st">"notebooks/_common.py"</span>).read())</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>Every empirical paper starts with the same question: which data can answer my research question? For fertility there is a lot of choice, and most of it is free. This notebook gives an overview of the sources that researchers use, and shows how to download the most important ones with a few lines of code. At the end you have a dataset of European regions, which we use in the other notebooks.</p>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>What you will learn
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>What a fertility rate measures, and when it misleads</li>
+<li>Which data sources exist, who uses them, and how to get access</li>
+<li>How to download data directly from R or Python</li>
+<li>How to combine several sources into one panel dataset</li>
+<li>How to find mistakes in the data, and how to cite your sources</li>
+</ol>
+</div>
+</div>
+<section id="what-is-the-fertility-rate" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="what-is-the-fertility-rate"><span class="header-section-number">1.1</span> What is “the” fertility rate?</h2>
+<p>There are several measures. Choose one that fits your question.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>What it says</th>
+<th>Good for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Number of births</strong></td>
+<td>How many babies were born</td>
+<td>Almost nothing on its own: big places have more births</td>
+</tr>
+<tr class="even">
+<td><strong>Crude birth rate</strong></td>
+<td>Births per 1,000 inhabitants</td>
+<td>Quick comparisons. Depends on how many young women live in a place</td>
+</tr>
+<tr class="odd">
+<td><strong>Total fertility rate (TFR)</strong></td>
+<td>Children per woman, if she had the birth rates of <em>this year</em> during her whole life</td>
+<td>Comparing places and years. By far the most used</td>
+</tr>
+<tr class="even">
+<td><strong>Completed (cohort) fertility</strong></td>
+<td>Children that women born in a certain year really had</td>
+<td>Long-run changes. Only known when women are about 45 to 50</td>
+</tr>
+<tr class="odd">
+<td><strong>Mean age at (first) birth</strong></td>
+<td>When women have children</td>
+<td>Studying postponement</td>
+</tr>
+<tr class="even">
+<td><strong>Childlessness, births by order</strong></td>
+<td>Whether women have no, one, two or more children</td>
+<td>Studying <em>which</em> decision changes: having a first child, or another one</td>
+</tr>
+</tbody>
+</table>
+<p>A population replaces itself, without migration, when the TFR is about 2.1.</p>
+<section id="a-trap-when-births-are-only-postponed" class="level3" data-number="1.1.1">
+<h3 data-number="1.1.1" class="anchored" data-anchor-id="a-trap-when-births-are-only-postponed"><span class="header-section-number">1.1.1</span> A trap: when births are only postponed</h3>
+<p>The TFR is not the experience of any real woman. It combines women of different ages in one year. If all women decide to have their children a few years <em>later</em>, but still have the same number, the TFR falls for a while and then recovers. This is called the <strong>tempo effect</strong> <span class="citation" data-cites="bongaarts1998quantum">(<a href="../references.html#ref-bongaarts1998quantum" role="doc-biblioref">Bongaarts and Feeney 1998</a>)</span>.</p>
+<p>In the simulation below, every generation has exactly two children. The only thing that changes is the average age at birth, which rises from 26 to 31.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the simulation and the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>mean_age <span class="ot">&lt;-</span> <span class="cf">function</span>(born) <span class="fu">pmin</span>(<span class="fu">pmax</span>(<span class="dv">26</span> <span class="sc">+</span> (born <span class="sc">-</span> <span class="dv">1960</span>) <span class="sc">/</span> <span class="dv">20</span> <span class="sc">*</span> <span class="dv">5</span>, <span class="dv">26</span>), <span class="dv">31</span>)  <span class="co"># rises from 26 to 31</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>tempo <span class="ot">&lt;-</span> <span class="fu">expand_grid</span>(<span class="at">year =</span> <span class="dv">1970</span><span class="sc">:</span><span class="dv">2030</span>, <span class="at">age =</span> <span class="dv">13</span><span class="sc">:</span><span class="dv">50</span>) <span class="sc">|&gt;</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">births =</span> <span class="dv">2</span> <span class="sc">*</span> <span class="fu">dnorm</span>(age, <span class="fu">mean_age</span>(year <span class="sc">-</span> age), <span class="dv">4</span>)) <span class="sc">|&gt;</span>   <span class="co"># each generation: 2 children</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">tfr =</span> <span class="fu">sum</span>(births), <span class="at">.by =</span> year)</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(tempo, <span class="fu">aes</span>(year, tfr)) <span class="sc">+</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">2</span>, <span class="at">colour =</span> col<span class="sc">$</span>orange, <span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">colour =</span> col<span class="sc">$</span>blue, <span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">"text"</span>, <span class="at">x =</span> <span class="dv">1971</span>, <span class="at">y =</span> <span class="fl">2.06</span>, <span class="at">label =</span> <span class="st">"Children per woman in every generation"</span>, <span class="at">hjust =</span> <span class="dv">0</span>,</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>           <span class="at">colour =</span> col<span class="sc">$</span>ink, <span class="at">size =</span> <span class="fl">3.6</span>) <span class="sc">+</span></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">"text"</span>, <span class="at">x =</span> <span class="dv">1999</span>, <span class="at">y =</span> <span class="fl">1.52</span>, <span class="at">label =</span> <span class="st">"TFR in that year"</span>, <span class="at">colour =</span> col<span class="sc">$</span>ink, <span class="at">size =</span> <span class="fl">3.6</span>) <span class="sc">+</span></span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">coord_cartesian</span>(<span class="at">ylim =</span> <span class="fu">c</span>(<span class="fl">1.4</span>, <span class="fl">2.15</span>)) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="st">"Children per woman"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="01_getting_data_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Simulated data. Every woman has two children, but later generations have them later.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the simulation and the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> mean_age(born):                                      <span class="co"># rises from 26 to 31</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.clip(<span class="dv">26</span> <span class="op">+</span> (born <span class="op">-</span> <span class="dv">1960</span>) <span class="op">/</span> <span class="dv">20</span> <span class="op">*</span> <span class="dv">5</span>, <span class="dv">26</span>, <span class="dv">31</span>)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>ages, years <span class="op">=</span> np.arange(<span class="dv">13</span>, <span class="dv">51</span>), np.arange(<span class="dv">1970</span>, <span class="dv">2031</span>)</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> birth_rate(year):                                    <span class="co"># each generation: 2 children</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>    z <span class="op">=</span> (ages <span class="op">-</span> mean_age(year <span class="op">-</span> ages)) <span class="op">/</span> <span class="dv">4</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="dv">2</span> <span class="op">*</span> np.exp(<span class="op">-</span>z<span class="op">**</span><span class="dv">2</span> <span class="op">/</span> <span class="dv">2</span>) <span class="op">/</span> (<span class="dv">4</span> <span class="op">*</span> np.sqrt(<span class="dv">2</span> <span class="op">*</span> np.pi))</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>tfr <span class="op">=</span> [birth_rate(year).<span class="bu">sum</span>() <span class="cf">for</span> year <span class="kw">in</span> years]</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">7.2</span>, <span class="fl">3.6</span>))</span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.axhline(<span class="dv">2</span>, color<span class="op">=</span>col[<span class="st">"orange"</span>], lw<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.plot(years, tfr, color<span class="op">=</span>col[<span class="st">"blue"</span>], lw<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.text(<span class="dv">1971</span>, <span class="fl">2.04</span>, <span class="st">"Children per woman in every generation"</span>, color<span class="op">=</span>col[<span class="st">"ink"</span>])</span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.text(<span class="dv">1999</span>, <span class="fl">1.5</span>, <span class="st">"TFR in that year"</span>, color<span class="op">=</span>col[<span class="st">"ink"</span>], ha<span class="op">=</span><span class="st">"center"</span>)</span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.<span class="bu">set</span>(ylim<span class="op">=</span>(<span class="fl">1.4</span>, <span class="fl">2.15</span>), ylabel<span class="op">=</span><span class="st">"Children per woman"</span>)</span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="01_getting_data_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Simulated data. Every woman has two children, but later generations have them later.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>The TFR drops well below two for decades, although nobody has fewer children. In real data, postponement and having fewer children happen at the same time. So always look at the age at birth as well, and be careful with the word “decline” when you have only a few years of data. For the most recent decades, however, <span class="citation" data-cites="geruso2026likelihood">Geruso and Spears (<a href="../references.html#ref-geruso2026likelihood" role="doc-biblioref">2026</a>)</span> show that generations with low fertility have really had fewer children: there was no recovery.</p>
+</section>
+</section>
+<section id="where-do-i-find-data" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="where-do-i-find-data"><span class="header-section-number">1.2</span> Where do I find data?</h2>
+<p>The tables below list sources by theme. The last column names a paper from our <a href="../references.html">reading list</a> that uses the source, if we could confirm it. Reading how others use a source is the fastest way to learn what you can do with it. <strong>Open</strong> means that you can download without an account.</p>
+<section id="births-fertility-and-population" class="level3" data-number="1.2.1">
+<h3 data-number="1.2.1" class="anchored" data-anchor-id="births-fertility-and-population"><span class="header-section-number">1.2.1</span> Births, fertility and population</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>What</th>
+<th>Where and when</th>
+<th>Access</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://ec.europa.eu/eurostat/web/main/data/database">Eurostat</a> <span class="citation" data-cites="eurostat_find2 eurostat_find3">(<a href="../references.html#ref-eurostat_find2" role="doc-biblioref">Eurostat 2026a</a>, <a href="../references.html#ref-eurostat_find3" role="doc-biblioref">2026b</a>)</span></td>
+<td>TFR, age at birth, and many economic variables</td>
+<td>EU regions: NUTS-2 from 1990, NUTS-3 from 2013</td>
+<td>Open</td>
+<td><span class="citation" data-cites="matysiak2021great">Matysiak et al. (<a href="../references.html#ref-matysiak2021great" role="doc-biblioref">2021</a>)</span></td>
+</tr>
+<tr class="even">
+<td><a href="https://databank.worldbank.org/source/world-development-indicators">World Development Indicators</a> <span class="citation" data-cites="worldbank2026wdi">(<a href="../references.html#ref-worldbank2026wdi" role="doc-biblioref">World Bank 2026</a>)</span></td>
+<td>TFR, teenage births, contraception, women’s work, GDP</td>
+<td>Countries, from 1960</td>
+<td>Open</td>
+<td><span class="citation" data-cites="doepke2023economics">Doepke et al. (<a href="../references.html#ref-doepke2023economics" role="doc-biblioref">2023</a>)</span>; <span class="citation" data-cites="gobbi2026family">Gobbi et al. (<a href="../references.html#ref-gobbi2026family" role="doc-biblioref">2026</a>)</span>; <span class="citation" data-cites="ewald2026pension">Ewald and Puhani (<a href="../references.html#ref-ewald2026pension" role="doc-biblioref">2026</a>)</span></td>
+</tr>
+<tr class="odd">
+<td><a href="https://population.un.org/wpp/">World Population Prospects</a> <span class="citation" data-cites="un2024wpp">(<a href="../references.html#ref-un2024wpp" role="doc-biblioref">United Nations Population Division 2024</a>)</span></td>
+<td>TFR, age structure, projections</td>
+<td>Countries, 1950 to 2100</td>
+<td>Open</td>
+<td><span class="citation" data-cites="ewald2026pension">Ewald and Puhani (<a href="../references.html#ref-ewald2026pension" role="doc-biblioref">2026</a>)</span></td>
+</tr>
+<tr class="even">
+<td><a href="https://www.humanfertility.org">Human Fertility Database</a> <span class="citation" data-cites="hfd">(<a href="../references.html#ref-hfd" role="doc-biblioref">Human Fertility Database 2026</a>)</span></td>
+<td>Fertility by age, generation and birth order. Very high quality</td>
+<td>Mostly high-income countries, long series</td>
+<td>Free registration</td>
+<td><span class="citation" data-cites="doepke2023economics">Doepke et al. (<a href="../references.html#ref-doepke2023economics" role="doc-biblioref">2023</a>)</span></td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.fertilitydata.org">Human Fertility Collection</a> <span class="citation" data-cites="hfc">(<a href="../references.html#ref-hfc" role="doc-biblioref">Human Fertility Collection 2026</a>)</span></td>
+<td>As above, for more countries, less strictly checked</td>
+<td>Countries</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="https://ourworldindata.org/fertility-rate">Our World in Data</a> <span class="citation" data-cites="owid_fertility">(<a href="../references.html#ref-owid_fertility" role="doc-biblioref">Our World in Data 2026</a>)</span></td>
+<td>Long series that combine several sources</td>
+<td>Countries, some from the 18th or 19th century</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="https://opendata.cbs.nl/statline/">Statistics Netherlands</a> <span class="citation" data-cites="cbs37201">(<a href="../references.html#ref-cbs37201" role="doc-biblioref">Statistics Netherlands (CBS) 2026</a>)</span></td>
+<td>TFR and age at birth</td>
+<td>Every Dutch municipality, from 1988</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="https://dhsprogram.com/data/">Demographic and Health Surveys</a> <span class="citation" data-cites="dhs">(<a href="../references.html#ref-dhs" role="doc-biblioref">ICF 2026</a>)</span></td>
+<td>Interviews with women: births, desired family size, contraception</td>
+<td>More than 80 low- and middle-income countries, from the 1980s</td>
+<td>Regional averages open; individual data after registration</td>
+<td><span class="citation" data-cites="delacroix2017density"><span class="nocase">de la Croix and Gobbi</span> (<a href="../references.html#ref-delacroix2017density" role="doc-biblioref">2017</a>)</span>; <span class="citation" data-cites="kleven2025atlas">Kleven et al. (<a href="../references.html#ref-kleven2025atlas" role="doc-biblioref">2025</a>)</span>; <span class="citation" data-cites="lowes2022kinship">Lowes (<a href="../references.html#ref-lowes2022kinship" role="doc-biblioref">2022</a>)</span></td>
+</tr>
+<tr class="odd">
+<td><a href="https://wonder.cdc.gov/natality.html">US birth records</a></td>
+<td>All births, by state and large county</td>
+<td>United States</td>
+<td>Open</td>
+<td><span class="citation" data-cites="dench2024dobbs">Dench et al. (<a href="../references.html#ref-dench2024dobbs" role="doc-biblioref">2024</a>)</span></td>
+</tr>
+<tr class="even">
+<td>US county births <span class="citation" data-cites="bailey2026natality">(<a href="../references.html#ref-bailey2026natality" role="doc-biblioref">Bailey et al. 2026</a>)</span></td>
+<td>Births and deaths</td>
+<td>US counties, 1915 to 2007</td>
+<td>Free account</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="https://international.ipums.org">IPUMS International</a> <span class="citation" data-cites="ipumsi2025">(<a href="../references.html#ref-ipumsi2025" role="doc-biblioref"><span class="nocase">Ruggles et al.</span> 2025</a>)</span></td>
+<td>Individual records from censuses</td>
+<td>Countries worldwide</td>
+<td>Free registration</td>
+<td><span class="citation" data-cites="kleven2025atlas">Kleven et al. (<a href="../references.html#ref-kleven2025atlas" role="doc-biblioref">2025</a>)</span></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="work-policy-and-attitudes" class="level3" data-number="1.2.2">
+<h3 data-number="1.2.2" class="anchored" data-anchor-id="work-policy-and-attitudes"><span class="header-section-number">1.2.2</span> Work, policy and attitudes</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>What</th>
+<th>Where and when</th>
+<th>Access</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.oecd.org/en/data/datasets/oecd-family-database.html">OECD Family Database</a> <span class="citation" data-cites="oecdfamily">(<a href="../references.html#ref-oecdfamily" role="doc-biblioref">OECD 2026</a>)</span></td>
+<td>Child care, parental leave, family spending, childlessness</td>
+<td>OECD countries</td>
+<td>Open (Excel files)</td>
+<td><span class="citation" data-cites="doepke2023economics">Doepke et al. (<a href="../references.html#ref-doepke2023economics" role="doc-biblioref">2023</a>)</span></td>
+</tr>
+<tr class="even">
+<td>European Parenting Leave Policies <span class="citation" data-cites="spitzer2026eplp">(<a href="../references.html#ref-spitzer2026eplp" role="doc-biblioref">Spitzer et al. 2026</a>)</span></td>
+<td>Length of maternity, paternity and parental leave</td>
+<td>21 European countries, 1970 to 2024</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ggp-i.org/data/">Generations and Gender Survey</a> <span class="citation" data-cites="ggp">(<a href="../references.html#ref-ggp" role="doc-biblioref">Generations and Gender Programme 2026</a>)</span></td>
+<td>Does each partner want a child? Who does the housework?</td>
+<td>Mostly European countries</td>
+<td>Free registration</td>
+<td><span class="citation" data-cites="doepke2019bargaining">Doepke and Kindermann (<a href="../references.html#ref-doepke2019bargaining" role="doc-biblioref">2019</a>)</span></td>
+</tr>
+<tr class="even">
+<td><a href="https://childpenaltyatlas.org">Child Penalty Atlas</a></td>
+<td>Effect of a first child on employment of mothers and fathers</td>
+<td>134 countries</td>
+<td>Website</td>
+<td><span class="citation" data-cites="kleven2025atlas">Kleven et al. (<a href="../references.html#ref-kleven2025atlas" role="doc-biblioref">2025</a>)</span></td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.worldvaluessurvey.org">World Values Survey</a> <span class="citation" data-cites="wvs">(<a href="../references.html#ref-wvs" role="doc-biblioref">World Values Survey Association 2026</a>)</span> and <a href="https://europeanvaluesstudy.eu">European Values Study</a> <span class="citation" data-cites="evs">(<a href="../references.html#ref-evs" role="doc-biblioref">European Values Study 2026</a>)</span></td>
+<td>Opinions on family, gender, religion</td>
+<td>Countries, from 1981</td>
+<td>See website</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>House prices, wages, unemployment and education by region are in the Eurostat database and at national statistical offices.</p>
+</section>
+<section id="language-culture-and-history" class="level3" data-number="1.2.3">
+<h3 data-number="1.2.3" class="anchored" data-anchor-id="language-culture-and-history"><span class="header-section-number">1.2.3</span> Language, culture and history</h3>
+<p>These sources are less well known, but they offer some of the most original research ideas. Almost all of them have <strong>coordinates or areas</strong>, so that you can combine them with modern data on the basis of location. The <a href="../notebooks/02_spatial_data.html#linguistic-and-ethnographic-data">next notebook</a> shows how.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>What</th>
+<th>Unit</th>
+<th>Access</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ethnographic Atlas, from <a href="https://d-place.org">D-PLACE</a> <span class="citation" data-cites="murdock1999atlas kirby2016dplace">(<a href="../references.html#ref-murdock1999atlas" role="doc-biblioref">Murdock et al. 2025</a>; <a href="../references.html#ref-kirby2016dplace" role="doc-biblioref">Kirby et al. 2016</a>)</span></td>
+<td>Traditional farming, marriage, inheritance, family structure</td>
+<td>1,291 societies (points)</td>
+<td>Open</td>
+<td><span class="citation" data-cites="alesina2013origins">Alesina et al. (<a href="../references.html#ref-alesina2013origins" role="doc-biblioref">2013</a>)</span>; <span class="citation" data-cites="enke2019kinship">Enke (<a href="../references.html#ref-enke2019kinship" role="doc-biblioref">2019</a>)</span>; <span class="citation" data-cites="schulz2019church">Schulz et al. (<a href="../references.html#ref-schulz2019church" role="doc-biblioref">2019</a>)</span></td>
+</tr>
+<tr class="even">
+<td><a href="https://nathannunn.arts.ubc.ca/data/">Ancestral characteristics</a> <span class="citation" data-cites="giuliano2018ancestral">(<a href="../references.html#ref-giuliano2018ancestral" role="doc-biblioref">Giuliano and Nunn 2018</a>)</span></td>
+<td>The Ethnographic Atlas, linked to the languages that people speak today</td>
+<td>Countries and districts</td>
+<td>Open</td>
+<td><span class="citation" data-cites="gobbi2026family">Gobbi et al. (<a href="../references.html#ref-gobbi2026family" role="doc-biblioref">2026</a>)</span></td>
+</tr>
+<tr class="odd">
+<td>Atlas of the World’s Languages <span class="citation" data-cites="asher2026glottography ranacher2025global">(<a href="../references.html#ref-asher2026glottography" role="doc-biblioref">The Glottography Consortium 2026</a>; <a href="../references.html#ref-ranacher2025global" role="doc-biblioref"><span class="nocase">Ranacher et al.</span> 2025</a>)</span></td>
+<td>Where languages are spoken</td>
+<td>Language areas (polygons)</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="https://glottolog.org">Glottolog</a> <span class="citation" data-cites="glottolog2026">(<a href="../references.html#ref-glottolog2026" role="doc-biblioref">Hammarström et al. 2026</a>)</span></td>
+<td>All languages, their family tree and location</td>
+<td>Languages (points)</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="https://wals.info">WALS</a> <span class="citation" data-cites="wals">(<a href="../references.html#ref-wals" role="doc-biblioref">Dryer and Haspelmath 2024</a>)</span> and <a href="https://grambank.clld.org">Grambank</a> <span class="citation" data-cites="skirgard2023grambank">(<a href="../references.html#ref-skirgard2023grambank" role="doc-biblioref"><span class="nocase">Skirgård et al.</span> 2023</a>)</span></td>
+<td>Grammar, such as gendered nouns or a future tense</td>
+<td>Languages (points)</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="https://icr.ethz.ch/data/epr/geoepr/">GeoEPR</a> <span class="citation" data-cites="vogt2015epr">(<a href="../references.html#ref-vogt2015epr" role="doc-biblioref">Vogt et al. 2015</a>)</span></td>
+<td>Areas of politically relevant ethnic groups</td>
+<td>Polygons, from 1946</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Ethnic, linguistic and religious diversity <span class="citation" data-cites="alesina2003fractionalization">(<a href="../references.html#ref-alesina2003fractionalization" role="doc-biblioref">Alesina et al. 2003</a>)</span></td>
+<td>How likely it is that two people belong to different groups</td>
+<td>Countries</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Genetic and linguistic distance <span class="citation" data-cites="spolaore2009diffusion">(<a href="../references.html#ref-spolaore2009diffusion" role="doc-biblioref">Spolaore and Wacziarg 2009</a>)</span></td>
+<td>How closely the populations of two countries are related</td>
+<td>Pairs of countries</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="https://gps.econ.uni-bonn.de">Global Preferences Survey</a> <span class="citation" data-cites="falk2018global">(<a href="../references.html#ref-falk2018global" role="doc-biblioref">Falk et al. 2018</a>)</span></td>
+<td>Patience, trust, willingness to take risks</td>
+<td>76 countries</td>
+<td>On request</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Princeton European Fertility Project <span class="citation" data-cites="coale1986decline">(<a href="../references.html#ref-coale1986decline" role="doc-biblioref">Coale and Watkins 1986</a>)</span>, in <span class="citation" data-cites="spolaore2021replication">Spolaore and Wacziarg (<a href="../references.html#ref-spolaore2021replication" role="doc-biblioref">2021</a>)</span></td>
+<td>Fertility within marriage, linguistic distance</td>
+<td>European regions, 1831 to 1970</td>
+<td>Open</td>
+<td><span class="citation" data-cites="spolaore2022fertility">Spolaore and Wacziarg (<a href="../references.html#ref-spolaore2022fertility" role="doc-biblioref">2022</a>)</span></td>
+</tr>
+<tr class="odd">
+<td>Historical Database of Dutch Municipalities <span class="citation" data-cites="mourits2026hdng">(<a href="../references.html#ref-mourits2026hdng" role="doc-biblioref">Mourits et al. 2026</a>)</span></td>
+<td>Births, religion, occupations</td>
+<td>Dutch municipalities, 19th and 20th century</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="https://www.populationspast.org">Populations Past</a> <span class="citation" data-cites="reid2025populations">(<a href="../references.html#ref-reid2025populations" role="doc-biblioref">Reid et al. 2025</a>)</span></td>
+<td>Fertility, mortality, occupations</td>
+<td>British districts, 1851 to 1911</td>
+<td>Open</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Prussian Economic History Database <span class="citation" data-cites="becker2014ipehd">(<a href="../references.html#ref-becker2014ipehd" role="doc-biblioref">Becker et al. 2014</a>)</span></td>
+<td>Schools, religion, births. The same authors study education and fertility in 1849 <span class="citation" data-cites="becker2010tradeoff">(<a href="../references.html#ref-becker2010tradeoff" role="doc-biblioref">Becker et al. 2010</a>)</span></td>
+<td>Prussian counties, 19th century</td>
+<td>Website</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>How can you use such data? Some ideas from the literature:</p>
+<ul>
+<li><p><strong>Language as a measure of contact.</strong> Ideas spread more easily between people who understand each other. <span class="citation" data-cites="spolaore2022fertility">Spolaore and Wacziarg (<a href="../references.html#ref-spolaore2022fertility" role="doc-biblioref">2022</a>)</span> use the distance between languages to explain why fertility declined earlier in some European regions than in others.</p></li>
+<li><p><strong>Grammar as a trace of culture.</strong> <span class="citation" data-cites="galor2020linguistic">Galor et al. (<a href="../references.html#ref-galor2020linguistic" role="doc-biblioref">2020</a>)</span> study whether languages with grammatical gender, or with a separate future tense, are related to education.</p></li>
+<li><p><strong>Old customs that persist.</strong> <span class="citation" data-cites="alesina2011plough">Alesina et al. (<a href="../references.html#ref-alesina2011plough" role="doc-biblioref">2011</a>)</span> relate traditional farming methods to fertility today, and <span class="citation" data-cites="gay2026revolutionary">Gay et al. (<a href="../references.html#ref-gay2026revolutionary" role="doc-biblioref">2026</a>)</span> study how inheritance rules changed the number of children in France.</p></li>
+<li><p><strong>Stories.</strong> <span class="citation" data-cites="michalopoulos2021folklore">Michalopoulos and Xue (<a href="../references.html#ref-michalopoulos2021folklore" role="doc-biblioref">2021</a>)</span> collect the traditional stories of about 1,000 societies, and use them to measure old values, such as ideas about men and women.</p></li>
+</ul>
+<p>One critical note: historical data were often collected for another purpose, and the methods were not always sound. <span class="citation" data-cites="brown2007regional">BROWN and GUINNANE (<a href="../references.html#ref-brown2007regional" role="doc-biblioref">2007</a>)</span> discuss the problems in the statistics of the Princeton project. Read about the origin of your data before you use them.</p>
+</section>
+<section id="places" class="level3" data-number="1.2.4">
+<h3 data-number="1.2.4" class="anchored" data-anchor-id="places"><span class="header-section-number">1.2.4</span> Places</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>What</th>
+<th>Access</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://ec.europa.eu/eurostat/web/gisco/geodata">GISCO</a> <span class="citation" data-cites="gisco2024">(<a href="../references.html#ref-gisco2024" role="doc-biblioref">Eurostat GISCO 2024</a>)</span></td>
+<td>Borders of European regions and of all countries</td>
+<td>Open</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.geoboundaries.org">geoBoundaries</a> <span class="citation" data-cites="runfola2020geoboundaries">(<a href="../references.html#ref-runfola2020geoboundaries" role="doc-biblioref">Runfola et al. 2020</a>)</span></td>
+<td>Borders of provinces and districts worldwide</td>
+<td>Open</td>
+</tr>
+<tr class="odd">
+<td><a href="https://hub.worldpop.org">WorldPop</a> <span class="citation" data-cites="worldpop2018">(<a href="../references.html#ref-worldpop2018" role="doc-biblioref">WorldPop and Center for International Earth Science Information Network (CIESIN), Columbia University 2018</a>)</span></td>
+<td>Population per square kilometre, from 2000</td>
+<td>Open</td>
+</tr>
+<tr class="even">
+<td>Night lights <span class="citation" data-cites="li2020nightlight">(<a href="../references.html#ref-li2020nightlight" role="doc-biblioref">Li et al. 2020</a>)</span></td>
+<td>Light at night, often used as a measure of economic activity, from 1992</td>
+<td>Open</td>
+</tr>
+<tr class="odd">
+<td>CRU climate data <span class="citation" data-cites="harris2020cru">(<a href="../references.html#ref-harris2020cru" role="doc-biblioref">Harris et al. 2020</a>)</span></td>
+<td>Monthly temperature and rainfall worldwide, from 1901</td>
+<td>Open</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="do-not-forget-replication-packages" class="level3" data-number="1.2.5">
+<h3 data-number="1.2.5" class="anchored" data-anchor-id="do-not-forget-replication-packages"><span class="header-section-number">1.2.5</span> Do not forget replication packages</h3>
+<p>Many journals require that authors publish their data and code. This is often the fastest route to a good dataset, and a good way to learn. Look for “replication package” or “data” on the page of the article. Some that are close to our topic:</p>
+<ul>
+<li><span class="citation" data-cites="schaller2020local">Schaller et al. (<a href="../references.html#ref-schaller2020local" role="doc-biblioref">2020</a>)</span>: births and income in American counties, 1937 to 2016 (<a href="https://doi.org/10.3886/E120558V1">package</a>, free account)</li>
+<li><span class="citation" data-cites="maestas2023effect">Maestas et al. (<a href="../references.html#ref-maestas2023effect" role="doc-biblioref">2023</a>)</span>: ageing and growth in American states (<a href="https://doi.org/10.3886/E173781V1">package</a>, free account)</li>
+<li><span class="citation" data-cites="spolaore2022fertility">Spolaore and Wacziarg (<a href="../references.html#ref-spolaore2022fertility" role="doc-biblioref">2022</a>)</span>: the European regions above (<a href="https://doi.org/10.5281/zenodo.5123362">package</a>, open)</li>
+</ul>
+</section>
+</section>
+<section id="downloading-data-with-code" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="downloading-data-with-code"><span class="header-section-number">1.3</span> Downloading data with code</h2>
+<p>You can click through a website and save an Excel file. But it is better to download data <em>with code</em>: you can repeat it, you can see later what you did, and you can easily add a variable or a year.</p>
+<section id="the-easiest-way-read-a-file-from-the-internet" class="level3" data-number="1.3.1">
+<h3 data-number="1.3.1" class="anchored" data-anchor-id="the-easiest-way-read-a-file-from-the-internet"><span class="header-section-number">1.3.1</span> The easiest way: read a file from the internet</h3>
+<p>If a website offers a CSV file, you can read it directly from its address.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>long_run <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">"https://ourworldindata.org/grapher/children-born-per-woman.csv?useColumnShortNames=true"</span>)</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="fu">tail</span>(long_run, <span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 3 × 4
+  entity   code   year fertility_rate_hist
+  &lt;chr&gt;    &lt;chr&gt; &lt;dbl&gt;               &lt;dbl&gt;
+1 Zimbabwe ZWE    2021                3.76
+2 Zimbabwe ZWE    2022                3.77
+3 Zimbabwe ZWE    2023                3.72</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>chosen <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"World"</span> <span class="ot">=</span> col<span class="sc">$</span>ink, <span class="st">"Netherlands"</span> <span class="ot">=</span> col<span class="sc">$</span>blue, <span class="st">"South Korea"</span> <span class="ot">=</span> col<span class="sc">$</span>orange, <span class="st">"Niger"</span> <span class="ot">=</span> col<span class="sc">$</span>aqua)</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>lines <span class="ot">&lt;-</span> long_run <span class="sc">|&gt;</span> <span class="fu">filter</span>(entity <span class="sc">%in%</span> <span class="fu">names</span>(chosen), year <span class="sc">&gt;=</span> <span class="dv">1950</span>)</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(lines, <span class="fu">aes</span>(year, fertility_rate_hist, <span class="at">colour =</span> entity)) <span class="sc">+</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="fl">2.1</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>, <span class="at">colour =</span> col<span class="sc">$</span>grey, <span class="at">linewidth =</span> <span class="fl">0.4</span>) <span class="sc">+</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> <span class="fu">slice_max</span>(lines, year, <span class="at">by =</span> entity), <span class="fu">aes</span>(<span class="at">label =</span> entity), <span class="at">colour =</span> col<span class="sc">$</span>ink,</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>            <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">nudge_x =</span> <span class="dv">1</span>, <span class="at">size =</span> <span class="fl">3.5</span>) <span class="sc">+</span></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> chosen, <span class="at">guide =</span> <span class="st">"none"</span>) <span class="sc">+</span></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">mult =</span> <span class="fu">c</span>(<span class="fl">0.02</span>, <span class="fl">0.18</span>))) <span class="sc">+</span></span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">8</span>)) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="st">"Children per woman"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="01_getting_data_files/figure-html/unnamed-chunk-6-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Children per woman (TFR) since 1950. The dashed line is the replacement level of 2.1. Source: Our World in Data.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>long_run <span class="op">=</span> pd.read_csv(</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"https://ourworldindata.org/grapher/children-born-per-woman.csv?useColumnShortNames=true"</span>,</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    storage_options<span class="op">=</span>{<span class="st">"User-Agent"</span>: <span class="st">"Mozilla/5.0"</span>})     <span class="co"># some websites refuse Python without this</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>long_run.tail(<span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>         entity code  year  fertility_rate_hist
+19399  Zimbabwe  ZWE  2021                3.765
+19400  Zimbabwe  ZWE  2022                3.767
+19401  Zimbabwe  ZWE  2023                3.724</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>chosen <span class="op">=</span> {<span class="st">"World"</span>: col[<span class="st">"ink"</span>], <span class="st">"Netherlands"</span>: col[<span class="st">"blue"</span>], <span class="st">"South Korea"</span>: col[<span class="st">"orange"</span>], <span class="st">"Niger"</span>: col[<span class="st">"aqua"</span>]}</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">7.2</span>, <span class="fl">3.8</span>))</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.axhline(<span class="fl">2.1</span>, color<span class="op">=</span>col[<span class="st">"grey"</span>], ls<span class="op">=</span><span class="st">"--"</span>, lw<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> name, colour <span class="kw">in</span> chosen.items():</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    line <span class="op">=</span> long_run[(long_run[<span class="st">"entity"</span>] <span class="op">==</span> name) <span class="op">&amp;</span> (long_run[<span class="st">"year"</span>] <span class="op">&gt;=</span> <span class="dv">1950</span>)]</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    _ <span class="op">=</span> ax.plot(line[<span class="st">"year"</span>], line[<span class="st">"fertility_rate_hist"</span>], color<span class="op">=</span>colour, lw<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>    _ <span class="op">=</span> ax.text(<span class="dv">2025</span>, line[<span class="st">"fertility_rate_hist"</span>].iloc[<span class="op">-</span><span class="dv">1</span>], name, va<span class="op">=</span><span class="st">"center"</span>, color<span class="op">=</span>col[<span class="st">"ink"</span>])</span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.<span class="bu">set</span>(ylim<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">8</span>), xlim<span class="op">=</span>(<span class="dv">1949</span>, <span class="dv">2040</span>), ylabel<span class="op">=</span><span class="st">"Children per woman"</span>)</span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="01_getting_data_files/figure-html/unnamed-chunk-8-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Children per woman (TFR) since 1950. The dashed line is the replacement level of 2.1. Source: Our World in Data.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="country-data-the-world-bank" class="level3" data-number="1.3.2">
+<h3 data-number="1.3.2" class="anchored" data-anchor-id="country-data-the-world-bank"><span class="header-section-number">1.3.2</span> Country data: the World Bank</h3>
+<p>Large organisations have an <strong>API</strong>: a web address where your code can ask for exactly the variables and years that you need. Often a package does the work. You only need the code of the variable, which you find on the website of the World Bank.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(WDI)</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>countries <span class="ot">&lt;-</span> <span class="fu">WDI</span>(</span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">indicator =</span> <span class="fu">c</span>(<span class="at">tfr =</span> <span class="st">"SP.DYN.TFRT.IN"</span>, <span class="at">women_work =</span> <span class="st">"SL.TLF.CACT.FE.ZS"</span>),</span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">start =</span> <span class="dv">2000</span>, <span class="at">end =</span> <span class="dv">2024</span>, <span class="at">extra =</span> <span class="cn">TRUE</span>)     <span class="co"># extra: adds region and income group</span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>countries <span class="sc">|&gt;</span></span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(iso3c <span class="sc">==</span> <span class="st">"NLD"</span>, year <span class="sc">&gt;=</span> <span class="dv">2022</span>) <span class="sc">|&gt;</span></span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(country, iso3c, year, tfr, women_work, income)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      country iso3c year  tfr women_work      income
+1 Netherlands   NLD 2022 1.49      62.56 High income
+2 Netherlands   NLD 2023 1.43      63.08 High income
+3 Netherlands   NLD 2024 1.43      62.88 High income</code></pre>
+</div>
+</div>
+</div>
+<div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> requests</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> world_bank(code, name):</span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>    answer <span class="op">=</span> requests.get(<span class="ss">f"https://api.worldbank.org/v2/country/all/indicator/</span><span class="sc">{</span>code<span class="sc">}</span><span class="ss">"</span>,</span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>                          params<span class="op">=</span>{<span class="st">"format"</span>: <span class="st">"json"</span>, <span class="st">"date"</span>: <span class="st">"2000:2024"</span>, <span class="st">"per_page"</span>: <span class="dv">20000</span>})</span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>    table <span class="op">=</span> pd.json_normalize(answer.json()[<span class="dv">1</span>])</span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>    table <span class="op">=</span> table[[<span class="st">"country.value"</span>, <span class="st">"countryiso3code"</span>, <span class="st">"date"</span>, <span class="st">"value"</span>]]</span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>    table.columns <span class="op">=</span> [<span class="st">"country"</span>, <span class="st">"iso3c"</span>, <span class="st">"year"</span>, name]</span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> table.astype({<span class="st">"year"</span>: <span class="bu">int</span>})</span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>countries <span class="op">=</span> world_bank(<span class="st">"SP.DYN.TFRT.IN"</span>, <span class="st">"tfr"</span>).merge(</span>
+<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>    world_bank(<span class="st">"SL.TLF.CACT.FE.ZS"</span>, <span class="st">"women_work"</span>).drop(columns<span class="op">=</span><span class="st">"country"</span>), on<span class="op">=</span>[<span class="st">"iso3c"</span>, <span class="st">"year"</span>])</span>
+<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>countries.query(<span class="st">"iso3c == 'NLD' and year &gt;= 2022"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>          country iso3c  year   tfr  women_work
+5200  Netherlands   NLD  2024  1.43      62.882
+5201  Netherlands   NLD  2023  1.43      63.079
+5202  Netherlands   NLD  2022  1.49      62.565</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Check two things in every country file
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Groups between the countries.</strong> The World Bank also returns rows such as “Euro area” and “Low income”. Remove them before you run a regression. (In R: <code>filter(region != "Aggregates")</code>.)</li>
+<li><strong>Never combine countries by name.</strong> One source writes “South Korea”, another “Korea, Rep.”. Use three-letter codes (<code>KOR</code>). The package <code>countrycode</code> (R) or <code>country_converter</code> (Python) translates names into codes. Eurostat has its own exceptions: Greece is <code>EL</code> instead of <code>GR</code>.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="dutch-municipalities-statistics-netherlands" class="level3" data-number="1.3.3">
+<h3 data-number="1.3.3" class="anchored" data-anchor-id="dutch-municipalities-statistics-netherlands"><span class="header-section-number">1.3.3</span> Dutch municipalities: Statistics Netherlands</h3>
+<p>For questions about the Netherlands, you can go down to the level of the municipality. This is the TFR in 2024:</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-5-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-1" role="tab" aria-controls="tabset-5-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-5-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-2" role="tab" aria-controls="tabset-5-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-5-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-5-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>address <span class="ot">&lt;-</span> <span class="fu">paste0</span>(<span class="st">"https://opendata.cbs.nl/ODataApi/odata/37201/TypedDataSet"</span>,</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"?$filter=substringof('GM',RegioS) and Perioden eq '2024JJ00'"</span>,</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"&amp;$select=RegioS,GemiddeldKindertalPerVrouw_7"</span>)</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>municipalities <span class="ot">&lt;-</span> jsonlite<span class="sc">::</span><span class="fu">fromJSON</span>(<span class="fu">URLencode</span>(address))<span class="sc">$</span>value <span class="sc">|&gt;</span> <span class="fu">drop_na</span>()</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(municipalities, <span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  RegioS GemiddeldKindertalPerVrouw_7
+1 GM1680                         1.44
+2 GM0358                         1.39
+3 GM0197                         1.82</code></pre>
+</div>
+</div>
+</div>
+<div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>answer <span class="op">=</span> requests.get(<span class="st">"https://opendata.cbs.nl/ODataApi/odata/37201/TypedDataSet"</span>, params<span class="op">=</span>{</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"$filter"</span>: <span class="st">"substringof('GM',RegioS) and Perioden eq '2024JJ00'"</span>,</span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">"$select"</span>: <span class="st">"RegioS,GemiddeldKindertalPerVrouw_7"</span>})</span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>municipalities <span class="op">=</span> pd.DataFrame(answer.json()[<span class="st">"value"</span>]).dropna()</span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>municipalities.head(<span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   RegioS  GemiddeldKindertalPerVrouw_7
+0  GM1680                          1.44
+2  GM0358                          1.39
+3  GM0197                          1.82</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p><code>GM1680</code> is the official code of a municipality, and you find the same codes in other tables of Statistics Netherlands and in maps. Note that municipalities merge often: there were 715 with a TFR in 1988, and 342 in 2024.</p>
+</section>
+</section>
+<section id="building-a-panel-of-european-regions" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="building-a-panel-of-european-regions"><span class="header-section-number">1.4</span> Building a panel of European regions</h2>
+<p>Now we make the dataset for the rest of the course: EU regions, observed every year from 2000. Such a dataset, with the same units in several years, is called a <strong>panel</strong>.</p>
+<p>Eurostat divides Europe into regions called <strong>NUTS</strong>. NUTS-1 regions are large, NUTS-2 regions are the size of a Dutch province, and NUTS-3 regions are smaller. We use NUTS-2, because most economic variables are available at that level.</p>
+<section id="step-1-download-each-variable" class="level3" data-number="1.4.1">
+<h3 data-number="1.4.1" class="anchored" data-anchor-id="step-1-download-each-variable"><span class="header-section-number">1.4.1</span> Step 1: download each variable</h3>
+<p>Every Eurostat table has a code, which you see in the <a href="https://ec.europa.eu/eurostat/web/main/data/database">database</a>. A table contains many variants, for example men and women, or different age groups. With <em>filters</em> you choose the one you want. The download is the same each time, so we write a small function.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-6-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-1" role="tab" aria-controls="tabset-6-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-6-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-2" role="tab" aria-controls="tabset-6-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-6-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-6-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(eurostat)</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>get_nuts2 <span class="ot">&lt;-</span> <span class="cf">function</span>(table, name, ...) {</span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">get_eurostat</span>(table, <span class="at">filters =</span> <span class="fu">list</span>(...), <span class="at">time_format =</span> <span class="st">"num"</span>, <span class="at">cache =</span> <span class="cn">FALSE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(<span class="fu">nchar</span>(geo) <span class="sc">==</span> <span class="dv">4</span>, time <span class="sc">&gt;=</span> <span class="dv">2000</span>) <span class="sc">|&gt;</span>          <span class="co"># NUTS-2 codes have 4 characters</span></span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">select</span>(geo, <span class="at">year =</span> time, <span class="st">"{name}"</span> <span class="sc">:</span><span class="er">=</span> values) <span class="sc">|&gt;</span></span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>    <span class="fu">drop_na</span>()</span>
+<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a>tfr        <span class="ot">&lt;-</span> <span class="fu">get_nuts2</span>(<span class="st">"demo_r_find2"</span>, <span class="st">"tfr"</span>, <span class="at">indic_de =</span> <span class="st">"TOTFERRT"</span>)</span>
+<span id="cb19-11"><a href="#cb19-11" aria-hidden="true" tabindex="-1"></a>age_birth  <span class="ot">&lt;-</span> <span class="fu">get_nuts2</span>(<span class="st">"demo_r_find2"</span>, <span class="st">"age_birth"</span>, <span class="at">indic_de =</span> <span class="st">"AGEMOTH"</span>)</span>
+<span id="cb19-12"><a href="#cb19-12" aria-hidden="true" tabindex="-1"></a>gdp        <span class="ot">&lt;-</span> <span class="fu">get_nuts2</span>(<span class="st">"nama_10r_2gdp"</span>, <span class="st">"gdp_pps"</span>, <span class="at">unit =</span> <span class="st">"PPS_EU27_2020_HAB"</span>)</span>
+<span id="cb19-13"><a href="#cb19-13" aria-hidden="true" tabindex="-1"></a>tertiary_f <span class="ot">&lt;-</span> <span class="fu">get_nuts2</span>(<span class="st">"edat_lfse_04"</span>, <span class="st">"tertiary_f"</span>, <span class="at">sex =</span> <span class="st">"F"</span>, <span class="at">age =</span> <span class="st">"Y25-64"</span>, <span class="at">isced11 =</span> <span class="st">"ED5-8"</span>)</span>
+<span id="cb19-14"><a href="#cb19-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-15"><a href="#cb19-15" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(tfr, <span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 3 × 3
+  geo    year   tfr
+  &lt;chr&gt; &lt;dbl&gt; &lt;dbl&gt;
+1 BE10   2000  1.95
+2 BE10   2001  2.03
+3 BE10   2002  1.93</code></pre>
+</div>
+</div>
+</div>
+<div id="tabset-6-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> eurostat</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_nuts2(table, name, <span class="op">**</span>filters):</span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>    data <span class="op">=</span> eurostat.get_data_df(table, filter_pars<span class="op">=</span>{k: [v] <span class="cf">for</span> k, v <span class="kw">in</span> filters.items()})</span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a>    data <span class="op">=</span> data.rename(columns<span class="op">=</span>{c: <span class="st">"geo"</span> <span class="cf">for</span> c <span class="kw">in</span> data.columns <span class="cf">if</span> <span class="bu">str</span>(c).startswith(<span class="st">"geo"</span>)})</span>
+<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a>    years <span class="op">=</span> [c <span class="cf">for</span> c <span class="kw">in</span> data.columns <span class="cf">if</span> <span class="bu">str</span>(c).isdigit() <span class="kw">and</span> <span class="bu">int</span>(c) <span class="op">&gt;=</span> <span class="dv">2000</span>]</span>
+<span id="cb21-7"><a href="#cb21-7" aria-hidden="true" tabindex="-1"></a>    data <span class="op">=</span> data.melt(id_vars<span class="op">=</span><span class="st">"geo"</span>, value_vars<span class="op">=</span>years, var_name<span class="op">=</span><span class="st">"year"</span>, value_name<span class="op">=</span>name)</span>
+<span id="cb21-8"><a href="#cb21-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> data[data[<span class="st">"geo"</span>].<span class="bu">str</span>.<span class="bu">len</span>() <span class="op">==</span> <span class="dv">4</span>].dropna().astype({<span class="st">"year"</span>: <span class="bu">int</span>})   <span class="co"># NUTS-2 has 4 characters</span></span>
+<span id="cb21-9"><a href="#cb21-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-10"><a href="#cb21-10" aria-hidden="true" tabindex="-1"></a>tfr        <span class="op">=</span> get_nuts2(<span class="st">"demo_r_find2"</span>, <span class="st">"tfr"</span>, indic_de<span class="op">=</span><span class="st">"TOTFERRT"</span>)</span>
+<span id="cb21-11"><a href="#cb21-11" aria-hidden="true" tabindex="-1"></a>age_birth  <span class="op">=</span> get_nuts2(<span class="st">"demo_r_find2"</span>, <span class="st">"age_birth"</span>, indic_de<span class="op">=</span><span class="st">"AGEMOTH"</span>)</span>
+<span id="cb21-12"><a href="#cb21-12" aria-hidden="true" tabindex="-1"></a>gdp        <span class="op">=</span> get_nuts2(<span class="st">"nama_10r_2gdp"</span>, <span class="st">"gdp_pps"</span>, unit<span class="op">=</span><span class="st">"PPS_EU27_2020_HAB"</span>)</span>
+<span id="cb21-13"><a href="#cb21-13" aria-hidden="true" tabindex="-1"></a>tertiary_f <span class="op">=</span> get_nuts2(<span class="st">"edat_lfse_04"</span>, <span class="st">"tertiary_f"</span>, sex<span class="op">=</span><span class="st">"F"</span>, age<span class="op">=</span><span class="st">"Y25-64"</span>, isced11<span class="op">=</span><span class="st">"ED5-8"</span>)</span>
+<span id="cb21-14"><a href="#cb21-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-15"><a href="#cb21-15" aria-hidden="true" tabindex="-1"></a>tfr.head(<span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>    geo  year   tfr
+7  AT11  2000  1.19
+8  AT12  2000  1.35
+9  AT13  2000  1.32</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>We now have fertility, the mean age of mothers at birth, GDP per inhabitant (corrected for price differences), and the percentage of women with higher education.</p>
+</section>
+<section id="step-2-look-for-strange-values" class="level3" data-number="1.4.2">
+<h3 data-number="1.4.2" class="anchored" data-anchor-id="step-2-look-for-strange-values"><span class="header-section-number">1.4.2</span> Step 2: look for strange values</h3>
+<p>Before you combine anything, look at the lowest and highest values. A TFR below 0.7 is very unlikely, even today.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-7-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-1" role="tab" aria-controls="tabset-7-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-2" role="tab" aria-controls="tabset-7-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-7-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-7-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>tfr <span class="sc">|&gt;</span> <span class="fu">filter</span>(tfr <span class="sc">&lt;</span> <span class="fl">0.7</span>) <span class="sc">|&gt;</span> <span class="fu">count</span>(geo, tfr)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 2 × 3
+  geo     tfr     n
+  &lt;chr&gt; &lt;dbl&gt; &lt;int&gt;
+1 SI03      0     5
+2 SI04      0     2</code></pre>
+</div>
+</div>
+</div>
+<div id="tabset-7-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>tfr[tfr[<span class="st">"tfr"</span>] <span class="op">&lt;</span> <span class="fl">0.7</span>].groupby([<span class="st">"geo"</span>, <span class="st">"tfr"</span>]).size().reset_index(name<span class="op">=</span><span class="st">"n"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>    geo  tfr  n
+0  SI03  0.0  5
+1  SI04  0.0  2</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>Two Slovenian regions have a fertility rate of exactly <strong>zero</strong> in some years: five years in one region, two in the other. Of course babies were born there: the value is missing, but it was recorded as 0. If you do not notice this, it will influence your averages and your regression. We change these values to missing.</p>
+</section>
+<section id="step-3-combine" class="level3" data-number="1.4.3">
+<h3 data-number="1.4.3" class="anchored" data-anchor-id="step-3-combine"><span class="header-section-number">1.4.3</span> Step 3: combine</h3>
+<p>Each table has the same two <em>keys</em>: region (<code>geo</code>) and year. We start with fertility and add the other variables. A <strong>left join</strong> keeps all rows of the first table, also when another variable is missing.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-8-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-1" role="tab" aria-controls="tabset-8-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-8-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-2" role="tab" aria-controls="tabset-8-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-8-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-8-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>panel <span class="ot">&lt;-</span> <span class="fu">list</span>(tfr, age_birth, gdp, tertiary_f) <span class="sc">|&gt;</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">reduce</span>(left_join, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">"geo"</span>, <span class="st">"year"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">tfr =</span> <span class="fu">na_if</span>(tfr, <span class="dv">0</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>(tfr)</span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a><span class="fu">nrow</span>(panel)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 7302</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>panel <span class="sc">|&gt;</span> <span class="fu">count</span>(geo, year) <span class="sc">|&gt;</span> <span class="fu">filter</span>(n <span class="sc">&gt;</span> <span class="dv">1</span>) <span class="sc">|&gt;</span> <span class="fu">nrow</span>()    <span class="co"># duplicates: must be 0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0</code></pre>
+</div>
+</div>
+</div>
+<div id="tabset-8-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-8-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>panel <span class="op">=</span> tfr</span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> table <span class="kw">in</span> [age_birth, gdp, tertiary_f]:</span>
+<span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a>    panel <span class="op">=</span> panel.merge(table, on<span class="op">=</span>[<span class="st">"geo"</span>, <span class="st">"year"</span>], how<span class="op">=</span><span class="st">"left"</span>)</span>
+<span id="cb31-4"><a href="#cb31-4" aria-hidden="true" tabindex="-1"></a>panel <span class="op">=</span> panel[panel[<span class="st">"tfr"</span>] <span class="op">&gt;</span> <span class="dv">0</span>]</span>
+<span id="cb31-5"><a href="#cb31-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb31-6"><a href="#cb31-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(panel))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>7302</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(panel.duplicated([<span class="st">"geo"</span>, <span class="st">"year"</span>]).<span class="bu">sum</span>())          <span class="co"># duplicates: must be 0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>0</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="step-4-do-the-codes-match-the-map" class="level3" data-number="1.4.4">
+<h3 data-number="1.4.4" class="anchored" data-anchor-id="step-4-do-the-codes-match-the-map"><span class="header-section-number">1.4.4</span> Step 4: do the codes match the map?</h3>
+<p>Regions are sometimes split, merged or renamed. Eurostat keeps old codes in its tables, next to the new ones. We compare our data with the official list of regions for 2024, and keep only the regions on that list that belong to the EU.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-9-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-1" role="tab" aria-controls="tabset-9-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-2" role="tab" aria-controls="tabset-9-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-9-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-9-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(sf)</span>
+<span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a>regions <span class="ot">&lt;-</span> <span class="fu">read_sf</span>(<span class="st">"data/nuts2_2024.gpkg"</span>) <span class="sc">|&gt;</span> <span class="fu">st_drop_geometry</span>()   <span class="co"># 2024 regions, EU only</span></span>
+<span id="cb35-3"><a href="#cb35-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb35-4"><a href="#cb35-4" aria-hidden="true" tabindex="-1"></a>eu_countries <span class="ot">&lt;-</span> <span class="fu">unique</span>(regions<span class="sc">$</span>country)</span>
+<span id="cb35-5"><a href="#cb35-5" aria-hidden="true" tabindex="-1"></a>panel <span class="sc">|&gt;</span></span>
+<span id="cb35-6"><a href="#cb35-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="fu">str_sub</span>(geo, <span class="dv">1</span>, <span class="dv">2</span>) <span class="sc">%in%</span> eu_countries, <span class="sc">!</span>geo <span class="sc">%in%</span> regions<span class="sc">$</span>geo) <span class="sc">|&gt;</span></span>
+<span id="cb35-7"><a href="#cb35-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">years =</span> <span class="fu">n</span>(), <span class="at">from =</span> <span class="fu">min</span>(year), <span class="at">to =</span> <span class="fu">max</span>(year), <span class="at">.by =</span> geo) <span class="sc">|&gt;</span></span>
+<span id="cb35-8"><a href="#cb35-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(geo)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 11 × 4
+   geo   years  from    to
+   &lt;chr&gt; &lt;int&gt; &lt;dbl&gt; &lt;dbl&gt;
+ 1 FRY1     12  2013  2024
+ 2 FRY2     25  2000  2024
+ 3 FRY3     25  2000  2024
+ 4 FRY4     25  2000  2024
+ 5 FRY5     11  2014  2024
+ 6 HR04     19  2001  2019
+ 7 NL31     22  2001  2022
+ 8 NL33     22  2001  2022
+ 9 PT16     23  2000  2022
+10 PT17     23  2000  2022
+11 PT18     23  2000  2022</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>panel <span class="ot">&lt;-</span> panel <span class="sc">|&gt;</span> <span class="fu">inner_join</span>(regions, <span class="at">by =</span> <span class="st">"geo"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+<div id="tabset-9-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> geopandas <span class="im">as</span> gpd</span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a>regions <span class="op">=</span> gpd.read_file(<span class="st">"data/nuts2_2024.gpkg"</span>).drop(columns<span class="op">=</span><span class="st">"geometry"</span>)   <span class="co"># 2024 regions, EU only</span></span>
+<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a>in_eu <span class="op">=</span> panel[<span class="st">"geo"</span>].<span class="bu">str</span>[:<span class="dv">2</span>].isin(regions[<span class="st">"country"</span>])</span>
+<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a>unknown <span class="op">=</span> panel[in_eu <span class="op">&amp;</span> <span class="op">~</span>panel[<span class="st">"geo"</span>].isin(regions[<span class="st">"geo"</span>])]</span>
+<span id="cb38-6"><a href="#cb38-6" aria-hidden="true" tabindex="-1"></a>unknown.groupby(<span class="st">"geo"</span>)[<span class="st">"year"</span>].agg(years<span class="op">=</span><span class="st">"size"</span>, first<span class="op">=</span><span class="st">"min"</span>, last<span class="op">=</span><span class="st">"max"</span>).reset_index()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>     geo  years  first  last
+0   FRY1     12   2013  2024
+1   FRY2     25   2000  2024
+2   FRY3     25   2000  2024
+3   FRY4     25   2000  2024
+4   FRY5     11   2014  2024
+5   HR04     19   2001  2019
+6   NL31     22   2001  2022
+7   NL33     22   2001  2022
+8   PT16     23   2000  2022
+9   PT17     23   2000  2022
+10  PT18     23   2000  2022</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>panel <span class="op">=</span> panel.merge(regions, on<span class="op">=</span><span class="st">"geo"</span>, how<span class="op">=</span><span class="st">"inner"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div>
+</div>
+<p>The codes in this list are old versions of regions, or regions that are not on our map. Take <code>NL31</code>: this was the province of Utrecht. The new code is <code>NL35</code>, with slightly different borders. If you kept both, some places would be in your data twice. The French overseas regions (<code>FRY</code>) are real, but we leave them out because they lie far outside Europe.</p>
+</section>
+<section id="step-5-how-complete-is-the-panel" class="level3" data-number="1.4.5">
+<h3 data-number="1.4.5" class="anchored" data-anchor-id="step-5-how-complete-is-the-panel"><span class="header-section-number">1.4.5</span> Step 5: how complete is the panel?</h3>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-10-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-10-1" role="tab" aria-controls="tabset-10-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-10-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-10-2" role="tab" aria-controls="tabset-10-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-10-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-10-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>panel <span class="sc">|&gt;</span></span>
+<span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="fu">across</span>(<span class="fu">c</span>(tfr, age_birth, gdp_pps, tertiary_f), \(x) <span class="fu">mean</span>(<span class="sc">!</span><span class="fu">is.na</span>(x)) <span class="sc">*</span> <span class="dv">100</span>),</span>
+<span id="cb41-3"><a href="#cb41-3" aria-hidden="true" tabindex="-1"></a>            <span class="at">regions =</span> <span class="fu">n_distinct</span>(geo), <span class="at">years =</span> <span class="fu">n_distinct</span>(year), <span class="at">rows =</span> <span class="fu">n</span>())</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 1 × 7
+    tfr age_birth gdp_pps tertiary_f regions years  rows
+  &lt;dbl&gt;     &lt;dbl&gt;   &lt;dbl&gt;      &lt;dbl&gt;   &lt;int&gt; &lt;int&gt; &lt;int&gt;
+1   100       100    98.0       97.7     239    25  5544</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a>chosen <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="at">NL35 =</span> <span class="st">"Utrecht"</span>, <span class="at">ES30 =</span> <span class="st">"Madrid"</span>, <span class="at">CZ01 =</span> <span class="st">"Prague"</span>)</span>
+<span id="cb43-2"><a href="#cb43-2" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(panel, <span class="fu">aes</span>(year, tfr, <span class="at">group =</span> geo)) <span class="sc">+</span></span>
+<span id="cb43-3"><a href="#cb43-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">colour =</span> col<span class="sc">$</span>light, <span class="at">linewidth =</span> <span class="fl">0.25</span>) <span class="sc">+</span></span>
+<span id="cb43-4"><a href="#cb43-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">data =</span> <span class="fu">filter</span>(panel, geo <span class="sc">%in%</span> <span class="fu">names</span>(chosen)), <span class="fu">aes</span>(<span class="at">colour =</span> geo), <span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb43-5"><a href="#cb43-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="at">NL35 =</span> col<span class="sc">$</span>blue, <span class="at">ES30 =</span> col<span class="sc">$</span>orange, <span class="at">CZ01 =</span> col<span class="sc">$</span>aqua),</span>
+<span id="cb43-6"><a href="#cb43-6" aria-hidden="true" tabindex="-1"></a>                      <span class="at">labels =</span> chosen, <span class="at">name =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb43-7"><a href="#cb43-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="st">"Total fertility rate"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="01_getting_data_files/figure-html/unnamed-chunk-23-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Total fertility rate in all EU regions since 2000. Every grey line is a region. Source: Eurostat.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-10-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-10-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb44"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a>variables <span class="op">=</span> [<span class="st">"tfr"</span>, <span class="st">"age_birth"</span>, <span class="st">"gdp_pps"</span>, <span class="st">"tertiary_f"</span>]</span>
+<span id="cb44-2"><a href="#cb44-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>((panel[variables].notna().mean() <span class="op">*</span> <span class="dv">100</span>).<span class="bu">round</span>(<span class="dv">1</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>tfr           100.0
+age_birth     100.0
+gdp_pps        98.0
+tertiary_f     97.7
+dtype: float64</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb46"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(panel[<span class="st">"geo"</span>].nunique(), <span class="st">"regions,"</span>, panel[<span class="st">"year"</span>].nunique(), <span class="st">"years,"</span>, <span class="bu">len</span>(panel), <span class="st">"rows"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>239 regions, 25 years, 5544 rows</code></pre>
+</div>
+</div>
+<div class="cell">
+<details class="code-fold">
+<summary>Code for the figure</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb48"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">7.2</span>, <span class="dv">4</span>))</span>
+<span id="cb48-2"><a href="#cb48-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> geo, line <span class="kw">in</span> panel.sort_values(<span class="st">"year"</span>).groupby(<span class="st">"geo"</span>):</span>
+<span id="cb48-3"><a href="#cb48-3" aria-hidden="true" tabindex="-1"></a>    _ <span class="op">=</span> ax.plot(line[<span class="st">"year"</span>], line[<span class="st">"tfr"</span>], color<span class="op">=</span>col[<span class="st">"light"</span>], lw<span class="op">=</span><span class="fl">0.4</span>)</span>
+<span id="cb48-4"><a href="#cb48-4" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> geo, name, colour <span class="kw">in</span> [(<span class="st">"NL35"</span>, <span class="st">"Utrecht"</span>, <span class="st">"blue"</span>), (<span class="st">"ES30"</span>, <span class="st">"Madrid"</span>, <span class="st">"orange"</span>), (<span class="st">"CZ01"</span>, <span class="st">"Prague"</span>, <span class="st">"aqua"</span>)]:</span>
+<span id="cb48-5"><a href="#cb48-5" aria-hidden="true" tabindex="-1"></a>    line <span class="op">=</span> panel[panel[<span class="st">"geo"</span>] <span class="op">==</span> geo].sort_values(<span class="st">"year"</span>)</span>
+<span id="cb48-6"><a href="#cb48-6" aria-hidden="true" tabindex="-1"></a>    _ <span class="op">=</span> ax.plot(line[<span class="st">"year"</span>], line[<span class="st">"tfr"</span>], color<span class="op">=</span>col[colour], lw<span class="op">=</span><span class="dv">2</span>, label<span class="op">=</span>name)</span>
+<span id="cb48-7"><a href="#cb48-7" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.legend(loc<span class="op">=</span><span class="st">"upper left"</span>, ncols<span class="op">=</span><span class="dv">3</span>, bbox_to_anchor<span class="op">=</span>(<span class="dv">0</span>, <span class="fl">1.12</span>))</span>
+<span id="cb48-8"><a href="#cb48-8" aria-hidden="true" tabindex="-1"></a>_ <span class="op">=</span> ax.<span class="bu">set</span>(ylabel<span class="op">=</span><span class="st">"Total fertility rate"</span>)</span>
+<span id="cb48-9"><a href="#cb48-9" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="01_getting_data_files/figure-html/unnamed-chunk-25-1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Total fertility rate in all EU regions since 2000. Every grey line is a region. Source: Eurostat.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>A panel in which every region has all years is called <em>balanced</em>. Ours is not completely balanced: the line of Utrecht, for example, is short, because the new region has only recent data. That is normal, but you should report it.</p>
+</section>
+<section id="step-6-save" class="level3" data-number="1.4.6">
+<h3 data-number="1.4.6" class="anchored" data-anchor-id="step-6-save"><span class="header-section-number">1.4.6</span> Step 6: save</h3>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="language">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-11-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-11-1" role="tab" aria-controls="tabset-11-1" aria-selected="true" href="">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-11-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-11-2" role="tab" aria-controls="tabset-11-2" aria-selected="false" href="">Python</a></li></ul>
+<div class="tab-content" data-group="language">
+<div id="tabset-11-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-11-1-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb49"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(panel, <span class="st">"data/my_panel.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+<div id="tabset-11-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-11-2-tab">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb50"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a>panel.to_csv(<span class="st">"data/my_panel.csv"</span>, index<span class="op">=</span><span class="va">False</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div>
+</div>
+<p>Save your data under a new name and never change the original files by hand. The file <code>data/nuts2_panel.csv</code> in the course repository was made in this way in December 2026, with three extra variables: the employment rate of women, unemployment, and population density. The next notebooks use that file, so you can also do them without internet.</p>
+</section>
+</section>
+<section id="citing-your-data" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="citing-your-data"><span class="header-section-number">1.5</span> Citing your data</h2>
+<p>Data are the work of other people, so cite them as you cite a paper. Always mention who made the data, the name and code of the dataset, the year, the address or DOI, and <strong>the date on which you downloaded them</strong>, because statistical offices change their numbers. Many websites have a page called “How to cite”.</p>
+<p>In your paper, one paragraph is enough. For example:</p>
+<blockquote class="blockquote">
+<p>Fertility rates come from Eurostat <span class="citation" data-cites="eurostat_find2">(table demo_r_find2, <a href="../references.html#ref-eurostat_find2" role="doc-biblioref">Eurostat 2026a</a>)</span>, downloaded on 29 December 2026. We combine them with GDP per inhabitant <span class="citation" data-cites="eurostat_gdp">(<a href="../references.html#ref-eurostat_gdp" role="doc-biblioref">Eurostat 2026c</a>)</span> and the share of women with higher education <span class="citation" data-cites="eurostat_edat">(<a href="../references.html#ref-eurostat_edat" role="doc-biblioref">Eurostat 2026d</a>)</span>. The sample contains 239 NUTS-2 regions in the European Union between 2000 and 2024. We exclude the French overseas regions, and treat the values of zero for two Slovenian regions as missing.</p>
+</blockquote>
+<p>If you use an important package, cite it as well, for example <code>eurostat</code> <span class="citation" data-cites="lahti2017eurostat">(<a href="../references.html#ref-lahti2017eurostat" role="doc-biblioref">Lahti et al. 2017</a>)</span>, <code>sf</code> <span class="citation" data-cites="pebesma2018sf">(<a href="../references.html#ref-pebesma2018sf" role="doc-biblioref">Pebesma 2018</a>)</span> or <code>modelsummary</code> <span class="citation" data-cites="arelbundock2022modelsummary">(<a href="../references.html#ref-arelbundock2022modelsummary" role="doc-biblioref">Arel-Bundock 2022</a>)</span>.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Data about people
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Individual survey data often come with conditions. You may not share them, and you may not try to find out who somebody is. Never put such files on GitHub or in an online tool. Registration can take a few days, so apply early.</p>
+</div>
+</div>
+</section>
+<section id="checklist" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="checklist"><span class="header-section-number">1.6</span> Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox">Does my fertility measure fit my question? Could postponement explain the pattern?</label></li>
+<li><label><input type="checkbox">Do I know who collected the data, and why?</label></li>
+<li><label><input type="checkbox">What is one row in my dataset? Is there exactly one row per unit and year?</label></li>
+<li><label><input type="checkbox">Did I check the lowest and highest values, and the number of missing values?</label></li>
+<li><label><input type="checkbox">Did I compare the number of rows before and after each join?</label></li>
+<li><label><input type="checkbox">Can I make the whole dataset again by running my code?</label></li>
+</ul>
+</section>
+<section id="exercises" class="level2" data-number="1.7">
+<h2 data-number="1.7" class="anchored" data-anchor-id="exercises"><span class="header-section-number">1.7</span> Exercises</h2>
+<ol type="1">
+<li>Add the unemployment rate (<code>lfst_r_lfu3rt</code>, with <code>sex = "T"</code>, <code>age = "Y15-74"</code>, <code>isced11 = "TOTAL"</code>) to the panel. For how many rows is it missing?</li>
+<li>Make a figure of the mean age at birth in three regions of your choice. Could postponement explain part of the decline in their TFR?</li>
+<li>Use the World Bank data to plot fertility against the share of women who work, for high-income countries in 2000 and in 2024. Compare your figure with the claim in <span class="citation" data-cites="doepke2023economics">Doepke et al. (<a href="../references.html#ref-doepke2023economics" role="doc-biblioref">2023</a>)</span>.</li>
+<li>Choose one source from the table on language, culture and history. Write down one research question about fertility that you could answer with it, and which other data you would need.</li>
+</ol>
+<p>Next: <a href="../notebooks/02_spatial_data.html">Spatial data</a>.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-alesina2003fractionalization" class="csl-entry" role="listitem">
+Alesina, Alberto, Arnaud Devleeschauwer, William Easterly, Sergio Kurlat, and Romain Wacziarg. 2003. <span>“<span>Fractionalization</span>.”</span> <em>Journal of Economic Growth</em> 8 (2): 155–94. <a href="https://doi.org/10.1023/A:1024471506938">https://doi.org/10.1023/A:1024471506938</a>.
+</div>
+<div id="ref-alesina2011plough" class="csl-entry" role="listitem">
+Alesina, Alberto, Paola Giuliano, and Nathan Nunn. 2011. <span>“<span class="nocase">Fertility and the Plough</span>.”</span> <em>American Economic Review</em> 101 (3): 499–503. <a href="https://doi.org/10.1257/aer.101.3.499">https://doi.org/10.1257/aer.101.3.499</a>.
+</div>
+<div id="ref-alesina2013origins" class="csl-entry" role="listitem">
+Alesina, Alberto, Paola Giuliano, and Nathan Nunn. 2013. <span>“<span class="nocase">On the Origins of Gender Roles: Women and the Plough</span>.”</span> <em>The Quarterly Journal of Economics</em> 128 (2): 469–530. <a href="https://doi.org/10.1093/qje/qjt005">https://doi.org/10.1093/qje/qjt005</a>.
+</div>
+<div id="ref-arelbundock2022modelsummary" class="csl-entry" role="listitem">
+Arel-Bundock, Vincent. 2022. <span>“<span class="nocase">modelsummary: Data and Model Summaries in R</span>.”</span> <em>Journal of Statistical Software</em> 103 (1). <a href="https://doi.org/10.18637/jss.v103.i01">https://doi.org/10.18637/jss.v103.i01</a>.
+</div>
+<div id="ref-bailey2026natality" class="csl-entry" role="listitem">
+Bailey, Martha, Karen Clay, Price Fishback, et al. 2026. <em><span class="nocase">U.S. County-Level Natality and Mortality Data, 1915–2007</span></em>. Dataset, version 4; <span>Inter-university Consortium for Political and Social Research</span>. <a href="https://doi.org/10.3886/E100229V4">https://doi.org/10.3886/E100229V4</a>.
+</div>
+<div id="ref-becker2014ipehd" class="csl-entry" role="listitem">
+Becker, Sascha O., Francesco Cinnirella, Erik Hornung, and Ludger Woessmann. 2014. <em><span class="nocase">iPEHD: The ifo Prussian Economic History Database</span></em>. Dataset; GESIS Data Archive. <a href="https://doi.org/10.4232/1.12140">https://doi.org/10.4232/1.12140</a>.
+</div>
+<div id="ref-becker2010tradeoff" class="csl-entry" role="listitem">
+Becker, Sascha O., Francesco Cinnirella, and Ludger Woessmann. 2010. <span>“<span class="nocase">The Trade-off between Fertility and Education: Evidence from before the Demographic Transition</span>.”</span> <em>Journal of Economic Growth</em> 15 (3): 177–204. <a href="https://doi.org/10.1007/s10887-010-9054-x">https://doi.org/10.1007/s10887-010-9054-x</a>.
+</div>
+<div id="ref-bongaarts1998quantum" class="csl-entry" role="listitem">
+Bongaarts, John, and Griffith Feeney. 1998. <span>“<span class="nocase">On the Quantum and Tempo of Fertility</span>.”</span> <em>Population and Development Review</em> 24 (2): 271. <a href="https://doi.org/10.2307/2807974">https://doi.org/10.2307/2807974</a>.
+</div>
+<div id="ref-brown2007regional" class="csl-entry" role="listitem">
+BROWN, JOHN C., and TIMOTHY W. GUINNANE. 2007. <span>“<span class="nocase">Regions and time in the European fertility transition: problems in the Princeton Project’s statistical methodology</span>.”</span> <em>The Economic History Review</em> 60 (3): 574–95. <a href="https://doi.org/10.1111/j.1468-0289.2006.00371.x">https://doi.org/10.1111/j.1468-0289.2006.00371.x</a>.
+</div>
+<div id="ref-coale1986decline" class="csl-entry" role="listitem">
+Coale, Ansley J., and Susan Cotts Watkins, eds. 1986. <em><span class="nocase">The Decline of Fertility in Europe: The Revised Proceedings of a Conference on the Princeton European Fertility Project</span></em>. Princeton University Press.
+</div>
+<div id="ref-delacroix2017density" class="csl-entry" role="listitem">
+<span class="nocase">de la Croix, David, and Paula E. Gobbi</span>. 2017. <span>“<span class="nocase">Population Density, Fertility, and Demographic Convergence in Developing Countries</span>.”</span> <em>Journal of Development Economics</em> 127: 13–24. <a href="https://doi.org/10.1016/j.jdeveco.2017.02.003">https://doi.org/10.1016/j.jdeveco.2017.02.003</a>.
+</div>
+<div id="ref-dench2024dobbs" class="csl-entry" role="listitem">
+Dench, Daniel, Mayra Pineda-Torres, and Caitlin Myers. 2024. <span>“<span class="nocase">The Effects of Post-Dobbs Abortion Bans on Fertility</span>.”</span> <em>Journal of Public Economics</em> 234: 105124. <a href="https://doi.org/10.1016/j.jpubeco.2024.105124">https://doi.org/10.1016/j.jpubeco.2024.105124</a>.
+</div>
+<div id="ref-doepke2023economics" class="csl-entry" role="listitem">
+Doepke, Matthias, Anne Hannusch, Fabian Kindermann, and Michèle Tertilt. 2023. <span>“<span class="nocase">The Economics of Fertility: A New Era</span>.”</span> In <em>Handbook of the Economics of the Family</em>, vol. 1. Elsevier. <a href="https://doi.org/10.1016/bs.hefam.2023.01.003">https://doi.org/10.1016/bs.hefam.2023.01.003</a>.
+</div>
+<div id="ref-doepke2019bargaining" class="csl-entry" role="listitem">
+Doepke, Matthias, and Fabian Kindermann. 2019. <span>“<span class="nocase">Bargaining over Babies: Theory, Evidence, and Policy Implications</span>.”</span> <em>American Economic Review</em> 109 (9): 3264–306. <a href="https://doi.org/10.1257/aer.20160328">https://doi.org/10.1257/aer.20160328</a>.
+</div>
+<div id="ref-wals" class="csl-entry" role="listitem">
+Dryer, Matthew S., and Martin Haspelmath. 2024. <em><span class="nocase">The World Atlas of Language Structures Online (v2020.4)</span></em>. Edited by Matthew S. Dryer and Martin Haspelmath. Dataset; Zenodo. <a href="https://doi.org/10.5281/zenodo.13950591">https://doi.org/10.5281/zenodo.13950591</a>.
+</div>
+<div id="ref-enke2019kinship" class="csl-entry" role="listitem">
+Enke, Benjamin. 2019. <span>“<span class="nocase">Kinship, Cooperation, and the Evolution of Moral Systems</span>.”</span> <em>The Quarterly Journal of Economics</em> 134 (2): 953–1019. <a href="https://doi.org/10.1093/qje/qjz001">https://doi.org/10.1093/qje/qjz001</a>.
+</div>
+<div id="ref-evs" class="csl-entry" role="listitem">
+European Values Study. 2026. <em><span>European Values Study</span></em>. Datasets. <a href="https://europeanvaluesstudy.eu">https://europeanvaluesstudy.eu</a>.
+</div>
+<div id="ref-eurostat_find2" class="csl-entry" role="listitem">
+Eurostat. 2026a. <em><span class="nocase">Fertility indicators by NUTS 2 region (demo_r_find2)</span></em>. Dataset. <a href="https://doi.org/10.2908/DEMO_R_FIND2">https://doi.org/10.2908/DEMO_R_FIND2</a>.
+</div>
+<div id="ref-eurostat_find3" class="csl-entry" role="listitem">
+Eurostat. 2026b. <em><span class="nocase">Fertility indicators by NUTS 3 region (demo_r_find3)</span></em>. Dataset. <a href="https://doi.org/10.2908/DEMO_R_FIND3">https://doi.org/10.2908/DEMO_R_FIND3</a>.
+</div>
+<div id="ref-eurostat_gdp" class="csl-entry" role="listitem">
+Eurostat. 2026c. <em><span class="nocase">Gross domestic product (GDP) at current market prices by NUTS 2 region (nama_10r_2gdp)</span></em>. Dataset. <a href="https://doi.org/10.2908/NAMA_10R_2GDP">https://doi.org/10.2908/NAMA_10R_2GDP</a>.
+</div>
+<div id="ref-eurostat_edat" class="csl-entry" role="listitem">
+Eurostat. 2026d. <em><span class="nocase">Population in private households by educational attainment level and NUTS 2 region (edat_lfse_04)</span></em>. Dataset. <a href="https://doi.org/10.2908/EDAT_LFSE_04">https://doi.org/10.2908/EDAT_LFSE_04</a>.
+</div>
+<div id="ref-gisco2024" class="csl-entry" role="listitem">
+Eurostat GISCO. 2024. <em><span class="nocase">NUTS 2024 and country boundaries. © EuroGeographics for the administrative boundaries</span></em>. Dataset. <a href="https://ec.europa.eu/eurostat/web/gisco/geodata">https://ec.europa.eu/eurostat/web/gisco/geodata</a>.
+</div>
+<div id="ref-ewald2026pension" class="csl-entry" role="listitem">
+Ewald, Anika, and Patrick A. Puhani. 2026. <em><span class="nocase">Does Pension Coverage Predict Fertility? International Evidence from OLS, Fixed Effects and Machine Learning Random Forests</span></em>. IZA Discussion Paper No. 19082. IZA@LISER Network. <a href="https://docs.iza.org/dp19082.pdf">https://docs.iza.org/dp19082.pdf</a>.
+</div>
+<div id="ref-falk2018global" class="csl-entry" role="listitem">
+Falk, Armin, Anke Becker, Thomas Dohmen, Benjamin Enke, David Huffman, and Uwe Sunde. 2018. <span>“<span class="nocase">Global Evidence on Economic Preferences</span>.”</span> <em>The Quarterly Journal of Economics</em> 133 (4): 1645–92. <a href="https://doi.org/10.1093/qje/qjy013">https://doi.org/10.1093/qje/qjy013</a>.
+</div>
+<div id="ref-galor2020linguistic" class="csl-entry" role="listitem">
+Galor, Oded, Ömer Özak, and Assaf Sarid. 2020. <em><span class="nocase">Linguistic Traits and Human Capital Formation</span></em>. NBER Working Paper No. 26699. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w26699">https://doi.org/10.3386/w26699</a>.
+</div>
+<div id="ref-gay2026revolutionary" class="csl-entry" role="listitem">
+Gay, Victor, Paula E. Gobbi, and Marc Goñi. 2026. <span>“<span class="nocase">Revolutionary Transition: Inheritance Change and Fertility Decline</span>.”</span> <em>Journal of Political Economy</em> 134 (6): 1666–713. <a href="https://doi.org/10.1086/739821">https://doi.org/10.1086/739821</a>.
+</div>
+<div id="ref-ggp" class="csl-entry" role="listitem">
+Generations and Gender Programme. 2026. <em><span class="nocase">Generations and Gender Survey</span></em>. Datasets. <a href="https://www.ggp-i.org/data/">https://www.ggp-i.org/data/</a>.
+</div>
+<div id="ref-geruso2026likelihood" class="csl-entry" role="listitem">
+Geruso, Michael, and Dean Spears. 2026. <span>“<span class="nocase">The Likelihood of Persistently Low Global Fertility</span>.”</span> <em>Journal of Economic Perspectives</em> 40 (1): 3–26. <a href="https://doi.org/10.1257/jep.20251463">https://doi.org/10.1257/jep.20251463</a>.
+</div>
+<div id="ref-giuliano2018ancestral" class="csl-entry" role="listitem">
+Giuliano, Paola, and Nathan Nunn. 2018. <span>“<span class="nocase">Ancestral Characteristics of Modern Populations</span>.”</span> <em>Economic History of Developing Regions</em> 33 (1): 1–17. <a href="https://doi.org/10.1080/20780389.2018.1435267">https://doi.org/10.1080/20780389.2018.1435267</a>.
+</div>
+<div id="ref-gobbi2026family" class="csl-entry" role="listitem">
+Gobbi, Paula E., Anne Hannusch, and Pauline Rossi. 2026. <span>“<span class="nocase">Family Institutions and the Global Fertility Transition</span>.”</span> <em>Journal of Economic Perspectives</em> 40 (1): 47–70. <a href="https://doi.org/10.1257/jep.20251460">https://doi.org/10.1257/jep.20251460</a>.
+</div>
+<div id="ref-glottolog2026" class="csl-entry" role="listitem">
+Hammarström, Harald, Robert Forkel, Martin Haspelmath, and Sebastian Bank. 2026. <em><span>Glottolog 5.4</span></em>. Database. <a href="https://glottolog.org">https://glottolog.org</a>.
+</div>
+<div id="ref-harris2020cru" class="csl-entry" role="listitem">
+Harris, Ian, Timothy J. Osborn, Phil Jones, and David Lister. 2020. <span>“<span class="nocase">Version 4 of the CRU TS monthly high-resolution gridded multivariate climate dataset</span>.”</span> <em>Scientific Data</em> 7 (1): 109. <a href="https://doi.org/10.1038/s41597-020-0453-3">https://doi.org/10.1038/s41597-020-0453-3</a>.
+</div>
+<div id="ref-hfc" class="csl-entry" role="listitem">
+Human Fertility Collection. 2026. <em><span class="nocase">Max Planck Institute for Demographic Research (Germany) and Vienna Institute of Demography (Austria)</span></em>. Database. <a href="https://www.fertilitydata.org">https://www.fertilitydata.org</a>.
+</div>
+<div id="ref-hfd" class="csl-entry" role="listitem">
+Human Fertility Database. 2026. <em><span class="nocase">Max Planck Institute for Demographic Research (Germany) and Vienna Institute of Demography (Austria)</span></em>. Database. <a href="https://www.humanfertility.org">https://www.humanfertility.org</a>.
+</div>
+<div id="ref-dhs" class="csl-entry" role="listitem">
+ICF. 2026. <em><span class="nocase">Demographic and Health Surveys (DHS)</span></em>. Datasets. <a href="https://dhsprogram.com/data/">https://dhsprogram.com/data/</a>.
+</div>
+<div id="ref-kirby2016dplace" class="csl-entry" role="listitem">
+Kirby, Kathryn R., Russell D. Gray, Simon J. Greenhill, et al. 2016. <span>“<span class="nocase">D-PLACE: A Global Database of Cultural, Linguistic and Environmental Diversity</span>.”</span> <em>PLOS ONE</em> 11 (7): e0158391. <a href="https://doi.org/10.1371/journal.pone.0158391">https://doi.org/10.1371/journal.pone.0158391</a>.
+</div>
+<div id="ref-kleven2025atlas" class="csl-entry" role="listitem">
+Kleven, Henrik, Camille Landais, and Gabriel Leite-Mariante. 2025. <span>“<span>The Child Penalty Atlas</span>.”</span> <em>Review of Economic Studies</em> 92 (5): 3174–207. <a href="https://doi.org/10.1093/restud/rdae104">https://doi.org/10.1093/restud/rdae104</a>.
+</div>
+<div id="ref-lahti2017eurostat" class="csl-entry" role="listitem">
+Lahti, Leo, Janne Huovari, Markus Kainu, and Przemysław Biecek. 2017. <span>“<span class="nocase">Retrieval and Analysis of Eurostat Open Data with the eurostat Package</span>.”</span> <em>The R Journal</em> 9 (1): 385. <a href="https://doi.org/10.32614/RJ-2017-019">https://doi.org/10.32614/RJ-2017-019</a>.
+</div>
+<div id="ref-li2020nightlight" class="csl-entry" role="listitem">
+Li, Xuecao, Yuyu Zhou, Min Zhao, and Xia Zhao. 2020. <span>“<span class="nocase">A harmonized global nighttime light dataset 1992–2018</span>.”</span> <em>Scientific Data</em> 7 (1): 168. <a href="https://doi.org/10.1038/s41597-020-0510-y">https://doi.org/10.1038/s41597-020-0510-y</a>.
+</div>
+<div id="ref-lowes2022kinship" class="csl-entry" role="listitem">
+Lowes, Sara. 2022. <em><span class="nocase">Kinship Structure and the Family: Evidence from the Matrilineal Belt</span></em>. NBER Working Paper No. 30509. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w30509">https://doi.org/10.3386/w30509</a>.
+</div>
+<div id="ref-maestas2023effect" class="csl-entry" role="listitem">
+Maestas, Nicole, Kathleen J. Mullen, and David Powell. 2023. <span>“<span class="nocase">The Effect of Population Aging on Economic Growth, the Labor Force, and Productivity</span>.”</span> <em>American Economic Journal: Macroeconomics</em> 15 (2): 306–32. <a href="https://doi.org/10.1257/mac.20190196">https://doi.org/10.1257/mac.20190196</a>.
+</div>
+<div id="ref-matysiak2021great" class="csl-entry" role="listitem">
+Matysiak, Anna, Tomáš Sobotka, and Daniele Vignoli. 2021. <span>“<span class="nocase">The Great Recession and Fertility in Europe: A Sub-national Analysis</span>.”</span> <em>European Journal of Population</em> 37 (1): 29–64. <a href="https://doi.org/10.1007/s10680-020-09556-y">https://doi.org/10.1007/s10680-020-09556-y</a>.
+</div>
+<div id="ref-michalopoulos2021folklore" class="csl-entry" role="listitem">
+Michalopoulos, Stelios, and Melanie Meng Xue. 2021. <span>“<span>Folklore</span>.”</span> <em>The Quarterly Journal of Economics</em> 136 (4): 1993–2046. <a href="https://doi.org/10.1093/qje/qjab003">https://doi.org/10.1093/qje/qjab003</a>.
+</div>
+<div id="ref-mourits2026hdng" class="csl-entry" role="listitem">
+Mourits, Rick J., Onno Boonstra, Hans Knippenberg, Evert W. Hofstee, and Richard L. Zijdeman. 2026. <em><span>Historische Database Nederlandse Gemeenten</span></em>. Dataset, version 5.2; DataverseNL. <a href="https://doi.org/10.34894/FOXHDZ">https://doi.org/10.34894/FOXHDZ</a>.
+</div>
+<div id="ref-murdock1999atlas" class="csl-entry" role="listitem">
+Murdock, George P., R. Textor, H. Barry III, D. R. White, J. P. Gray, and W. T. Divale. 2025. <em><span class="nocase">D-PLACE dataset derived from Murdock et al. 1999 <span>“Ethnographic Atlas”</span></span></em>. Dataset, version 3.3; Zenodo. <a href="https://doi.org/10.5281/zenodo.17984267">https://doi.org/10.5281/zenodo.17984267</a>.
+</div>
+<div id="ref-oecdfamily" class="csl-entry" role="listitem">
+OECD. 2026. <em><span>OECD Family Database</span></em>. Database. <a href="https://www.oecd.org/en/data/datasets/oecd-family-database.html">https://www.oecd.org/en/data/datasets/oecd-family-database.html</a>.
+</div>
+<div id="ref-owid_fertility" class="csl-entry" role="listitem">
+Our World in Data. 2026. <em><span>Fertility Rate</span></em>. Web page and dataset. <a href="https://ourworldindata.org/fertility-rate">https://ourworldindata.org/fertility-rate</a>.
+</div>
+<div id="ref-pebesma2018sf" class="csl-entry" role="listitem">
+Pebesma, Edzer. 2018. <span>“<span class="nocase">Simple Features for R: Standardized Support for Spatial Vector Data</span>.”</span> <em>The R Journal</em> 10 (1): 439. <a href="https://doi.org/10.32614/RJ-2018-009">https://doi.org/10.32614/RJ-2018-009</a>.
+</div>
+<div id="ref-ranacher2025global" class="csl-entry" role="listitem">
+<span class="nocase">Ranacher, Peter, Robert Forkel, Nour Efrat-Kowalsky, et al.</span> 2025. <span>“<span class="nocase">A global and interoperable dataset of linguistic distributions derived from the Atlas of the World’s Languages</span>.”</span> <em>Scientific Data</em> 12 (1): 1466. <a href="https://doi.org/10.1038/s41597-025-05828-6">https://doi.org/10.1038/s41597-025-05828-6</a>.
+</div>
+<div id="ref-reid2025populations" class="csl-entry" role="listitem">
+Reid, Alice, Hannaliis Jaadla, Kevin Schurer, and Eilidh Garrett. 2025. <em><span class="nocase">Populations Past Data: Demographic and Socio-economic Data for Registration Sub-districts of England and Wales, 1851–1911, and Registration Districts of Scotland, 1851–1901</span></em>. Dataset; University of Cambridge. <a href="https://doi.org/10.17863/CAM.116164">https://doi.org/10.17863/CAM.116164</a>.
+</div>
+<div id="ref-ipumsi2025" class="csl-entry" role="listitem">
+<span class="nocase">Ruggles, Steven, Lara L. Cleveland, Rodrigo Lovatón Dávila, et al.</span> 2025. <em><span>Integrated Public Use Microdata Series, International: Version 7.7</span></em>. Dataset; IPUMS. <a href="https://doi.org/10.18128/D020.V7.7">https://doi.org/10.18128/D020.V7.7</a>.
+</div>
+<div id="ref-runfola2020geoboundaries" class="csl-entry" role="listitem">
+Runfola, Daniel, Austin Anderson, Heather Baier, et al. 2020. <span>“<span class="nocase">geoBoundaries: A global database of political administrative boundaries</span>.”</span> <em>PLOS ONE</em> 15 (4): e0231866. <a href="https://doi.org/10.1371/journal.pone.0231866">https://doi.org/10.1371/journal.pone.0231866</a>.
+</div>
+<div id="ref-schaller2020local" class="csl-entry" role="listitem">
+Schaller, Jessamyn, Price Fishback, and Kelli Marquardt. 2020. <span>“<span class="nocase">Local Economic Conditions and Fertility from the Great Depression through the Great Recession</span>.”</span> <em>AEA Papers and Proceedings</em> 110: 236–40. <a href="https://doi.org/10.1257/pandp.20201109">https://doi.org/10.1257/pandp.20201109</a>.
+</div>
+<div id="ref-schulz2019church" class="csl-entry" role="listitem">
+Schulz, Jonathan F., Duman Bahrami-Rad, Jonathan P. Beauchamp, and Joseph Henrich. 2019. <span>“<span class="nocase">The Church, intensive kinship, and global psychological variation</span>.”</span> <em>Science</em> 366 (6466): eaau5141. <a href="https://doi.org/10.1126/science.aau5141">https://doi.org/10.1126/science.aau5141</a>.
+</div>
+<div id="ref-skirgard2023grambank" class="csl-entry" role="listitem">
+<span class="nocase">Skirgård, Hedvig, Hannah J. Haynie, Damián E. Blasi, et al.</span> 2023. <span>“<span class="nocase">Grambank reveals the importance of genealogical constraints on linguistic diversity and highlights the impact of language loss</span>.”</span> <em>Science Advances</em> 9 (16): eadg6175. <a href="https://doi.org/10.1126/sciadv.adg6175">https://doi.org/10.1126/sciadv.adg6175</a>.
+</div>
+<div id="ref-spitzer2026eplp" class="csl-entry" role="listitem">
+Spitzer, Sonja, Adèle Lemoine, Zhanxiong Song, et al. 2026. <span>“<span class="nocase">The European Parenting Leave Policies (EPLP) dataset</span>.”</span> <em>Demographic Research</em> 54: 987–1008. <a href="https://doi.org/10.4054/demres.2026.54.31">https://doi.org/10.4054/demres.2026.54.31</a>.
+</div>
+<div id="ref-spolaore2009diffusion" class="csl-entry" role="listitem">
+Spolaore, Enrico, and Romain Wacziarg. 2009. <span>“<span class="nocase">The Diffusion of Development</span>.”</span> <em>Quarterly Journal of Economics</em> 124 (2): 469–529. <a href="https://doi.org/10.1162/qjec.2009.124.2.469">https://doi.org/10.1162/qjec.2009.124.2.469</a>.
+</div>
+<div id="ref-spolaore2021replication" class="csl-entry" role="listitem">
+Spolaore, Enrico, and Romain Wacziarg. 2021. <em><span class="nocase">Replication Package for <span>“Fertility and Modernity”</span></span></em>. Dataset; Zenodo. <a href="https://doi.org/10.5281/zenodo.5123362">https://doi.org/10.5281/zenodo.5123362</a>.
+</div>
+<div id="ref-spolaore2022fertility" class="csl-entry" role="listitem">
+Spolaore, Enrico, and Romain Wacziarg. 2022. <span>“<span class="nocase">Fertility and Modernity</span>.”</span> <em>The Economic Journal</em> 132 (642): 796–833. <a href="https://doi.org/10.1093/ej/ueab066">https://doi.org/10.1093/ej/ueab066</a>.
+</div>
+<div id="ref-cbs37201" class="csl-entry" role="listitem">
+Statistics Netherlands (CBS). 2026. <em><span class="nocase">Geboorte; kerncijfers vruchtbaarheid, leeftijd moeder, regio (table 37201)</span></em>. Dataset, StatLine. <a href="https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37201/table">https://opendata.cbs.nl/statline/#/CBS/nl/dataset/37201/table</a>.
+</div>
+<div id="ref-asher2026glottography" class="csl-entry" role="listitem">
+The Glottography Consortium. 2026. <em><span class="nocase">Glottography dataset derived from Asher and Moseley 2007 <span>“Atlas of the World’s Languages”</span></span></em>. Dataset, version 2.0; Zenodo. <a href="https://doi.org/10.5281/zenodo.18613195">https://doi.org/10.5281/zenodo.18613195</a>.
+</div>
+<div id="ref-un2024wpp" class="csl-entry" role="listitem">
+United Nations Population Division. 2024. <em><span>World Population Prospects 2024</span></em>. Dataset. <a href="https://population.un.org/wpp/">https://population.un.org/wpp/</a>.
+</div>
+<div id="ref-vogt2015epr" class="csl-entry" role="listitem">
+Vogt, Manuel, Nils-Christian Bormann, Seraina Rüegger, Lars-Erik Cederman, Philipp Hunziker, and Luc Girardin. 2015. <span>“<span class="nocase">Integrating Data on Ethnicity, Geography, and Conflict: The Ethnic Power Relations Data Set Family</span>.”</span> <em>Journal of Conflict Resolution</em> 59 (7): 1327–42. <a href="https://doi.org/10.1177/0022002715591215">https://doi.org/10.1177/0022002715591215</a>.
+</div>
+<div id="ref-worldbank2026wdi" class="csl-entry" role="listitem">
+World Bank. 2026. <em><span>World Development Indicators</span></em>. Database. <a href="https://databank.worldbank.org/source/world-development-indicators">https://databank.worldbank.org/source/world-development-indicators</a>.
+</div>
+<div id="ref-wvs" class="csl-entry" role="listitem">
+World Values Survey Association. 2026. <em><span>World Values Survey</span></em>. Datasets. <a href="https://www.worldvaluessurvey.org">https://www.worldvaluessurvey.org</a>.
+</div>
+<div id="ref-worldpop2018" class="csl-entry" role="listitem">
+WorldPop, and Center for International Earth Science Information Network (CIESIN), Columbia University. 2018. <em><span class="nocase">Global High Resolution Population Denominators Project: Global 1 km Population, Individual Countries</span></em>. Dataset; University of Southampton. <a href="https://doi.org/10.5258/SOTON/WP00670">https://doi.org/10.5258/SOTON/WP00670</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../slides/example_presentation/example_presentation.pdf" class="pagination-link" aria-label="Example Presentation (PDF)">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Example Presentation (PDF)</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../notebooks/02_spatial_data.html" class="pagination-link" aria-label="Spatial Data">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Spatial Data</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

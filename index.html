@@ -2,22 +2,24 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.36">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Bas Machielsen">
-<meta name="dcterms.date" content="2026-04-04">
 
-<title>Applied Economics Research Course</title>
+<title>Causes and consequences of declining fertility rates</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -25,7 +27,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -35,17 +56,18 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./slides/lecture1_introduction/introduction.pdf" rel="next">
+<link href="./slides/example_presentation/example_presentation.pdf" rel="next">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3e5b9121e68b3f077afb32f2c64d95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-3df297cc5e7c5d74465303dfc1761fba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -77,17 +99,17 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Lecture Info and Slides</a></li><li class="breadcrumb-item"><a href="./index.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Course Info</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Course Info</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -98,10 +120,13 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Applied Economics Research Course</a> 
+      <a href="./">Causes and consequences of declining fertility rates</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/basm92/aerc" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+</div>
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -111,139 +136,89 @@ ul.task-list li input[type="checkbox"] {
         </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Lecture Info and Slides</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
+        <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Course Info</span></span></a>
+ <span class="menu-text">Course Info</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./slides/lecture1_introduction/introduction.pdf" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Lecture 1</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./slides/lecture2_data_wrangling/data_wrangling.pdf" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Lecture 2</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./slides/lecture3_geographic_rdd_and_fe/presentation3.pdf" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Lecture 3</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
+        <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./slides/example_presentation/example_presentation.pdf" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Example Presentation (PDF)</span></a>
   </div>
 </li>
-      </ul>
-  </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Notebooks</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Notebooks</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./notebooks/compute_roads_distance_wijk.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Computing Distance to the Roman Empire Border at the Wijk Level</span></span></a>
+  <a href="./notebooks/01_getting_data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Getting Data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./notebooks/bbox_to_polygon_geocode.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Bounding Box to Polygon via Geocoding</span></span></a>
+  <a href="./notebooks/02_spatial_data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Spatial Data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./notebooks/compute_gridfile_around_re_border.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Building a Grid Around the Roman Empire’s Northern Border</span></span></a>
+  <a href="./notebooks/03_regression_fixed_effects.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Regression and Fixed Effects</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./notebooks/rdd_re_netherlands.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Regression Discontinuity: Roman Empire Border and Population Density in the Netherlands</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./notebooks/roman_roads_pop_density.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">The Effect of Historical Treatment on Population Density: France-Germany Border Region</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./notebooks/synthetic_control_example.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Synthetic Control: The Economic Impact of German Reunification</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./notebooks/france_roads_persistence.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Road Infrastructure as a Share of Municipal Area: France</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./slides/links/notebook_iads.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Spatial Data IADS</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./slides/lecture6_spatial_correlation/presentation_spatial_correlation.pdf" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Spatial Correlation</span></a>
+  <a href="./notebooks/04_regression_tables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Regression Tables</span></span></a>
   </div>
 </li>
       </ul>
   </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#course-description" id="toc-course-description" class="nav-link active" data-scroll-target="#course-description">Course Description</a>
+  <li><a href="#course-info" id="toc-course-info" class="nav-link active" data-scroll-target="#course-info">Course Info</a>
   <ul class="collapse">
-  <li><a href="#geospatial-economics" id="toc-geospatial-economics" class="nav-link" data-scroll-target="#geospatial-economics">Geospatial Economics</a></li>
-  <li><a href="#historical-persistence" id="toc-historical-persistence" class="nav-link" data-scroll-target="#historical-persistence">Historical Persistence</a></li>
+  <li><a href="#course-description" id="toc-course-description" class="nav-link" data-scroll-target="#course-description">Course Description</a>
+  <ul class="collapse">
+  <li><a href="#causes" id="toc-causes" class="nav-link" data-scroll-target="#causes">Causes</a></li>
+  <li><a href="#consequences" id="toc-consequences" class="nav-link" data-scroll-target="#consequences">Consequences</a></li>
+  <li><a href="#methods" id="toc-methods" class="nav-link" data-scroll-target="#methods">Methods</a></li>
   </ul></li>
+  <li><a href="#notebooks" id="toc-notebooks" class="nav-link" data-scroll-target="#notebooks">Notebooks</a></li>
   <li><a href="#format" id="toc-format" class="nav-link" data-scroll-target="#format">Format</a></li>
   <li><a href="#course-materials" id="toc-course-materials" class="nav-link" data-scroll-target="#course-materials">Course Materials</a></li>
-  <li><a href="#lecture-schedule" id="toc-lecture-schedule" class="nav-link" data-scroll-target="#lecture-schedule">Lecture Schedule</a></li>
+  <li><a href="#schedule" id="toc-schedule" class="nav-link" data-scroll-target="#schedule">Schedule</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Lecture Info and Slides</a></li><li class="breadcrumb-item"><a href="./index.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Course Info</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Applied Economics Research Course</h1>
+<h1 class="title">Causes and consequences of declining fertility rates</h1>
+<p class="subtitle lead">Applied Economics Research Course</p>
 </div>
 
 
@@ -257,12 +232,6 @@ ul.task-list li input[type="checkbox"] {
           </div>
   </div>
     
-    <div>
-    <div class="quarto-title-meta-heading">Published</div>
-    <div class="quarto-title-meta-contents">
-      <p class="date">April 4, 2026</p>
-    </div>
-  </div>
   
     
   </div>
@@ -272,229 +241,226 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="course-info" class="level1 unnumbered">
+<h1 class="unnumbered">Course Info</h1>
 <section id="course-description" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="course-description">Course Description</h2>
-<section id="geospatial-economics" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="geospatial-economics">Geospatial Economics</h3>
-<p>In economics, many research questions can be answered using geospatial data. For example, questions related to economic development (Beyer et al., 2021; Besley et al., 2022) make frequent use of variation between different geographic units and compare them in aspects such as nightlight density and electricity consumption. Similarly, questions related to environmental economics can also be answered using similar data on the basis of geospatial variation (Castells-Quintana et al., 2021; Felbermayer et al., 2022). This theme will focus on similar research questions with the aim of introducing students to geospatial data wrangling and econometric methods.</p>
-<p>The theme will focus on the application of geospatial methods using the <a href="https://r-spatial.org/book/">spatial features ecosystem in R</a>. However, should the students want to, it is also possible to use the geopandas interface in Python. When econometrically analyzing the data, standard methods such as regression discontinuity or difference-in-differences can be used, but we also attempt to use methods that take into account the spatial nature of the data.</p>
-<p><strong>References</strong>:</p>
-<p>Besley, T., Burgess, R., Khan, A., &amp; Xu, G. (2022). Bureaucracy and development. Annual Review of Economics, 14(1), 397-424.</p>
-<p>Beyer, R. C., Franco-Bedoya, S., &amp; Galdo, V. (2021). Examining the economic impact of COVID-19 in India through daily electricity consumption and nighttime light intensity. World Development, 140, 105287.</p>
-<p>Donaldson, D., &amp; Storeygard, A. (2016). The view from above: Applications of satellite data in economics. Journal of Economic Perspectives, 30(4), 171-198.</p>
-<p>Castells-Quintana, D., Dienesch, E., &amp; Krause, M. (2021). Air pollution in an urban world: A global view on density, cities and emissions. Ecological Economics, 189, 107153.</p>
-<p>Felbermayr, G., Gröschl, J., Sanders, M., Schippers, V., &amp; Steinwachs, T. (2022). The economic impact of weather anomalies. World Development, 151, 105745.</p>
+<p>Almost everywhere in the world, people are having fewer children. In the early 1960s, the average woman had more than five children; today it is about 2.2, and humanity as a whole may already be below the level at which generations replace themselves <span class="citation" data-cites="fernandezvillaverde2026terra">(<a href="references.html#ref-fernandezvillaverde2026terra" role="doc-biblioref">Fernández-Villaverde and Norrick 2026</a>)</span>. In the European Union the fertility rate fell from 1.56 children per woman in 2010 to 1.34 in 2024. In the Netherlands it fell from 1.79 to 1.43, and in South Korea it is now 0.75.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Where fertility has become low, it has so far not recovered <span class="citation" data-cites="geruso2026likelihood">(<a href="references.html#ref-geruso2026likelihood" role="doc-biblioref">Geruso and Spears 2026</a>)</span>.</p>
+<p>Why is this happening, and what does it mean for the economy? In this course you choose one question within this theme, find data to study it, and write an empirical paper. Good overviews to start with are <span class="citation" data-cites="doepke2023economics">Doepke et al. (<a href="references.html#ref-doepke2023economics" role="doc-biblioref">2023</a>)</span>, <span class="citation" data-cites="bloom2024fertility">Bloom et al. (<a href="references.html#ref-bloom2024fertility" role="doc-biblioref">2024</a>)</span>, <span class="citation" data-cites="bailey2025economics">Bailey (<a href="references.html#ref-bailey2025economics" role="doc-biblioref">2025</a>)</span> and <span class="citation" data-cites="kearney2026fertility">Kearney and Levine (<a href="references.html#ref-kearney2026fertility" role="doc-biblioref">2026</a>)</span>.</p>
+<section id="causes" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="causes">Causes</h3>
+<p>For a long time, economists explained falling fertility with rising incomes and rising education of women: when time becomes more valuable, children become more expensive. That explanation no longer fits rich countries well. There, the negative relationship between income and fertility has weakened or even reversed, and fertility is now higher where more women work <span class="citation" data-cites="doepke2023economics">(<a href="references.html#ref-doepke2023economics" role="doc-biblioref">Doepke et al. 2023</a>)</span>. For the United States, the measurable economic and policy factors explain little of the decline since 2007 <span class="citation" data-cites="kearney2022puzzle">(<a href="references.html#ref-kearney2022puzzle" role="doc-biblioref">Kearney et al. 2022</a>)</span>. The current literature looks in several directions:</p>
+<ul>
+<li><strong>Work, family and gender norms.</strong> Having children reduces the earnings of mothers much more than those of fathers, and the size of this <em>child penalty</em> differs widely between countries and regions <span class="citation" data-cites="kleven2025atlas kleven2027geography">(<a href="references.html#ref-kleven2025atlas" role="doc-biblioref">Kleven et al. 2025</a>; <a href="references.html#ref-kleven2027geography" role="doc-biblioref">Kleven 2027</a>)</span>. Fertility is lowest in countries where the economy changed quickly and gender roles did not <span class="citation" data-cites="goldin2025babies">(<a href="references.html#ref-goldin2025babies" role="doc-biblioref">Goldin 2025</a>)</span>. Whether couples have a child also depends on who carries the burden of care <span class="citation" data-cites="doepke2019bargaining">(<a href="references.html#ref-doepke2019bargaining" role="doc-biblioref">Doepke and Kindermann 2019</a>)</span>. Fertility is higher among couples who can work from home <span class="citation" data-cites="davis2026work">(<a href="references.html#ref-davis2026work" role="doc-biblioref">Davis et al. 2026</a>)</span>.</li>
+<li><strong>Housing.</strong> Higher house prices may lead owners to have more children and renters to have fewer <span class="citation" data-cites="dettling2014house">(<a href="references.html#ref-dettling2014house" role="doc-biblioref">Dettling and Kearney 2014</a>)</span>. In Spain, house prices explain about half of the recent decline in the typical municipality <span class="citation" data-cites="chiocchio2026priced">(<a href="references.html#ref-chiocchio2026priced" role="doc-biblioref">Chiocchio et al. 2026</a>)</span>. In the Netherlands, fertility fell more after 2010 in regions where house prices rose more <span class="citation" data-cites="vanwijk2024house">(<a href="references.html#ref-vanwijk2024house" role="doc-biblioref"><span class="nocase">van Wijk</span> 2024</a>)</span>.</li>
+<li><strong>Family policy.</strong> Public child care <span class="citation" data-cites="bauernschuster2016children">(<a href="references.html#ref-bauernschuster2016children" role="doc-biblioref">Bauernschuster et al. 2016</a>)</span>, parental leave benefits <span class="citation" data-cites="raute2019financial">(<a href="references.html#ref-raute2019financial" role="doc-biblioref">Raute 2019</a>)</span> and cash payments <span class="citation" data-cites="gonzalez2023cash">(<a href="references.html#ref-gonzalez2023cash" role="doc-biblioref">González and Trommlerová 2023</a>)</span> can all affect births, but the effects differ in size and by group.</li>
+<li><strong>The economy.</strong> Recessions, import competition, immigration and local labour markets affect whether people marry and have children <span class="citation" data-cites="matysiak2021great autor2019work carlana2025happily schaller2020local ang2026recession">(<a href="references.html#ref-matysiak2021great" role="doc-biblioref">Matysiak et al. 2021</a>; <a href="references.html#ref-autor2019work" role="doc-biblioref">Autor et al. 2019</a>; <a href="references.html#ref-carlana2025happily" role="doc-biblioref">Carlana and Tabellini 2025</a>; <a href="references.html#ref-schaller2020local" role="doc-biblioref">Schaller et al. 2020</a>; <a href="references.html#ref-ang2026recession" role="doc-biblioref">Ang et al. 2026</a>)</span>. In developing countries, fertility also responds to economic growth <span class="citation" data-cites="chatterjee2018escaping">(<a href="references.html#ref-chatterjee2018escaping" role="doc-biblioref">Chatterjee and Vogl 2018</a>)</span>.</li>
+<li><strong>Education.</strong> More education makes women more likely to have at least one child, but less likely to have several <span class="citation" data-cites="decicca2023education">(<a href="references.html#ref-decicca2023education" role="doc-biblioref">DeCicca and Krashinsky 2023</a>)</span>. In South Korea, competition between parents over the education of their children lowers fertility <span class="citation" data-cites="kim2024status">(<a href="references.html#ref-kim2024status" role="doc-biblioref">Kim et al. 2024</a>)</span>.</li>
+<li><strong>Contraception and abortion.</strong> The pill speeded up the decline in the United States <span class="citation" data-cites="bailey2010pill">(<a href="references.html#ref-bailey2010pill" role="doc-biblioref">Bailey 2010</a>)</span>, and recent abortion bans raised births there <span class="citation" data-cites="dench2024dobbs">(<a href="references.html#ref-dench2024dobbs" role="doc-biblioref">Dench et al. 2024</a>)</span>. In the Netherlands, religious doctors limited the effect of access to the pill <span class="citation" data-cites="marie2025religious">(<a href="references.html#ref-marie2025religious" role="doc-biblioref">Marie and Zwiers 2025</a>)</span>. But free contraception does not always matter: in Burkina Faso it had no effect on births <span class="citation" data-cites="dupas2025negligible">(<a href="references.html#ref-dupas2025negligible" role="doc-biblioref">Dupas et al. 2025</a>)</span>.</li>
+<li><strong>Culture, media and priorities.</strong> Television showing small families lowered fertility in Brazil <span class="citation" data-cites="laferrara2012soap">(<a href="references.html#ref-laferrara2012soap" role="doc-biblioref">La Ferrara et al. 2012</a>)</span>, and a television programme about teenage mothers reduced teenage births in the United States <span class="citation" data-cites="kearney2015media">(<a href="references.html#ref-kearney2015media" role="doc-biblioref">Kearney and Levine 2015</a>)</span>. Smartphones may have contributed to the decline there <span class="citation" data-cites="myers2026iphone">(<a href="references.html#ref-myers2026iphone" role="doc-biblioref">Myers and Hooper 2026</a>)</span>, while fast internet raised the fertility of highly educated women in Germany <span class="citation" data-cites="billari2019broadband">(<a href="references.html#ref-billari2019broadband" role="doc-biblioref">Billari et al. 2019</a>)</span>. Even the outcome of an election can matter <span class="citation" data-cites="dahl2022partisan">(<a href="references.html#ref-dahl2022partisan" role="doc-biblioref">Dahl et al. 2022</a>)</span>. Fewer people believe that children are necessary for a fulfilled life <span class="citation" data-cites="fernandez2026falling">(<a href="references.html#ref-fernandez2026falling" role="doc-biblioref">Fernández et al. 2026</a>)</span>.</li>
+<li><strong>The environment.</strong> Very hot days <span class="citation" data-cites="barreca2018maybe">(<a href="references.html#ref-barreca2018maybe" role="doc-biblioref">Barreca et al. 2018</a>)</span> and air pollution <span class="citation" data-cites="gao2024pollution">(<a href="references.html#ref-gao2024pollution" role="doc-biblioref">Gao et al. 2024</a>)</span> reduce births.</li>
+<li><strong>History, language and institutions.</strong> The decline began earlier in European regions that were culturally closer to France <span class="citation" data-cites="spolaore2022fertility">(<a href="references.html#ref-spolaore2022fertility" role="doc-biblioref">Spolaore and Wacziarg 2022</a>)</span>. The new behaviour also spread through personal and cultural ties: with migrants inside France <span class="citation" data-cites="daudin2019migration">(<a href="references.html#ref-daudin2019migration" role="doc-biblioref">Daudin et al. 2019</a>)</span>, from France to the home regions of its immigrants <span class="citation" data-cites="melki2024remittances">(<a href="references.html#ref-melki2024remittances" role="doc-biblioref">Melki et al. 2024</a>)</span>, and from Britain to British families abroad <span class="citation" data-cites="beach2023culture">(<a href="references.html#ref-beach2023culture" role="doc-biblioref">Beach and Hanlon 2023</a>)</span>. Inheritance rules <span class="citation" data-cites="gay2026revolutionary">(<a href="references.html#ref-gay2026revolutionary" role="doc-biblioref">Gay et al. 2026</a>)</span>, marriage customs <span class="citation" data-cites="gobbi2026family">(<a href="references.html#ref-gobbi2026family" role="doc-biblioref">Gobbi et al. 2026</a>)</span>, and even traditional farming methods <span class="citation" data-cites="alesina2011plough">(<a href="references.html#ref-alesina2011plough" role="doc-biblioref">Alesina et al. 2011</a>)</span> help explain differences that exist until today.</li>
+</ul>
 </section>
-<section id="historical-persistence" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="historical-persistence">Historical Persistence</h3>
-<p>Economic or other outcomes are not only influenced directly by relative prices, costs and benefits. They are also influenced by more latent, long-term factors, often called institutions. These tend to change very slowly, and are often endogenously related to economic outcomes. To identify the influence of these latent factors, economists often use large-scale, influential events that shock these institutions. They compare outcomes in places that were initially similar, but some of them have been coincidentally exposed to certain events, whereas others have not.</p>
-<p>I have a couple of datasets that measure the distance to the borders and roads of the Roman Empire. You can build your own data set by linking present day outcomes to this historical exposure, which requires mastery of very modern data science tools.</p>
-<p>Usually, this research is based on spatial regression discontinuity designs, comparing places at one side of the border with places at the other side of the border (e.g.&nbsp;Dell, 2010, Lowes and Montero, 2021). There can also be different treatment and control groups, for example, contrasting similar treated and non-treated populations over time (Beach and Hanlon, 2022) in a difference-in-differences set-up. Examples of this last methodology exploit the slave trade in Africa (Nunn and Wantchekon, 2011) and medieval pogroms (Voigtlander and Voth, 2012).</p>
-<p><strong>References</strong>:</p>
-<p>Beach, B., &amp; Hanlon, W. W. (2022). Culture and the historical fertility transition. The Review of Economic Studies.</p>
-<p>Dell, M. (2010). The persistent effects of Peru’s mining mita. Econometrica, 78(6), 1863-1903.</p>
-<p>Lowes, S., &amp; Montero, E. (2021). Concessions, violence, and indirect rule: evidence from the Congo Free State. The Quarterly Journal of Economics, 136(4), 2047-2091.</p>
-<p>Lowes, S. (2022). Kinship Structure and the Family: Evidence from the Matrilineal Belt (No.&nbsp;w30509). National Bureau of Economic Research.</p>
-<p>Voth, H. J. (2021). Persistence–myth and mystery. In The handbook of historical economics (pp.&nbsp;243-267). Academic Press.</p>
+<section id="consequences" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="consequences">Consequences</h3>
+<p>Fewer births today mean fewer workers, taxpayers and inventors tomorrow, and an older population. How serious is this? Not long ago, economists worried about birth rates that were too <em>high</em> <span class="citation" data-cites="kim2026growth">(<a href="references.html#ref-kim2026growth" role="doc-biblioref">Kim et al. 2026</a>)</span>.</p>
+<ul>
+<li><strong>Economic growth.</strong> If new ideas come from people, a shrinking population could bring growth to a halt <span class="citation" data-cites="jones2022end">(<a href="references.html#ref-jones2022end" role="doc-biblioref">Jones 2022</a>)</span>. In American states, faster ageing has led to slower growth of GDP per person, mostly because of lower productivity growth <span class="citation" data-cites="maestas2023effect">(<a href="references.html#ref-maestas2023effect" role="doc-biblioref">Maestas et al. 2023</a>)</span>. Others expect that the effect on living standards will be small and slow <span class="citation" data-cites="weil2026much">(<a href="references.html#ref-weil2026much" role="doc-biblioref">Weil 2026</a>)</span>, partly because ageing encourages firms to automate <span class="citation" data-cites="acemoglu2022demographics">(<a href="references.html#ref-acemoglu2022demographics" role="doc-biblioref">Acemoglu and Restrepo 2022</a>)</span>.</li>
+<li><strong>Work, savings and pensions.</strong> Having fewer children affects how much mothers work <span class="citation" data-cites="aaronson2021effect">(<a href="references.html#ref-aaronson2021effect" role="doc-biblioref">Aaronson et al. 2021</a>)</span> and how much households save and invest in each child <span class="citation" data-cites="choukhmane2023onechild">(<a href="references.html#ref-choukhmane2023onechild" role="doc-biblioref">Choukhmane et al. 2023</a>)</span>. Pensions matter as well: in Brazil, better pensions reduced the number of births <span class="citation" data-cites="danzer2023pensions">(<a href="references.html#ref-danzer2023pensions" role="doc-biblioref">Danzer and Zyska 2023</a>)</span>, and pension coverage helps to predict fertility across countries <span class="citation" data-cites="ewald2026pension">(<a href="references.html#ref-ewald2026pension" role="doc-biblioref">Ewald and Puhani 2026</a>)</span>.</li>
+<li><strong>Places that shrink.</strong> Population decline is very uneven. In Japan, rural areas lose people and services much faster than cities <span class="citation" data-cites="giannone2027ghost">(<a href="references.html#ref-giannone2027ghost" role="doc-biblioref">Giannone et al. 2027</a>)</span>. In Germany, house prices grow more slowly in cities that age faster <span class="citation" data-cites="hiller2016aging">(<a href="references.html#ref-hiller2016aging" role="doc-biblioref">Hiller and Lerbs 2016</a>)</span>. In France, closing the last school in a village affects how people vote <span class="citation" data-cites="fernandes2026quitte">(<a href="references.html#ref-fernandes2026quitte" role="doc-biblioref">Fernandes and Tavares 2026</a>)</span>.</li>
+<li><strong>Climate.</strong> A shrinking population does surprisingly little to limit climate change <span class="citation" data-cites="budolfson2025less">(<a href="references.html#ref-budolfson2025less" role="doc-biblioref">Budolfson et al. 2025</a>)</span>.</li>
+</ul>
 </section>
+<section id="methods" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="methods">Methods</h3>
+<p>Much of this research compares regions, countries or groups over time; <span class="citation" data-cites="campisi2020spatial">Campisi et al. (<a href="references.html#ref-campisi2020spatial" role="doc-biblioref">2020</a>)</span>, for example, map fertility in small regions across Europe. You will learn to do the same: collect data from public sources, combine them with other data on the basis of location, and estimate linear regressions with fixed effects. Linguistic, ethnographic and historical data can be used to study why places differ in the first place. All code is available in both <strong>R</strong> and <strong>Python</strong>, and you are free to choose.</p>
+<p>The full list of papers and data sources is on the <a href="./references.html">References</a> page.</p>
+</section>
+</section>
+<section id="notebooks" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="notebooks">Notebooks</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Notebook</th>
+<th>What you learn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="./notebooks/01_getting_data.html">1. Getting data</a></td>
+<td>Which data on fertility and its causes exist, and how to download them</td>
+</tr>
+<tr class="even">
+<td><a href="./notebooks/02_spatial_data.html">2. Spatial data</a></td>
+<td>Making maps and combining data by location</td>
+</tr>
+<tr class="odd">
+<td><a href="./notebooks/03_regression_fixed_effects.html">3. Regression and fixed effects</a></td>
+<td>What a regression with fixed effects does, in pictures</td>
+</tr>
+<tr class="even">
+<td><a href="./notebooks/04_regression_tables.html">4. Regression tables</a></td>
+<td>Making tables for your paper and exporting them to Word</td>
+</tr>
+</tbody>
+</table>
+<p>An <a href="slides/example_presentation/example_presentation.pdf">example presentation</a> shows how to structure your final presentation.</p>
 </section>
 <section id="format" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="format">Format</h2>
-<p>This course features one weekly lecture/session (2 contact hours), during which students can ask questions. You can also ask questions by e-mail.</p>
+<p>This course features one weekly session (2 contact hours), during which students can ask questions. You can also ask questions by e-mail.</p>
 </section>
 <section id="course-materials" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="course-materials">Course Materials</h2>
-<p>The relevant material is largely based on the following:</p>
+<p>The notebooks contain everything you need to start. To learn more:</p>
+<p><strong>Working with data</strong></p>
 <ul>
-<li><a href="https://r4ds.had.co.nz/">R for Data Science</a>: This book will teach you how to do data science with R: You’ll learn how to get your data into R, get it into the most useful structure, transform it, visualize it and model it.</li>
-<li><a href="https://www.tidytextmining.com/">Text Mining with R</a>. This book introduces the tidytext, a package which introduces the methods of data wrangling and visualization to text.</li>
-<li><a href="https://rspatial.org/index.html">Spatial Analysis with R</a>. This book introduces basic spatial data formats and corresponding analyses.</li>
-<li><a href="https://github.com/uo-ec607/lectures">Data Science for Economists Course Repo</a> <a href="https://grantmcdermott.com/ds4e/spatial-analysis.html">and Book (in Progress)</a>: More advanced lectures and a book aimed at Economics PhD students, which some of this course’s material is based on.</li>
-<li><a href="https://github.com/msu-econ-data-analytics/course-materials">Advanced Data Analytics in Economics</a> by Nick Hagerty. A repository containing lecture slides for a PhD level course, which some of this course’s material is based on.</li>
-<li><a href="https://wesmckinney.com/book/">Python for Data Analysis</a>: this is a similar book to <strong>R For Data Science</strong>, but written for Python users.</li>
-<li><a href="https://hastie.su.domains/ISLR2/ISLRv2_website.pdf">Introduction to Statistical Learning</a>: The standard textbook introduction to Machine Learning methods</li>
-<li><a href="https://bookdown.org/robinlovelace/geocompr/">Geocomputation with R</a></li>
+<li><a href="https://r4ds.hadley.nz/">R for Data Science</a>: how to get your data into R, get it into the most useful structure, transform it, visualize it and model it.</li>
+<li><a href="https://wesmckinney.com/book/">Python for Data Analysis</a>: a similar book for Python users.</li>
+<li><a href="https://github.com/uo-ec607/lectures">Data Science for Economists</a> <a href="https://grantmcdermott.com/ds4e/">and the book (in progress)</a>: more advanced lectures and a book aimed at Economics PhD students.</li>
+<li><a href="https://github.com/msu-econ-data-analytics/course-materials">Advanced Data Analytics in Economics</a> by Nick Hagerty: lecture slides for a PhD level course.</li>
 </ul>
-<p>Additionally, you are free to checkout the documentation of the <strong>sf</strong> and <strong>stars</strong> R packages, or the Python <strong>geopandas</strong> library.</p>
-</section>
-<section id="lecture-schedule" class="level2 unnumbered">
-<h2 class="unnumbered anchored" data-anchor-id="lecture-schedule">Lecture Schedule</h2>
+<p><strong>Spatial data</strong></p>
 <ul>
-<li>We have planned three plenary lectures designed to have you find your way with geospatial data, historical data and other data sources, as well as with the econometrics used to analyze them.</li>
-<li>In discussion with you guys, I will either adhere to these lectures or scrap them and devote the time to individual feedback.</li>
-<li>The location is always <strong>Daltonlaan 5.13</strong>.</li>
-<li>Time slots are flexible and we tend to be finished earlier. You are encouraged to work on your project, and participate in discussions when discussing others’ work, but you are not required to stay.</li>
+<li><a href="https://r.geocompx.org/">Geocomputation with R</a> and <a href="https://py.geocompx.org/">Geocomputation with Python</a></li>
+<li><a href="https://r-spatial.org/book/">Spatial Data Science</a>, by the authors of the <strong>sf</strong> package</li>
+<li><a href="https://rspatial.org/index.html">Spatial Analysis with R</a></li>
+</ul>
+<p><strong>Regression</strong></p>
+<ul>
+<li><a href="https://theeffectbook.net/">The Effect</a>: an accessible introduction to research design and causality, with code in R and Python.</li>
+<li>Documentation of <a href="https://lrberge.github.io/fixest/">fixest</a> (R) and <a href="https://pyfixest.org">pyfixest</a> (Python)</li>
+<li>Documentation of <a href="https://modelsummary.com">modelsummary</a> (R) and <a href="https://py-econometrics.github.io/maketables/docs/getting-started.html">maketables</a> (Python)</li>
+</ul>
+</section>
+<section id="schedule" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="schedule">Schedule</h2>
+<ul>
+<li>The first sessions introduce the notebooks. The later sessions are for individual feedback on your project.</li>
+<li>In discussion with you, I will either keep to this schedule or use more of the time for individual feedback.</li>
+<li>Time slots are flexible and we tend to be finished earlier. You are encouraged to work on your project, and to participate in discussions of others’ work, but you are not required to stay.</li>
 </ul>
 <div class="cell">
 <div class="cell-output-display">
-<!-- preamble start -->
+<script src="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@main/inst/tinytable.js"></script>
 
     <script>
-
-      function styleCell_zvahlbr18bdj5e6iq6za(i, j, css_id) {
-          var table = document.getElementById("tinytable_zvahlbr18bdj5e6iq6za");
-          var cell = table.querySelector(`[data-row="${i}"][data-col="${j}"]`);
-          if (cell) {
-              console.log(`Styling cell at (${i}, ${j}) with class ${css_id}`);
-              cell.classList.add(css_id);
-          } else {
-              console.warn(`Cell at (${i}, ${j}) not found.`);
-          }
-      }
-      function spanCell_zvahlbr18bdj5e6iq6za(i, j, rowspan, colspan) {
-        var table = document.getElementById("tinytable_zvahlbr18bdj5e6iq6za");
-        const targetCell = table.querySelector(`[data-row="${i}"][data-col="${j}"]`);
-        if (!targetCell) {
-          console.warn(`Cell at (${i}, ${j}) not found.`);
-        }
-
-        // Get all cells that need to be removed
-        const cellsToRemove = [];
-        for (let r = 0; r < rowspan; r++) {
-          for (let c = 0; c < colspan; c++) {
-            if (r === 0 && c === 0) continue; // Skip the target cell
-            const cell = table.querySelector(`[data-row="${i + r}"][data-col="${j + c}"]`);
-            if (cell) {
-              cellsToRemove.push(cell);
-            }
-          }
-        }
-
-        // Remove all cells
-        cellsToRemove.forEach(cell => cell.remove());
-
-        // Set rowspan and colspan of the target cell if it exists
-        if (targetCell) {
-          targetCell.rowSpan = rowspan;
-          targetCell.colSpan = colspan;
-        }
-      }
+      // Create table-specific functions using external factory
+      const tableFns_ia32nxw85dbdvceonx2t = TinyTable.createTableFunctions("tinytable_ia32nxw85dbdvceonx2t");
       // tinytable span after
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: '8', j: 5 },  ], css_id: 'tinytable_css_2mvgkuqb9nmatn29kerk',}, 
-          { positions: [ { i: '1', j: 5 }, { i: '2', j: 5 }, { i: '3', j: 5 }, { i: '4', j: 5 }, { i: '5', j: 5 }, { i: '6', j: 5 }, { i: '7', j: 5 },  ], css_id: 'tinytable_css_w4q9rovf42g4x21ckgdn',}, 
-          { positions: [ { i: '0', j: 5 },  ], css_id: 'tinytable_css_xc0rdsvhaykga3z8vmeh',}, 
-          { positions: [ { i: '8', j: 4 },  ], css_id: 'tinytable_css_f2je93o4b9tidgnluzbr',}, 
-          { positions: [ { i: '1', j: 4 }, { i: '2', j: 4 }, { i: '3', j: 4 }, { i: '4', j: 4 }, { i: '5', j: 4 }, { i: '6', j: 4 }, { i: '7', j: 4 },  ], css_id: 'tinytable_css_drpo0xjsmikyfhuxrqm7',}, 
-          { positions: [ { i: '0', j: 4 },  ], css_id: 'tinytable_css_aqyyzhfl8lwr599bcsok',}, 
-          { positions: [ { i: '8', j: 2 }, { i: '8', j: 3 },  ], css_id: 'tinytable_css_mwrqary3l94my3wpl8uy',}, 
-          { positions: [ { i: '2', j: 2 }, { i: '3', j: 2 }, { i: '4', j: 2 }, { i: '1', j: 2 }, { i: '6', j: 2 }, { i: '7', j: 2 }, { i: '3', j: 3 }, { i: '5', j: 2 }, { i: '1', j: 3 }, { i: '2', j: 3 }, { i: '7', j: 3 }, { i: '4', j: 3 }, { i: '5', j: 3 }, { i: '6', j: 3 },  ], css_id: 'tinytable_css_qelxo7kdr84yerzhsa0w',}, 
-          { positions: [ { i: '0', j: 2 }, { i: '0', j: 3 },  ], css_id: 'tinytable_css_li6wqxtpzqjj0a6ymv0d',}, 
-          { positions: [ { i: '8', j: 1 },  ], css_id: 'tinytable_css_88oc8vgdwzp4ji8ln2kc',}, 
-          { positions: [ { i: '1', j: 1 }, { i: '2', j: 1 }, { i: '3', j: 1 }, { i: '4', j: 1 }, { i: '5', j: 1 }, { i: '6', j: 1 }, { i: '7', j: 1 },  ], css_id: 'tinytable_css_04b1t10pvobhwxkj90dh',}, 
-          { positions: [ { i: '0', j: 1 },  ], css_id: 'tinytable_css_r4rc14sbcbzpa0ak93fe',}, 
-          { positions: [ { i: '8', j: 0 },  ], css_id: 'tinytable_css_vmk6rnas2mvepmoxpt1g',}, 
-          { positions: [ { i: '1', j: 0 }, { i: '2', j: 0 }, { i: '3', j: 0 }, { i: '4', j: 0 }, { i: '5', j: 0 }, { i: '6', j: 0 }, { i: '7', j: 0 },  ], css_id: 'tinytable_css_84cx0atxnqs0txlyl67r',}, 
-          { positions: [ { i: '0', j: 0 },  ], css_id: 'tinytable_css_le6e7n6d0abm2limo80s',}, 
+          { positions: [ { i: '8', j: 5 } ], css_id: 'tinytable_css_jwilv2gi2gim4hcrgwr0',}, 
+          { positions: [ { i: '1', j: 5 }, { i: '2', j: 5 }, { i: '3', j: 5 }, { i: '4', j: 5 }, { i: '5', j: 5 }, { i: '6', j: 5 }, { i: '7', j: 5 } ], css_id: 'tinytable_css_q2bu3asmnd4f89vqe93k',}, 
+          { positions: [ { i: '0', j: 5 } ], css_id: 'tinytable_css_xib9o9davnpgz115217y',}, 
+          { positions: [ { i: '8', j: 4 } ], css_id: 'tinytable_css_7lbm9yqkfwghnl1zub2v',}, 
+          { positions: [ { i: '1', j: 4 }, { i: '2', j: 4 }, { i: '3', j: 4 }, { i: '4', j: 4 }, { i: '5', j: 4 }, { i: '6', j: 4 }, { i: '7', j: 4 } ], css_id: 'tinytable_css_uq2xuzcpus6c1giv01zx',}, 
+          { positions: [ { i: '0', j: 4 } ], css_id: 'tinytable_css_su1r7guj9cc17t0dh67e',}, 
+          { positions: [ { i: '8', j: 2 } ], css_id: 'tinytable_css_jlmkq9h3911yj9w1kuna',}, 
+          { positions: [ { i: '1', j: 2 }, { i: '2', j: 2 }, { i: '3', j: 2 }, { i: '4', j: 2 }, { i: '5', j: 2 }, { i: '6', j: 2 }, { i: '7', j: 2 } ], css_id: 'tinytable_css_r2t081v04eshi4tozu9w',}, 
+          { positions: [ { i: '0', j: 2 } ], css_id: 'tinytable_css_1ld6tzy93nvktrojda1s',}, 
+          { positions: [ { i: '8', j: 1 }, { i: '8', j: 3 } ], css_id: 'tinytable_css_6en66ryf3r02j8l7j3a7',}, 
+          { positions: [ { i: '1', j: 1 }, { i: '2', j: 1 }, { i: '3', j: 1 }, { i: '4', j: 1 }, { i: '5', j: 1 }, { i: '6', j: 1 }, { i: '7', j: 1 }, { i: '1', j: 3 }, { i: '2', j: 3 }, { i: '3', j: 3 }, { i: '4', j: 3 }, { i: '5', j: 3 }, { i: '6', j: 3 }, { i: '7', j: 3 } ], css_id: 'tinytable_css_qojyzluw80c4zzzy5bd7',}, 
+          { positions: [ { i: '0', j: 1 }, { i: '0', j: 3 } ], css_id: 'tinytable_css_z26thbhkemuklp0x9v1x',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  styleCell_zvahlbr18bdj5e6iq6za(cell.i, cell.j, group.css_id);
+                  tableFns_ia32nxw85dbdvceonx2t.styleCell(cell.i, cell.j, group.css_id);
               });
           });
       });
     </script>
 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@main/inst/tinytable.css">
     <style>
-      /* tinytable css entries after */
-      .table td.tinytable_css_2mvgkuqb9nmatn29kerk, .table th.tinytable_css_2mvgkuqb9nmatn29kerk { border-bottom: solid #d3d8dc 0.1em; width: 22%; }
-      .table td.tinytable_css_w4q9rovf42g4x21ckgdn, .table th.tinytable_css_w4q9rovf42g4x21ckgdn { width: 22%; }
-      .table td.tinytable_css_xc0rdsvhaykga3z8vmeh, .table th.tinytable_css_xc0rdsvhaykga3z8vmeh { border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 22%; }
-      .table td.tinytable_css_f2je93o4b9tidgnluzbr, .table th.tinytable_css_f2je93o4b9tidgnluzbr { border-bottom: solid #d3d8dc 0.1em; width: 20%; }
-      .table td.tinytable_css_drpo0xjsmikyfhuxrqm7, .table th.tinytable_css_drpo0xjsmikyfhuxrqm7 { width: 20%; }
-      .table td.tinytable_css_aqyyzhfl8lwr599bcsok, .table th.tinytable_css_aqyyzhfl8lwr599bcsok { border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 20%; }
-      .table td.tinytable_css_mwrqary3l94my3wpl8uy, .table th.tinytable_css_mwrqary3l94my3wpl8uy { border-bottom: solid #d3d8dc 0.1em; width: 15%; }
-      .table td.tinytable_css_qelxo7kdr84yerzhsa0w, .table th.tinytable_css_qelxo7kdr84yerzhsa0w { width: 15%; }
-      .table td.tinytable_css_li6wqxtpzqjj0a6ymv0d, .table th.tinytable_css_li6wqxtpzqjj0a6ymv0d { border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 15%; }
-      .table td.tinytable_css_88oc8vgdwzp4ji8ln2kc, .table th.tinytable_css_88oc8vgdwzp4ji8ln2kc { border-bottom: solid #d3d8dc 0.1em; width: 10%; }
-      .table td.tinytable_css_04b1t10pvobhwxkj90dh, .table th.tinytable_css_04b1t10pvobhwxkj90dh { width: 10%; }
-      .table td.tinytable_css_r4rc14sbcbzpa0ak93fe, .table th.tinytable_css_r4rc14sbcbzpa0ak93fe { border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 10%; }
-      .table td.tinytable_css_vmk6rnas2mvepmoxpt1g, .table th.tinytable_css_vmk6rnas2mvepmoxpt1g { border-bottom: solid #d3d8dc 0.1em; width: 18%; }
-      .table td.tinytable_css_84cx0atxnqs0txlyl67r, .table th.tinytable_css_84cx0atxnqs0txlyl67r { width: 18%; }
-      .table td.tinytable_css_le6e7n6d0abm2limo80s, .table th.tinytable_css_le6e7n6d0abm2limo80s { border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 18%; }
+    /* tinytable css entries after */
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_jwilv2gi2gim4hcrgwr0, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_jwilv2gi2gim4hcrgwr0 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; width: 15%; }
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_q2bu3asmnd4f89vqe93k, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_q2bu3asmnd4f89vqe93k { width: 15%; }
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_xib9o9davnpgz115217y, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_xib9o9davnpgz115217y {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; width: 15%; }
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_7lbm9yqkfwghnl1zub2v, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_7lbm9yqkfwghnl1zub2v {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; width: 45%; }
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_uq2xuzcpus6c1giv01zx, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_uq2xuzcpus6c1giv01zx { width: 45%; }
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_su1r7guj9cc17t0dh67e, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_su1r7guj9cc17t0dh67e {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; width: 45%; }
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_jlmkq9h3911yj9w1kuna, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_jlmkq9h3911yj9w1kuna {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; width: 20%; }
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_r2t081v04eshi4tozu9w, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_r2t081v04eshi4tozu9w { width: 20%; }
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_1ld6tzy93nvktrojda1s, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_1ld6tzy93nvktrojda1s {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; width: 20%; }
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_6en66ryf3r02j8l7j3a7, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_6en66ryf3r02j8l7j3a7 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; width: 10%; }
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_qojyzluw80c4zzzy5bd7, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_qojyzluw80c4zzzy5bd7 { width: 10%; }
+    #tinytable_ia32nxw85dbdvceonx2t td.tinytable_css_z26thbhkemuklp0x9v1x, #tinytable_ia32nxw85dbdvceonx2t th.tinytable_css_z26thbhkemuklp0x9v1x {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; width: 10%; }
     </style>
     <div class="container">
-      <table class="table" id="tinytable_zvahlbr18bdj5e6iq6za" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
-        <thead>
+      <table class="tinytable" id="tinytable_ia32nxw85dbdvceonx2t" style="table-layout: fixed; width: 100%; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         
+        <thead>
               <tr>
-                <th scope="col" data-row="0" data-col="0">Event</th>
-                <th scope="col" data-row="0" data-col="1">Date</th>
-                <th scope="col" data-row="0" data-col="2">Day</th>
+                <th scope="col" data-row="0" data-col="1">Session</th>
+                <th scope="col" data-row="0" data-col="2">Date</th>
                 <th scope="col" data-row="0" data-col="3">Time</th>
                 <th scope="col" data-row="0" data-col="4">Subject</th>
-                <th scope="col" data-row="0" data-col="5">Comments</th>
+                <th scope="col" data-row="0" data-col="5">Format</th>
               </tr>
         </thead>
-        
+        <tfoot><tr><td colspan="5">Location: TBA</td></tr></tfoot>
         <tbody>
                 <tr>
-                  <td data-row="1" data-col="0">Lecture 1</td>
-                  <td data-row="1" data-col="1">22-04</td>
-                  <td data-row="1" data-col="2">Tuesday</td>
-                  <td data-row="1" data-col="3">11:00-12:45</td>
-                  <td data-row="1" data-col="4">Lecture</td>
-                  <td data-row="1" data-col="5">Plenary Session</td>
+                  <td data-row="1" data-col="1">1</td>
+                  <td data-row="1" data-col="2">TBA</td>
+                  <td data-row="1" data-col="3">TBA</td>
+                  <td data-row="1" data-col="4">Introduction; getting data (notebook 1)</td>
+                  <td data-row="1" data-col="5">Plenary</td>
                 </tr>
                 <tr>
-                  <td data-row="2" data-col="0">Lecture 2</td>
-                  <td data-row="2" data-col="1">29-04</td>
-                  <td data-row="2" data-col="2">Tuesday</td>
-                  <td data-row="2" data-col="3">11:00-12:45</td>
-                  <td data-row="2" data-col="4">Discussion of RQs</td>
-                  <td data-row="2" data-col="5">Plenary Session</td>
+                  <td data-row="2" data-col="1">2</td>
+                  <td data-row="2" data-col="2">TBA</td>
+                  <td data-row="2" data-col="3">TBA</td>
+                  <td data-row="2" data-col="4">Discussion of research questions</td>
+                  <td data-row="2" data-col="5">Plenary</td>
                 </tr>
                 <tr>
-                  <td data-row="3" data-col="0">Lecture 3</td>
-                  <td data-row="3" data-col="1">06-05</td>
-                  <td data-row="3" data-col="2">Tuesday</td>
-                  <td data-row="3" data-col="3">11:00-12:45</td>
-                  <td data-row="3" data-col="4">Lecture</td>
-                  <td data-row="3" data-col="5">Plenary Session + Feedback After?</td>
+                  <td data-row="3" data-col="1">3</td>
+                  <td data-row="3" data-col="2">TBA</td>
+                  <td data-row="3" data-col="3">TBA</td>
+                  <td data-row="3" data-col="4">Spatial data (notebook 2)</td>
+                  <td data-row="3" data-col="5">Plenary</td>
                 </tr>
                 <tr>
-                  <td data-row="4" data-col="0">Lecture 4</td>
-                  <td data-row="4" data-col="1">13-05</td>
-                  <td data-row="4" data-col="2">Tuesday</td>
-                  <td data-row="4" data-col="3">11:00-12:45</td>
-                  <td data-row="4" data-col="4">Individual FB/Lecture</td>
-                  <td data-row="4" data-col="5"></td>
+                  <td data-row="4" data-col="1">4</td>
+                  <td data-row="4" data-col="2">TBA</td>
+                  <td data-row="4" data-col="3">TBA</td>
+                  <td data-row="4" data-col="4">Regression, fixed effects and tables (notebooks 3 and 4)</td>
+                  <td data-row="4" data-col="5">Plenary</td>
                 </tr>
                 <tr>
-                  <td data-row="5" data-col="0">Lecture 5</td>
-                  <td data-row="5" data-col="1">20-05</td>
-                  <td data-row="5" data-col="2">Tuesday</td>
-                  <td data-row="5" data-col="3">11:00-12:45</td>
-                  <td data-row="5" data-col="4">Individual FB</td>
-                  <td data-row="5" data-col="5"></td>
+                  <td data-row="5" data-col="1">5</td>
+                  <td data-row="5" data-col="2">TBA</td>
+                  <td data-row="5" data-col="3">TBA</td>
+                  <td data-row="5" data-col="4">Individual feedback</td>
+                  <td data-row="5" data-col="5">Individual</td>
                 </tr>
                 <tr>
-                  <td data-row="6" data-col="0">Lecture 6</td>
-                  <td data-row="6" data-col="1">27-05</td>
-                  <td data-row="6" data-col="2">Tuesday</td>
-                  <td data-row="6" data-col="3">11:00-12:45</td>
-                  <td data-row="6" data-col="4">Individual FB</td>
-                  <td data-row="6" data-col="5"></td>
+                  <td data-row="6" data-col="1">6</td>
+                  <td data-row="6" data-col="2">TBA</td>
+                  <td data-row="6" data-col="3">TBA</td>
+                  <td data-row="6" data-col="4">Individual feedback</td>
+                  <td data-row="6" data-col="5">Individual</td>
                 </tr>
                 <tr>
-                  <td data-row="7" data-col="0">Lecture 7</td>
-                  <td data-row="7" data-col="1">03-06</td>
-                  <td data-row="7" data-col="2">Tuesday</td>
-                  <td data-row="7" data-col="3">11:00-12:45</td>
-                  <td data-row="7" data-col="4">Invididual FB</td>
-                  <td data-row="7" data-col="5"></td>
+                  <td data-row="7" data-col="1">7</td>
+                  <td data-row="7" data-col="2">TBA</td>
+                  <td data-row="7" data-col="3">TBA</td>
+                  <td data-row="7" data-col="4">Individual feedback</td>
+                  <td data-row="7" data-col="5">Individual</td>
                 </tr>
                 <tr>
-                  <td data-row="8" data-col="0">Lecture 8</td>
-                  <td data-row="8" data-col="1">10-06</td>
-                  <td data-row="8" data-col="2">Tuesday</td>
-                  <td data-row="8" data-col="3">11:00-12:45</td>
+                  <td data-row="8" data-col="1">8</td>
+                  <td data-row="8" data-col="2">TBA</td>
+                  <td data-row="8" data-col="3">TBA</td>
                   <td data-row="8" data-col="4">Presentations</td>
-                  <td data-row="8" data-col="5"></td>
+                  <td data-row="8" data-col="5">Plenary</td>
                 </tr>
         </tbody>
       </table>
@@ -504,6 +470,192 @@ ul.task-list li input[type="checkbox"] {
 </div>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-aaronson2021effect" class="csl-entry" role="listitem">
+Aaronson, Daniel, Rajeev Dehejia, Andrew Jordan, Cristian Pop-Eleches, Cyrus Samii, and Karl Schulze. 2021. <span>“<span class="nocase">The Effect of Fertility on Mothers’ Labor Supply over the Last Two Centuries</span>.”</span> <em>The Economic Journal</em> 131 (633): 1–32. <a href="https://doi.org/10.1093/ej/ueaa100">https://doi.org/10.1093/ej/ueaa100</a>.
+</div>
+<div id="ref-acemoglu2022demographics" class="csl-entry" role="listitem">
+Acemoglu, Daron, and Pascual Restrepo. 2022. <span>“<span class="nocase">Demographics and Automation</span>.”</span> <em>The Review of Economic Studies</em> 89 (1): 1–44. <a href="https://doi.org/10.1093/restud/rdab031">https://doi.org/10.1093/restud/rdab031</a>.
+</div>
+<div id="ref-alesina2011plough" class="csl-entry" role="listitem">
+Alesina, Alberto, Paola Giuliano, and Nathan Nunn. 2011. <span>“<span class="nocase">Fertility and the Plough</span>.”</span> <em>American Economic Review</em> 101 (3): 499–503. <a href="https://doi.org/10.1257/aer.101.3.499">https://doi.org/10.1257/aer.101.3.499</a>.
+</div>
+<div id="ref-ang2026recession" class="csl-entry" role="listitem">
+Ang, Geer, Martha Bailey, and Lisa Dettling. 2026. <em><span class="nocase">How the Great Recession Shaped U.S. Fertility Rates</span></em>. NBER Working Paper No. 36133. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w36133">https://doi.org/10.3386/w36133</a>.
+</div>
+<div id="ref-autor2019work" class="csl-entry" role="listitem">
+Autor, David, David Dorn, and Gordon Hanson. 2019. <span>“<span class="nocase">When Work Disappears: Manufacturing Decline and the Falling Marriage Market Value of Young Men</span>.”</span> <em>American Economic Review: Insights</em> 1 (2): 161–78. <a href="https://doi.org/10.1257/aeri.20180010">https://doi.org/10.1257/aeri.20180010</a>.
+</div>
+<div id="ref-bailey2010pill" class="csl-entry" role="listitem">
+Bailey, Martha J. 2010. <span>“<span class="nocase">Momma’s Got the Pill: How Anthony Comstock and Griswold v. Connecticut Shaped US Childbearing</span>.”</span> <em>American Economic Review</em> 100 (1): 98–129. <a href="https://doi.org/10.1257/aer.100.1.98">https://doi.org/10.1257/aer.100.1.98</a>.
+</div>
+<div id="ref-bailey2025economics" class="csl-entry" role="listitem">
+Bailey, Martha J. 2025. <span>“<span class="nocase">The Economics of Childbearing: Trends, Progress, and Challenges</span>.”</span> <em>Annual Review of Economics</em> 17 (1): 695–720. <a href="https://doi.org/10.1146/annurev-economics-092024-021806">https://doi.org/10.1146/annurev-economics-092024-021806</a>.
+</div>
+<div id="ref-barreca2018maybe" class="csl-entry" role="listitem">
+Barreca, Alan, Olivier Deschenes, and Melanie Guldi. 2018. <span>“<span class="nocase">Maybe Next Month? Temperature Shocks and Dynamic Adjustments in Birth Rates</span>.”</span> <em>Demography</em> 55 (4): 1269–93. <a href="https://doi.org/10.1007/s13524-018-0690-7">https://doi.org/10.1007/s13524-018-0690-7</a>.
+</div>
+<div id="ref-bauernschuster2016children" class="csl-entry" role="listitem">
+Bauernschuster, Stefan, Timo Hener, and Helmut Rainer. 2016. <span>“<span class="nocase">Children of a (Policy) Revolution: The Introduction of Universal Child Care and Its Effect on Fertility</span>.”</span> <em>Journal of the European Economic Association</em> 14 (4): 975–1005. <a href="https://doi.org/10.1111/jeea.12158">https://doi.org/10.1111/jeea.12158</a>.
+</div>
+<div id="ref-beach2023culture" class="csl-entry" role="listitem">
+Beach, Brian, and W. Walker Hanlon. 2023. <span>“<span class="nocase">Culture and the Historical Fertility Transition</span>.”</span> <em>The Review of Economic Studies</em> 90 (4): 1669–700. <a href="https://doi.org/10.1093/restud/rdac059">https://doi.org/10.1093/restud/rdac059</a>.
+</div>
+<div id="ref-billari2019broadband" class="csl-entry" role="listitem">
+Billari, Francesco C., Osea Giuntella, and Luca Stella. 2019. <span>“<span>Does Broadband Internet Affect Fertility?</span>”</span> <em>Population Studies</em> 73 (3): 297–316. <a href="https://doi.org/10.1080/00324728.2019.1584327">https://doi.org/10.1080/00324728.2019.1584327</a>.
+</div>
+<div id="ref-bloom2024fertility" class="csl-entry" role="listitem">
+Bloom, David E., Michael Kuhn, and Klaus Prettner. 2024. <span>“<span class="nocase">Fertility in High-Income Countries: Trends, Patterns, Determinants, and Consequences</span>.”</span> <em>Annual Review of Economics</em> 16 (1): 159–84. <a href="https://doi.org/10.1146/annurev-economics-081523-013750">https://doi.org/10.1146/annurev-economics-081523-013750</a>.
+</div>
+<div id="ref-budolfson2025less" class="csl-entry" role="listitem">
+Budolfson, Mark, Michael Geruso, Kevin Kuruc, Dean Spears, and Sangita Vyas. 2025. <em><span class="nocase">Is Less Really More? Comparing the Climate and Productivity Impacts of a Shrinking Population</span></em>. NBER Working Paper No. 33932. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w33932">https://doi.org/10.3386/w33932</a>.
+</div>
+<div id="ref-campisi2020spatial" class="csl-entry" role="listitem">
+Campisi, Nicholas, Hill Kulu, Julia Mikolai, Sebastian Klüsener, and Mikko Myrskylä. 2020. <span>“<span class="nocase">Spatial variation in fertility across Europe: Patterns and determinants</span>.”</span> <em>Population, Space and Place</em> 26 (4): e2308. <a href="https://doi.org/10.1002/psp.2308">https://doi.org/10.1002/psp.2308</a>.
+</div>
+<div id="ref-carlana2025happily" class="csl-entry" role="listitem">
+Carlana, Michela, and Marco Tabellini. 2025. <span>“<span class="nocase">Happily Ever After: Immigration, Natives’ Marriage, and Fertility</span>.”</span> <em>The Journal of Economic History</em> 85 (4): 1001–39. <a href="https://doi.org/10.1017/S0022050725100892">https://doi.org/10.1017/S0022050725100892</a>.
+</div>
+<div id="ref-chatterjee2018escaping" class="csl-entry" role="listitem">
+Chatterjee, Shoumitro, and Tom Vogl. 2018. <span>“<span class="nocase">Escaping Malthus: Economic Growth and Fertility Change in the Developing World</span>.”</span> <em>American Economic Review</em> 108 (6): 1440–67. <a href="https://doi.org/10.1257/aer.20170748">https://doi.org/10.1257/aer.20170748</a>.
+</div>
+<div id="ref-chiocchio2026priced" class="csl-entry" role="listitem">
+Chiocchio, Francesco, Nezih Guner, and Virginia Sánchez-Marcos. 2026. <em><span class="nocase">Priced Out of Parenthood: Housing Costs, Household Formation, and Fertility in Spain</span></em>. CEPR Discussion Paper No. DP22108. Centre for Economic Policy Research. <a href="https://cepr.org/publications/dp22108">https://cepr.org/publications/dp22108</a>.
+</div>
+<div id="ref-choukhmane2023onechild" class="csl-entry" role="listitem">
+Choukhmane, Taha, Nicolas Coeurdacier, and Keyu Jin. 2023. <span>“<span class="nocase">The One-Child Policy and Household Saving</span>.”</span> <em>Journal of the European Economic Association</em> 21 (3): 987–1032. <a href="https://doi.org/10.1093/jeea/jvad001">https://doi.org/10.1093/jeea/jvad001</a>.
+</div>
+<div id="ref-dahl2022partisan" class="csl-entry" role="listitem">
+Dahl, Gordon B., Runjing Lu, and William Mullins. 2022. <span>“<span class="nocase">Partisan Fertility and Presidential Elections</span>.”</span> <em>American Economic Review: Insights</em> 4 (4): 473–90. <a href="https://doi.org/10.1257/aeri.20210485">https://doi.org/10.1257/aeri.20210485</a>.
+</div>
+<div id="ref-danzer2023pensions" class="csl-entry" role="listitem">
+Danzer, Alexander M., and Lennard Zyska. 2023. <span>“<span class="nocase">Pensions and Fertility: Microeconomic Evidence</span>.”</span> <em>American Economic Journal: Economic Policy</em> 15 (2): 126–65. <a href="https://doi.org/10.1257/pol.20200440">https://doi.org/10.1257/pol.20200440</a>.
+</div>
+<div id="ref-daudin2019migration" class="csl-entry" role="listitem">
+Daudin, Guillaume, Raphaël Franck, and Hillel Rapoport. 2019. <span>“<span class="nocase">Can Internal Migration Foster the Convergence in Regional Fertility Rates? Evidence from 19th Century France</span>.”</span> <em>The Economic Journal</em> 129 (620): 1618–92. <a href="https://doi.org/10.1111/ecoj.12623">https://doi.org/10.1111/ecoj.12623</a>.
+</div>
+<div id="ref-davis2026work" class="csl-entry" role="listitem">
+Davis, Steven, Cevat Giray Aksoy, Jose Maria Barrero, et al. 2026. <em><span class="nocase">Work from Home and Fertility</span></em>. NBER Working Paper No. 34963. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w34963">https://doi.org/10.3386/w34963</a>.
+</div>
+<div id="ref-decicca2023education" class="csl-entry" role="listitem">
+DeCicca, Philip, and Harry Krashinsky. 2023. <span>“<span class="nocase">The Effect of Education on Overall Fertility</span>.”</span> <em>Journal of Population Economics</em> 36 (1): 471–503. <a href="https://doi.org/10.1007/s00148-022-00897-y">https://doi.org/10.1007/s00148-022-00897-y</a>.
+</div>
+<div id="ref-dench2024dobbs" class="csl-entry" role="listitem">
+Dench, Daniel, Mayra Pineda-Torres, and Caitlin Myers. 2024. <span>“<span class="nocase">The Effects of Post-Dobbs Abortion Bans on Fertility</span>.”</span> <em>Journal of Public Economics</em> 234: 105124. <a href="https://doi.org/10.1016/j.jpubeco.2024.105124">https://doi.org/10.1016/j.jpubeco.2024.105124</a>.
+</div>
+<div id="ref-dettling2014house" class="csl-entry" role="listitem">
+Dettling, Lisa J., and Melissa S. Kearney. 2014. <span>“<span class="nocase">House Prices and Birth Rates: The Impact of the Real Estate Market on the Decision to Have a Baby</span>.”</span> <em>Journal of Public Economics</em> 110: 82–100. <a href="https://doi.org/10.1016/j.jpubeco.2013.09.009">https://doi.org/10.1016/j.jpubeco.2013.09.009</a>.
+</div>
+<div id="ref-doepke2023economics" class="csl-entry" role="listitem">
+Doepke, Matthias, Anne Hannusch, Fabian Kindermann, and Michèle Tertilt. 2023. <span>“<span class="nocase">The Economics of Fertility: A New Era</span>.”</span> In <em>Handbook of the Economics of the Family</em>, vol. 1. Elsevier. <a href="https://doi.org/10.1016/bs.hefam.2023.01.003">https://doi.org/10.1016/bs.hefam.2023.01.003</a>.
+</div>
+<div id="ref-doepke2019bargaining" class="csl-entry" role="listitem">
+Doepke, Matthias, and Fabian Kindermann. 2019. <span>“<span class="nocase">Bargaining over Babies: Theory, Evidence, and Policy Implications</span>.”</span> <em>American Economic Review</em> 109 (9): 3264–306. <a href="https://doi.org/10.1257/aer.20160328">https://doi.org/10.1257/aer.20160328</a>.
+</div>
+<div id="ref-dupas2025negligible" class="csl-entry" role="listitem">
+Dupas, Pascaline, Seema Jayachandran, Adriana Lleras-Muney, and Pauline Rossi. 2025. <span>“<span class="nocase">The Negligible Effect of Free Contraception on Fertility: Experimental Evidence from Burkina Faso</span>.”</span> <em>American Economic Review</em> 115 (8): 2659–88. <a href="https://doi.org/10.1257/aer.20241305">https://doi.org/10.1257/aer.20241305</a>.
+</div>
+<div id="ref-ewald2026pension" class="csl-entry" role="listitem">
+Ewald, Anika, and Patrick A. Puhani. 2026. <em><span class="nocase">Does Pension Coverage Predict Fertility? International Evidence from OLS, Fixed Effects and Machine Learning Random Forests</span></em>. IZA Discussion Paper No. 19082. IZA@LISER Network. <a href="https://docs.iza.org/dp19082.pdf">https://docs.iza.org/dp19082.pdf</a>.
+</div>
+<div id="ref-fernandes2026quitte" class="csl-entry" role="listitem">
+Fernandes, Marli, and José Tavares. 2026. <span>“<span class="nocase">Ne me quitte pas! School Closures and Electoral Outcomes in France</span>.”</span> <em>Journal of Economic Geography</em> 26 (6): 973–93. <a href="https://doi.org/10.1093/jeg/lbag030">https://doi.org/10.1093/jeg/lbag030</a>.
+</div>
+<div id="ref-fernandez2026falling" class="csl-entry" role="listitem">
+Fernández, Raquel, Inés Berniell, and Milagros Onofri. 2026. <em><span class="nocase">Falling Fertility: The Changing Value of Freedom, Fulfillment, and Family</span></em>. NBER Working Paper No. 35651. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w35651">https://doi.org/10.3386/w35651</a>.
+</div>
+<div id="ref-fernandezvillaverde2026terra" class="csl-entry" role="listitem">
+Fernández-Villaverde, Jesús, and Patrick Norrick. 2026. <em><span class="nocase">Terra Incognita: The Economics of a Shrinking World</span></em>. NBER Working Paper No. 35809. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w35809">https://doi.org/10.3386/w35809</a>.
+</div>
+<div id="ref-gao2024pollution" class="csl-entry" role="listitem">
+Gao, Xuwen, Ran Song, and Christopher Timmins. 2024. <span>“<span class="nocase">The Fertility Consequences of Air Pollution in China</span>.”</span> <em>Journal of the Association of Environmental and Resource Economists</em> 11 (3): 657–88. <a href="https://doi.org/10.1086/726316">https://doi.org/10.1086/726316</a>.
+</div>
+<div id="ref-gay2026revolutionary" class="csl-entry" role="listitem">
+Gay, Victor, Paula E. Gobbi, and Marc Goñi. 2026. <span>“<span class="nocase">Revolutionary Transition: Inheritance Change and Fertility Decline</span>.”</span> <em>Journal of Political Economy</em> 134 (6): 1666–713. <a href="https://doi.org/10.1086/739821">https://doi.org/10.1086/739821</a>.
+</div>
+<div id="ref-geruso2026likelihood" class="csl-entry" role="listitem">
+Geruso, Michael, and Dean Spears. 2026. <span>“<span class="nocase">The Likelihood of Persistently Low Global Fertility</span>.”</span> <em>Journal of Economic Perspectives</em> 40 (1): 3–26. <a href="https://doi.org/10.1257/jep.20251463">https://doi.org/10.1257/jep.20251463</a>.
+</div>
+<div id="ref-giannone2027ghost" class="csl-entry" role="listitem">
+Giannone, Elisa, Yuhei Miyauchi, Nuno Paixão, Xinle Pang, and Yuta Suzuki. 2027. <span>“<span class="nocase">Living in a Ghost Town: The Geography of Depopulation and Aging</span>.”</span> <em>Journal of Monetary Economics</em> 165: 104031. <a href="https://doi.org/10.1016/j.jmoneco.2026.104031">https://doi.org/10.1016/j.jmoneco.2026.104031</a>.
+</div>
+<div id="ref-gobbi2026family" class="csl-entry" role="listitem">
+Gobbi, Paula E., Anne Hannusch, and Pauline Rossi. 2026. <span>“<span class="nocase">Family Institutions and the Global Fertility Transition</span>.”</span> <em>Journal of Economic Perspectives</em> 40 (1): 47–70. <a href="https://doi.org/10.1257/jep.20251460">https://doi.org/10.1257/jep.20251460</a>.
+</div>
+<div id="ref-goldin2025babies" class="csl-entry" role="listitem">
+Goldin, Claudia. 2025. <span>“<span class="nocase">Babies and the Macroeconomy</span>.”</span> <em>Economica</em> 92 (367): 675–700. <a href="https://doi.org/10.1111/ecca.12585">https://doi.org/10.1111/ecca.12585</a>.
+</div>
+<div id="ref-gonzalez2023cash" class="csl-entry" role="listitem">
+González, Libertad, and Sofia Karina Trommlerová. 2023. <span>“<span class="nocase">Cash Transfers and Fertility</span>.”</span> <em>Journal of Human Resources</em> 58 (3): 783–818. <a href="https://doi.org/10.3368/jhr.59.1.0220-10725r2">https://doi.org/10.3368/jhr.59.1.0220-10725r2</a>.
+</div>
+<div id="ref-hiller2016aging" class="csl-entry" role="listitem">
+Hiller, Norbert, and Oliver W. Lerbs. 2016. <span>“<span class="nocase">Aging and Urban House Prices</span>.”</span> <em>Regional Science and Urban Economics</em> 60: 276–91. <a href="https://doi.org/10.1016/j.regsciurbeco.2016.07.010">https://doi.org/10.1016/j.regsciurbeco.2016.07.010</a>.
+</div>
+<div id="ref-jones2022end" class="csl-entry" role="listitem">
+Jones, Charles I. 2022. <span>“<span class="nocase">The End of Economic Growth? Unintended Consequences of a Declining Population</span>.”</span> <em>American Economic Review</em> 112 (11): 3489–527. <a href="https://doi.org/10.1257/aer.20201605">https://doi.org/10.1257/aer.20201605</a>.
+</div>
+<div id="ref-kearney2015media" class="csl-entry" role="listitem">
+Kearney, Melissa S., and Phillip B. Levine. 2015. <span>“<span class="nocase">Media Influences on Social Outcomes: The Impact of MTV’s 16 and Pregnant on Teen Childbearing</span>.”</span> <em>American Economic Review</em> 105 (12): 3597–632. <a href="https://doi.org/10.1257/aer.20140012">https://doi.org/10.1257/aer.20140012</a>.
+</div>
+<div id="ref-kearney2026fertility" class="csl-entry" role="listitem">
+Kearney, Melissa S., and Phillip B. Levine. 2026. <span>“<span class="nocase">Why Is Fertility So Low in High-Income Countries?</span>”</span> <em>Journal of Economic Literature</em> 64 (3): 907–49. <a href="https://doi.org/10.1257/jel.20261786">https://doi.org/10.1257/jel.20261786</a>.
+</div>
+<div id="ref-kearney2022puzzle" class="csl-entry" role="listitem">
+Kearney, Melissa S., Phillip B. Levine, and Luke Pardue. 2022. <span>“<span class="nocase">The Puzzle of Falling US Birth Rates since the Great Recession</span>.”</span> <em>Journal of Economic Perspectives</em> 36 (1): 151–76. <a href="https://doi.org/10.1257/jep.36.1.151">https://doi.org/10.1257/jep.36.1.151</a>.
+</div>
+<div id="ref-kim2026growth" class="csl-entry" role="listitem">
+Kim, Minki, Michèle Tertilt, and Tom Vogl. 2026. <em><span class="nocase">Fertility and Growth: Past, Present, and Future</span></em>. NBER Working Paper No. 36189. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w36189">https://doi.org/10.3386/w36189</a>.
+</div>
+<div id="ref-kim2024status" class="csl-entry" role="listitem">
+Kim, Seongeun, Michèle Tertilt, and Minchul Yum. 2024. <span>“<span class="nocase">Status Externalities in Education and Low Birth Rates in Korea</span>.”</span> <em>American Economic Review</em> 114 (6): 1576–611. <a href="https://doi.org/10.1257/aer.20220583">https://doi.org/10.1257/aer.20220583</a>.
+</div>
+<div id="ref-kleven2027geography" class="csl-entry" role="listitem">
+Kleven, Henrik. 2027. <span>“<span class="nocase">The Geography of Child Penalties and Gender Norms: A Pseudo-Event Study Approach</span>.”</span> <em>American Economic Journal: Applied Economics</em> 19 (1): 95–138. <a href="https://doi.org/10.1257/app.20240026">https://doi.org/10.1257/app.20240026</a>.
+</div>
+<div id="ref-kleven2025atlas" class="csl-entry" role="listitem">
+Kleven, Henrik, Camille Landais, and Gabriel Leite-Mariante. 2025. <span>“<span>The Child Penalty Atlas</span>.”</span> <em>Review of Economic Studies</em> 92 (5): 3174–207. <a href="https://doi.org/10.1093/restud/rdae104">https://doi.org/10.1093/restud/rdae104</a>.
+</div>
+<div id="ref-laferrara2012soap" class="csl-entry" role="listitem">
+La Ferrara, Eliana, Alberto Chong, and Suzanne Duryea. 2012. <span>“<span class="nocase">Soap Operas and Fertility: Evidence from Brazil</span>.”</span> <em>American Economic Journal: Applied Economics</em> 4 (4): 1–31. <a href="https://doi.org/10.1257/app.4.4.1">https://doi.org/10.1257/app.4.4.1</a>.
+</div>
+<div id="ref-maestas2023effect" class="csl-entry" role="listitem">
+Maestas, Nicole, Kathleen J. Mullen, and David Powell. 2023. <span>“<span class="nocase">The Effect of Population Aging on Economic Growth, the Labor Force, and Productivity</span>.”</span> <em>American Economic Journal: Macroeconomics</em> 15 (2): 306–32. <a href="https://doi.org/10.1257/mac.20190196">https://doi.org/10.1257/mac.20190196</a>.
+</div>
+<div id="ref-marie2025religious" class="csl-entry" role="listitem">
+Marie, Olivier, and Esmée Zwiers. 2025. <span>“<span class="nocase">Religious Barriers to Birth Control Access</span>.”</span> <em>Review of Economics and Statistics</em>, ahead of print. <a href="https://doi.org/10.1162/rest.a.281">https://doi.org/10.1162/rest.a.281</a>.
+</div>
+<div id="ref-matysiak2021great" class="csl-entry" role="listitem">
+Matysiak, Anna, Tomáš Sobotka, and Daniele Vignoli. 2021. <span>“<span class="nocase">The Great Recession and Fertility in Europe: A Sub-national Analysis</span>.”</span> <em>European Journal of Population</em> 37 (1): 29–64. <a href="https://doi.org/10.1007/s10680-020-09556-y">https://doi.org/10.1007/s10680-020-09556-y</a>.
+</div>
+<div id="ref-melki2024remittances" class="csl-entry" role="listitem">
+Melki, Mickael, Hillel Rapoport, Enrico Spolaore, and Romain Wacziarg. 2024. <em><span class="nocase">Cultural Remittances and Modern Fertility</span></em>. NBER Working Paper No. 32990. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w32990">https://doi.org/10.3386/w32990</a>.
+</div>
+<div id="ref-myers2026iphone" class="csl-entry" role="listitem">
+Myers, Caitlin, and Ezekiel Hooper. 2026. <em><span class="nocase">Is the iPhone Birth Control? Causal Evidence from AT&amp;T’s 2007-2011 Carrier Monopoly</span></em>. NBER Working Paper No. 35310. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w35310">https://doi.org/10.3386/w35310</a>.
+</div>
+<div id="ref-raute2019financial" class="csl-entry" role="listitem">
+Raute, Anna. 2019. <span>“<span class="nocase">Can Financial Incentives Reduce the Baby Gap? Evidence from a Reform in Maternity Leave Benefits</span>.”</span> <em>Journal of Public Economics</em> 169: 203–22. <a href="https://doi.org/10.1016/j.jpubeco.2018.07.010">https://doi.org/10.1016/j.jpubeco.2018.07.010</a>.
+</div>
+<div id="ref-schaller2020local" class="csl-entry" role="listitem">
+Schaller, Jessamyn, Price Fishback, and Kelli Marquardt. 2020. <span>“<span class="nocase">Local Economic Conditions and Fertility from the Great Depression through the Great Recession</span>.”</span> <em>AEA Papers and Proceedings</em> 110: 236–40. <a href="https://doi.org/10.1257/pandp.20201109">https://doi.org/10.1257/pandp.20201109</a>.
+</div>
+<div id="ref-spolaore2022fertility" class="csl-entry" role="listitem">
+Spolaore, Enrico, and Romain Wacziarg. 2022. <span>“<span class="nocase">Fertility and Modernity</span>.”</span> <em>The Economic Journal</em> 132 (642): 796–833. <a href="https://doi.org/10.1093/ej/ueab066">https://doi.org/10.1093/ej/ueab066</a>.
+</div>
+<div id="ref-vanwijk2024house" class="csl-entry" role="listitem">
+<span class="nocase">van Wijk, Daniël</span>. 2024. <span>“<span class="nocase">House Prices and Fertility: Can the Dutch Housing Crisis Explain the Post-2010 Fertility Decline?</span>”</span> <em>Population, Space and Place</em> 30 (7): e2787. <a href="https://doi.org/10.1002/psp.2787">https://doi.org/10.1002/psp.2787</a>.
+</div>
+<div id="ref-weil2026much" class="csl-entry" role="listitem">
+Weil, David N. 2026. <span>“<span class="nocase">How Much Would Continued Low Fertility Affect the US Standard of Living?</span>”</span> <em>Journal of Economic Perspectives</em> 40 (1): 27–46. <a href="https://doi.org/10.1257/jep.20251462">https://doi.org/10.1257/jep.20251462</a>.
+</div>
+</div>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Sources: World Bank, <em>World Development Indicators</em> (SP.DYN.TFRT.IN), and Eurostat (demo_r_find2). See <a href="./notebooks/01_getting_data.html">Getting data</a>.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->
@@ -585,7 +737,8 @@ ul.task-list li input[type="checkbox"] {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -594,8 +747,69 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -609,6 +823,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -771,44 +986,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -907,12 +1132,15 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./slides/lecture1_introduction/introduction.pdf" class="pagination-link" aria-label="Lecture 1">
-        <span class="nav-page-text">Lecture 1</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./slides/example_presentation/example_presentation.pdf" class="pagination-link" aria-label="Example Presentation (PDF)">
+        <span class="nav-page-text">Example Presentation (PDF)</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
